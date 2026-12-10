@@ -1,0 +1,112 @@
+node	kind	label	module	module_name	degree	degree_clinical	degree_taxon	label_tier
+Acetatifactor sp900066565	taxon	Acetatifactor sp900066565	M5	Inflammation / adipokines	2	1	1	1
+Agathobacter faecis	taxon	Agathobacter faecis	M1	Cardiovascular + body composition	1	0	1	2
+Agathobacter rectalis	taxon	Agathobacter rectalis	unassigned	unassigned	1	0	1	2
+Agathobaculum butyriciproducens	taxon	Agathobaculum butyriciproducens	M1	Cardiovascular + body composition	4	1	3	3
+Alistipes_A_871400 putredinis	taxon	Alistipes putredinis	unassigned	unassigned	1	1	0	1
+Anaerostipes hadrus	taxon	Anaerostipes hadrus	M1	Cardiovascular + body composition	3	0	3	2
+Bacteroides_H caccae	taxon	Bacteroides caccae	M2	Lipids	5	3	2	1
+Bacteroides_H fragilis	taxon	Bacteroides fragilis	unassigned	unassigned	3	1	2	2
+Bacteroides_H ovatus	taxon	Bacteroides ovatus	M2	Lipids	1	0	1	2
+Bacteroides_H thetaiotaomicron	taxon	Bacteroides thetaiotaomicron	M2	Lipids	3	1	2	2
+Bacteroides_H uniformis	taxon	Bacteroides uniformis	M2	Lipids	5	2	3	1
+Bifidobacterium longum	taxon	Bifidobacterium longum	M6	Species only (Fig. 3 C1)	4	0	4	1
+Bifidobacterium pseudocatenulatum	taxon	Bifidobacterium pseudocatenulatum	M2	Lipids	3	1	2	1
+Bilophila wadsworthia	taxon	Bilophila wadsworthia	unassigned	unassigned	3	0	3	2
+Blautia_A_141781 faecis	taxon	Blautia faecis	M3	Glycaemic + inflammation / adipokines	2	0	2	2
+Blautia_A_141781 massiliensis	taxon	Blautia massiliensis	M2	Lipids	3	0	3	2
+Blautia_A_141781 obeum	taxon	Blautia obeum	M1	Cardiovascular + body composition	2	1	1	1
+CAG-41 sp001941225	taxon	CAG-41 sp001941225	M1	Cardiovascular + body composition	4	0	4	3
+Clostridium_A leptum	taxon	Clostridium leptum	M3	Glycaemic + inflammation / adipokines	4	0	4	2
+Clostridium_Q_135822 fessum	taxon	Clostridium fessum	M3	Glycaemic + inflammation / adipokines	4	2	2	2
+Copromonas sp900066535	taxon	Copromonas sp900066535	M2	Lipids	2	0	2	3
+Dorea_A formicigenerans	taxon	Dorea formicigenerans	M6	Species only (Fig. 3 C1)	1	0	1	2
+Dorea_A longicatena	taxon	Dorea longicatena	M1	Cardiovascular + body composition	3	0	3	2
+Dysosmobacter sp000403435	taxon	Dysosmobacter sp000403435	M1	Cardiovascular + body composition	6	1	5	3
+Dysosmobacter welbionis	taxon	Dysosmobacter welbionis	M2	Lipids	5	0	5	3
+ER4 sp000765235	taxon	ER4 sp000765235	M1	Cardiovascular + body composition	2	0	2	3
+Enterocloster sp000431375	taxon	Enterocloster sp000431375	M2	Lipids	4	0	4	3
+Evtepia gabavorous	taxon	Evtepia gabavorous	M1	Cardiovascular + body composition	4	2	2	3
+Faecalibacterium prausnitzii_C_71358	taxon	Faecalibacterium prausnitzii	M2	Lipids	2	1	1	1
+Faecousia sp000434635	taxon	Faecousia sp000434635	unassigned	unassigned	2	1	1	3
+Fusicatenibacter saccharivorans	taxon	Fusicatenibacter saccharivorans	M1	Cardiovascular + body composition	6	0	6	2
+Gemmiger_A_73129 qucibialis	taxon	Gemmiger qucibialis	M3	Glycaemic + inflammation / adipokines	4	1	3	2
+Lachnospira eligens	taxon	Lachnospira eligens	M1	Cardiovascular + body composition	4	2	2	1
+Lachnospira rogosae_A	taxon	Lachnospira rogosae	unassigned	unassigned	2	0	2	1
+Mediterraneibacter_A_155507 faecis	taxon	Mediterraneibacter faecis	unassigned	unassigned	1	0	1	2
+Mediterraneibacter_A_155507 torques	taxon	Mediterraneibacter torques	M2	Lipids	5	1	4	2
+Odoribacter splanchnicus	taxon	Odoribacter splanchnicus	M5	Inflammation / adipokines	2	1	1	2
+Parabacteroides_B_862066 distasonis	taxon	Parabacteroides distasonis	unassigned	unassigned	1	0	1	2
+Parabacteroides_B_862066 merdae	taxon	Parabacteroides merdae	M2	Lipids	3	2	1	1
+Phascolarctobacterium_A faecium	taxon	Phascolarctobacterium faecium	M2	Lipids	3	0	3	3
+Phocaeicola_A_858004 plebeius	taxon	Phocaeicola plebeius	M1	Cardiovascular + body composition	2	0	2	2
+Phocaeicola_A_858004 vulgatus	taxon	Phocaeicola vulgatus	unassigned	unassigned	1	1	0	2
+Prevotella copri	taxon	Prevotella copri	M3	Glycaemic + inflammation / adipokines	3	1	2	1
+Romboutsia_B ilealis	taxon	Romboutsia ilealis	M6	Species only (Fig. 3 C1)	2	0	2	2
+Roseburia inulinivorans	taxon	Roseburia inulinivorans	M5	Inflammation / adipokines	2	1	1	1
+Ruminococcus_D bicirculans	taxon	Ruminococcus bicirculans	M1	Cardiovascular + body composition	3	0	3	1
+Streptococcus vestibularis	taxon	Streptococcus vestibularis	M3	Glycaemic + inflammation / adipokines	3	0	3	1
+Sutterella wadsworthensis_A_565869	taxon	Sutterella wadsworthensis	M2	Lipids	5	3	2	1
+UBA1417 sp003531055	taxon	UBA1417 sp003531055	unassigned	unassigned	2	1	1	1
+Unclassified Anaerobutyricum	taxon	Uncl. Anaerobutyricum	M6	Species only (Fig. 3 C1)	5	1	4	1
+Unclassified Bacteroides_H	taxon	Uncl. Bacteroides	M2	Lipids	5	1	4	3
+Unclassified Bariatricus	taxon	Uncl. Bariatricus	M1	Cardiovascular + body composition	4	0	4	3
+Unclassified Blautia_A_141780	taxon	Uncl. Blautia_A_141780	M2	Lipids	3	0	3	3
+Unclassified Blautia_A_141781	taxon	Uncl. Blautia_A_141781	M3	Glycaemic + inflammation / adipokines	3	0	3	2
+Unclassified Clostridium_T	taxon	Uncl. Clostridium	unassigned	unassigned	4	2	2	1
+Unclassified Collinsella	taxon	Uncl. Collinsella	M3	Glycaemic + inflammation / adipokines	4	1	3	3
+Unclassified Eisenbergiella	taxon	Uncl. Eisenbergiella	M1	Cardiovascular + body composition	4	0	4	3
+Unclassified Enterocloster	taxon	Uncl. Enterocloster	M2	Lipids	2	0	2	3
+Unclassified Escherichia_710834	taxon	Uncl. Escherichia	unassigned	unassigned	2	1	1	3
+Unclassified Eubacterium_I	taxon	Uncl. Eubacterium	M2	Lipids	3	1	2	3
+Unclassified Faecalibacterium	taxon	Uncl. Faecalibacterium	M2	Lipids	5	1	4	2
+Unclassified Gemmiger_A_73129	taxon	Uncl. Gemmiger	M1	Cardiovascular + body composition	3	1	2	2
+Unclassified Intestinibacter	taxon	Uncl. Intestinibacter	M1	Cardiovascular + body composition	2	2	0	1
+Unclassified Lachnospira	taxon	Uncl. Lachnospira	M1	Cardiovascular + body composition	3	1	2	3
+Unclassified Lachnospiraceae	taxon	Uncl. Lachnospiraceae	M1	Cardiovascular + body composition	4	1	3	3
+Unclassified Lawsonibacter	taxon	Uncl. Lawsonibacter	M2	Lipids	3	0	3	3
+Unclassified Porcincola	taxon	Uncl. Porcincola	M1	Cardiovascular + body composition	2	0	2	3
+Unclassified Ruminococcus_B	taxon	Uncl. Ruminococcus	M2	Lipids	3	0	3	2
+Ruthenibacterium lactatiformans	taxon	Ruthenibacterium lactatiformans	M2	Lipids	4	2	2	1
+Lawsonibacter asaccharolyticus	taxon	Lawsonibacter asaccharolyticus	M2	Lipids	3	1	2	1
+Ruminococcus_C_58660 callidus	taxon	Ruminococcus callidus	M1	Cardiovascular + body composition	3	1	2	1
+Butyricimonas faecihominis	taxon	Butyricimonas faecihominis	M5	Inflammation / adipokines	2	1	1	1
+Glucose	clinical	Glucose	M1	Cardiovascular + body composition	1	1	0	
+HbA1c	clinical	HbA1c	M3	Glycaemic + inflammation / adipokines	2	1	1	
+Insulin	clinical	Insulin	M2	Lipids	1	0	1	
+TC	clinical	Total cholesterol	M2	Lipids	5	3	2	
+TG	clinical	Triglycerides	M2	Lipids	1	0	1	
+HDL	clinical	HDL-C	M4	Haematology	2	1	1	
+LDL	clinical	LDL-C	M2	Lipids	5	1	4	
+FFA	clinical	Free fatty acids	M1	Cardiovascular + body composition	3	1	2	
+CRP	clinical	CRP	M5	Inflammation / adipokines	2	0	2	
+IL_6	clinical	IL-6	M3	Glycaemic + inflammation / adipokines	3	1	2	
+TNF_alpha	clinical	TNF-α	M4	Haematology	5	1	4	
+Fibrinogen	clinical	Fibrinogen	unassigned	unassigned	2	0	2	
+Leptin	clinical	Leptin	M2	Lipids	1	0	1	
+Adiponectin	clinical	Adiponectin	unassigned	unassigned	3	1	2	
+Resistin	clinical	Resistin	M1	Cardiovascular + body composition	4	1	3	
+Weight	clinical	Weight	M7	Body composition	2	2	0	
+BMI	clinical	BMI	M7	Body composition	2	2	0	
+Body_fat_mass	clinical	Body fat mass	M1	Cardiovascular + body composition	2	2	0	
+Body_fat_pct	clinical	Body fat (%)	M1	Cardiovascular + body composition	3	2	1	
+Muscle_mass	clinical	Muscle mass	M1	Cardiovascular + body composition	4	1	3	
+Skeletal_muscle_mass	clinical	Skeletal muscle mass	M1	Cardiovascular + body composition	3	3	0	
+Waist_circumference	clinical	Waist circumference	M7	Body composition	3	2	1	
+SBP	clinical	SBP	M1	Cardiovascular + body composition	2	2	0	
+DBP	clinical	DBP	M1	Cardiovascular + body composition	4	2	2	
+FMD	clinical	FMD	M2	Lipids	3	1	2	
+PWV_R	clinical	PWV (right)	M1	Cardiovascular + body composition	2	2	0	
+PWV_L	clinical	PWV (left)	M1	Cardiovascular + body composition	2	1	1	
+VO2peak	clinical	VO2peak	M1	Cardiovascular + body composition	1	1	0	
+Grip_strength_R	clinical	Grip strength (R)	unassigned	unassigned	3	1	2	
+WBC	clinical	WBC	M4	Haematology	2	2	0	
+RBC	clinical	RBC	M8	Haematology	1	1	0	
+Hb	clinical	Hemoglobin	M8	Haematology	1	1	0	
+Hct	clinical	Hematocrit	M8	Haematology	2	2	0	
+Lymphocyte	clinical	Lymphocytes (%)	M1	Cardiovascular + body composition	4	2	2	
+Monocyte	clinical	Monocytes (%)	M1	Cardiovascular + body composition	6	2	4	
+Eosinophil	clinical	Eosinophils (%)	M1	Cardiovascular + body composition	4	2	2	
+Basophil	clinical	Basophils (%)	M1	Cardiovascular + body composition	3	1	2	
+Platelet	clinical	Platelets	M4	Haematology	5	4	1	
+Erythropoietin	clinical	Erythropoietin	M4	Haematology	1	1	0	

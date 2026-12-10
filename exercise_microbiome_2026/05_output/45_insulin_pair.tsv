@@ -1,0 +1,14 @@
+quantity	n	estimate	P	note
+ΔCLR M. torques vs ΔCLR R. lactatiformans, Spearman	28	0.42221608179054987	0.025212792239631618	
+ΔCLR M. torques vs ΔCLR R. lactatiformans, partial Spearman | age, BMI	28	0.4355594108731914	0.029533676917498135	
+ΔCLR M. torques vs ΔCLR R. lactatiformans, sign agreement C_w (same n/used)	18	0.5960875427819408	0.0201416015625	same 14/18
+CLR M. torques vs CLR R. lactatiformans, cross-sectional (baseline, 28 exercisers)	28	0.3355227148330596	0.0809018640731735	
+CLR M. torques vs CLR R. lactatiformans, cross-sectional (week 12, 28 exercisers)	28	0.6836343732895458	6.0656975426920574e-05	
+CLR M. torques vs CLR R. lactatiformans, cross-sectional (86 samples)	86	0.44165290815604513	2.073609023654549e-05	
+Δρ M. torques – Δinsulin | age, BMI	28	0.428980127163785	0.03237214133742706	
+Δρ M. torques – Δinsulin | age, BMI, Δ other species	28	0.20732468794392905	0.3310129454315452	
+Δρ R. lactatiformans – Δinsulin | age, BMI	28	0.6648262502121679	0.0002885156396287068	
+Δρ R. lactatiformans – Δinsulin | age, BMI, Δ other species	28	0.5878293163896251	0.0025216110504142483	
+joint rank model Δinsulin ~ both species | age, BMI: M. torques slope (rank units)	28	0.18279864140351468	0.2646486124084932	SE 0.160
+joint rank model Δinsulin ~ both species | age, BMI: R. lactatiformans slope (rank units)	28	0.5831811613657633	0.001583270025439499	SE 0.165
+Δρ mean(ΔCLR M. torques, ΔCLR R. lactatiformans) – Δinsulin | age, BMI	28	0.6515761341223711	0.0004181367360777895	

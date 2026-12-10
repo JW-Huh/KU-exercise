@@ -1,0 +1,72 @@
+taxon	cluster_dendrogram	module_sparcc_greedy	phylum	family	scfa	cluster_spearman	cluster_partial
+Acetatifactor sp900066565	C1	M1	Firmicutes_A	Lachnospiraceae	butyrate	C3	C3
+Agathobacter faecis	C1	none	Firmicutes_A	Lachnospiraceae	butyrate	C3	C3
+Agathobacter rectalis	C1	M2	Firmicutes_A	Lachnospiraceae	butyrate	C3	C3
+Agathobaculum butyriciproducens	C1	M2	Firmicutes_A	Butyricicoccaceae	butyrate	C3	C3
+Alistipes_A_871400 putredinis	C3	M1	Bacteroidota	Rikenellaceae	propionate	C2	C2
+Alistipes_A_871400 shahii	C3	M1	Bacteroidota	Rikenellaceae	propionate	C2	C2
+Anaerostipes hadrus	C2	M4	Firmicutes_A	Lachnospiraceae	butyrate	C3	C1
+Bacteroides_H caccae	C3	none	Bacteroidota	Bacteroidaceae	propionate	C1	C1
+Bacteroides_H fragilis	C3	M3	Bacteroidota	Bacteroidaceae	propionate	C1	C1
+Bacteroides_H ovatus	C3	M3	Bacteroidota	Bacteroidaceae	propionate	C1	C1
+Bacteroides_H thetaiotaomicron	C3	M3	Bacteroidota	Bacteroidaceae	propionate	C1	C1
+Bacteroides_H uniformis	C3	M6	Bacteroidota	Bacteroidaceae	propionate	C1	C1
+Bifidobacterium longum	C2	M4	Actinobacteriota	Bifidobacteriaceae		C3	C1
+Bifidobacterium pseudocatenulatum	C2	M4	Actinobacteriota	Bifidobacteriaceae		C3	C1
+Bilophila wadsworthia	C3	M1	Desulfobacterota_I	Desulfovibrionaceae		C2	C2
+Blautia_A_141781 faecis	C2	M4	Firmicutes_A	Lachnospiraceae		C3	C1
+Blautia_A_141781 massiliensis	C1	M1	Firmicutes_A	Lachnospiraceae		C3	C3
+Blautia_A_141781 obeum	C1	M1	Firmicutes_A	Lachnospiraceae		C3	C3
+CAG-41 sp001941225	C2	none	Firmicutes_A	UBA1381		C3	C3
+Clostridium ramosum	C3	M3	Firmicutes_D	Coprobacillaceae		C1	C1
+Clostridium_A leptum	C3	M5	Firmicutes_A	Acutalibacteraceae		C2	C2
+Clostridium_Q_135822 fessum	C1	M2	Firmicutes_A	Lachnospiraceae		C3	C3
+Copromonas sp900066535	C1	M2	Firmicutes_A	Lachnospiraceae		C3	C3
+Dorea_A formicigenerans	C1	M1	Firmicutes_A	Lachnospiraceae		C3	C3
+Dorea_A longicatena	C1	M2	Firmicutes_A	Lachnospiraceae		C3	C3
+Dysosmobacter sp000403435	C1	M1	Firmicutes_A	Oscillospiraceae_88309	butyrate	C2	C3
+Dysosmobacter welbionis	C3	M5	Firmicutes_A	Oscillospiraceae_88309	butyrate	C1	C2
+ER4 sp000765235	C1	M1	Firmicutes_A	Oscillospiraceae_88309		C2	C3
+Enterocloster sp000431375	C1	M2	Firmicutes_A	Lachnospiraceae		C3	C3
+Eubacterium_G ventriosum	C1	M2	Firmicutes_A	Lachnospiraceae	butyrate	C3	C3
+Evtepia gabavorous	C3	M5	Firmicutes_A	Oscillospiraceae_88309		C2	C2
+Faecalibacterium prausnitzii_C_71358	C1	M4	Firmicutes_A	Ruminococcaceae	butyrate	C3	C3
+Faecousia sp000434635	C1	M1	Firmicutes_A	Oscillospiraceae_88309		C2	C2
+Fusicatenibacter saccharivorans	C2	M4	Firmicutes_A	Lachnospiraceae		C3	C1
+Gemmiger_A_73129 qucibialis	C1	M2	Firmicutes_A	Ruminococcaceae	butyrate	C3	C3
+Lachnospira eligens	C1	M1	Firmicutes_A	Lachnospiraceae		C3	C3
+Lachnospira rogosae_A	C1	M1	Firmicutes_A	Lachnospiraceae		C3	C3
+Mediterraneibacter_A_155507 faecis	C1	M2	Firmicutes_A	Lachnospiraceae		C3	C3
+Mediterraneibacter_A_155507 torques	C3	M3	Firmicutes_A	Lachnospiraceae		C1	C1
+Odoribacter splanchnicus	C3	M1	Bacteroidota	Marinifilaceae	butyrate	C2	C2
+Parabacteroides_B_862066 distasonis	C3	M3	Bacteroidota	Tannerellaceae	propionate	C1	C1
+Parabacteroides_B_862066 merdae	C3	M6	Bacteroidota	Tannerellaceae	propionate	C1	C1
+Phascolarctobacterium_A faecium	C3	M6	Firmicutes_C	Acidaminococcaceae	propionate	C1	C1
+Phocaeicola_A_858004 plebeius	C1	M2	Bacteroidota	Bacteroidaceae	propionate	C3	C1
+Phocaeicola_A_858004 vulgatus	C3	M3	Bacteroidota	Bacteroidaceae	propionate	C1	C1
+Prevotella copri	C1	M2	Bacteroidota	Bacteroidaceae	propionate	C3	C3
+Romboutsia_B ilealis	C2	none	Firmicutes_A	Peptostreptococcaceae_256921		C3	C1
+Roseburia inulinivorans	C1	M1	Firmicutes_A	Lachnospiraceae	butyrate	C3	C3
+Ruminococcus_D bicirculans	C2	none	Firmicutes_A	Ruminococcaceae		C2	C1
+Streptococcus vestibularis	C2	none	Firmicutes_D	Streptococcaceae		C3	C1
+Sutterella wadsworthensis_A_565869	C1	none	Proteobacteria	Burkholderiaceae_A_595427		C3	C1
+UBA1417 sp003531055	C3	M5	Firmicutes_A	Acutalibacteraceae		C2	C2
+Unclassified Anaerobutyricum	C1	M4	Firmicutes_A	Lachnospiraceae	butyrate	C3	C3
+Unclassified Bacteroides_H	C3	M6	Bacteroidota	Bacteroidaceae	propionate	C1	C1
+Unclassified Bariatricus	C1	M1	Firmicutes_A	Lachnospiraceae		C3	C3
+Unclassified Blautia_A_141780	C3	M3	Firmicutes_A	Lachnospiraceae		C1	C1
+Unclassified Blautia_A_141781	C2	M4	Firmicutes_A	Lachnospiraceae		C3	C1
+Unclassified Clostridium_T	C2	none	Firmicutes_A	Clostridiaceae_222000		C3	C1
+Unclassified Collinsella	C1	M2	Actinobacteriota	Coriobacteriaceae		C3	C3
+Unclassified Eisenbergiella	C1	M1	Firmicutes_A	Lachnospiraceae		C3	C3
+Unclassified Enterocloster	C3	M3	Firmicutes_A	Lachnospiraceae		C1	C1
+Unclassified Escherichia_710834	C3	M3	Proteobacteria	Enterobacteriaceae_A		C1	C1
+Unclassified Eubacterium_I	C1	M2	Firmicutes_A	Lachnospiraceae	butyrate	C3	C3
+Unclassified Faecalibacterium	C1	M1	Firmicutes_A	Ruminococcaceae	butyrate	C3	C3
+Unclassified Gemmiger_A_73129	C1	M2	Firmicutes_A	Ruminococcaceae	butyrate	C3	C3
+Unclassified Intestinibacter	C2	M3	Firmicutes_A	Peptostreptococcaceae_256921		C3	C1
+Unclassified Lachnospira	C2	none	Firmicutes_A	Lachnospiraceae		C3	C1
+Unclassified Lachnospiraceae	C2	M3	Firmicutes_A	Lachnospiraceae		C3	C1
+Unclassified Lawsonibacter	C3	M3	Firmicutes_A	Oscillospiraceae_88309	butyrate	C1	C1
+Unclassified Porcincola	C1	M2	Firmicutes_A	Lachnospiraceae		C3	C3
+Unclassified Ruminococcus_B	C3	M3	Firmicutes_A	Lachnospiraceae		C1	C1

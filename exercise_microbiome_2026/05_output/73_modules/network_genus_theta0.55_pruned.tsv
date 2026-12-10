@@ -1,0 +1,89 @@
+node	kind	label	module	module_name	degree	degree_clinical	degree_taxon	label_tier
+Acetatifactor	taxon	Acetatifactor	M5	Inflammation / adipokines	3	2	1	1
+Agathobacter_164117	taxon	Agathobacter	unassigned	unassigned	2	1	1	2
+Agathobaculum	taxon	Agathobaculum	M2	Haematology	3	0	3	3
+Alistipes_A_871400	taxon	Alistipes_A_871400	M1	Glycaemic + inflammation / adipokines	4	0	4	1
+Anaerobutyricum	taxon	Anaerobutyricum	M1	Glycaemic + inflammation / adipokines	3	1	2	1
+Anaerostipes	taxon	Anaerostipes	M2	Haematology	5	0	5	2
+Bacteroides_H	taxon	Bacteroides	M1	Glycaemic + inflammation / adipokines	3	0	3	2
+Bariatricus	taxon	Bariatricus	M9	Species only	2	0	2	1
+Bifidobacterium_388775	taxon	Bifidobacterium	M1	Glycaemic + inflammation / adipokines	4	1	3	1
+Bilophila	taxon	Bilophila	unassigned	unassigned	2	0	2	2
+Blautia_A_141780	taxon	Blautia_A_141780	M1	Glycaemic + inflammation / adipokines	2	0	2	2
+Blautia_A_141781	taxon	Blautia_A_141781	M2	Haematology	2	0	2	2
+Butyricimonas	taxon	Butyricimonas	unassigned	unassigned	1	0	1	2
+CAG-41	taxon	CAG-41	M2	Haematology	3	0	3	3
+Clostridium_A	taxon	Clostridium_A	M1	Glycaemic + inflammation / adipokines	3	0	3	2
+Clostridium_Q_135822	taxon	Clostridium_Q_135822	M2	Haematology	2	0	2	2
+Clostridium_T	taxon	Clostridium_T	M3	Lipids + haematology	2	2	0	1
+Collinsella	taxon	Collinsella	M1	Glycaemic + inflammation / adipokines	4	1	3	2
+Copromonas	taxon	Copromonas	M2	Haematology	2	0	2	3
+Dialister	taxon	Dialister	unassigned	unassigned	1	0	1	3
+Dorea_A	taxon	Dorea	M6	Haematology	3	2	1	1
+Dysosmobacter	taxon	Dysosmobacter	M1	Glycaemic + inflammation / adipokines	3	0	3	3
+ER4	taxon	ER4	M7	Inflammation / adipokines	2	0	2	3
+Eisenbergiella	taxon	Eisenbergiella	M6	Haematology	1	1	0	3
+Enterocloster	taxon	Enterocloster	M2	Haematology	4	0	4	3
+Erysipelatoclostridium	taxon	Erysipelatoclostridium	M1	Glycaemic + inflammation / adipokines	5	0	5	3
+Escherichia_710834	taxon	Escherichia	unassigned	unassigned	3	1	2	1
+Eubacterium_G	taxon	Eubacterium_G	M3	Lipids + haematology	1	0	1	2
+Eubacterium_I	taxon	Eubacterium_I	unassigned	unassigned	2	1	1	2
+Evtepia	taxon	Evtepia	M4	Haematology	3	1	2	3
+Faecalibacterium	taxon	Faecalibacterium	M3	Lipids + haematology	3	1	2	1
+Faecousia	taxon	Faecousia	M1	Glycaemic + inflammation / adipokines	3	2	1	1
+Fusicatenibacter	taxon	Fusicatenibacter	M2	Haematology	4	0	4	2
+Gemmiger_A_73129	taxon	Gemmiger	M8	Cardiovascular	1	1	0	2
+Intestinibacter	taxon	Intestinibacter	M4	Haematology	3	2	1	1
+Lachnospira	taxon	Lachnospira	M3	Lipids + haematology	1	0	1	1
+Lawsonibacter	taxon	Lawsonibacter	M1	Glycaemic + inflammation / adipokines	3	0	3	3
+Limivivens	taxon	Limivivens	M2	Haematology	1	0	1	3
+Mediterraneibacter_A_155507	taxon	Mediterraneibacter	M1	Glycaemic + inflammation / adipokines	3	0	3	2
+Odoribacter_865974	taxon	Odoribacter	unassigned	unassigned	1	0	1	2
+Parabacteroides_B_862066	taxon	Parabacteroides	M1	Glycaemic + inflammation / adipokines	4	0	4	2
+Phascolarctobacterium_A	taxon	Phascolarctobacterium	M7	Inflammation / adipokines	2	1	1	3
+Phocaeicola_A_858004	taxon	Phocaeicola	unassigned	unassigned	2	0	2	2
+Porcincola	taxon	Porcincola	M2	Haematology	3	0	3	1
+Prevotella	taxon	Prevotella	unassigned	unassigned	2	0	2	2
+Romboutsia_B	taxon	Romboutsia	M1	Glycaemic + inflammation / adipokines	3	1	2	2
+Roseburia	taxon	Roseburia	M5	Inflammation / adipokines	3	1	2	2
+Ruminococcus_B	taxon	Ruminococcus_B	unassigned	unassigned	3	0	3	1
+Ruminococcus_C_58660	taxon	Ruminococcus_C_58660	M2	Haematology	5	0	5	1
+Ruminococcus_D	taxon	Ruminococcus_D	M2	Haematology	4	1	3	1
+Ruminococcus_E	taxon	Ruminococcus_E	M6	Haematology	1	1	0	1
+Streptococcus	taxon	Streptococcus	M9	Species only	2	0	2	1
+Sutterella	taxon	Sutterella	unassigned	unassigned	3	3	0	1
+UBA1417	taxon	UBA1417	M1	Glycaemic + inflammation / adipokines	2	1	1	3
+Unclassified Lachnospiraceae	taxon	Uncl. Lachnospiraceae	unassigned	unassigned	1	0	1	3
+Veillonella_A	taxon	Veillonella	M9	Species only	1	0	1	2
+Ventrimonas	taxon	Ventrimonas	M2	Haematology	3	0	3	3
+Vescimonas	taxon	Vescimonas	M4	Haematology	3	1	2	3
+Ruthenibacterium	taxon	Ruthenibacterium	M1	Glycaemic + inflammation / adipokines	4	1	3	1
+Alistipes_A_871404	taxon	Alistipes_A_871404	M1	Glycaemic + inflammation / adipokines	7	2	5	1
+Klebsiella_724518	taxon	Klebsiella	M7	Inflammation / adipokines	3	1	2	1
+Glucose	clinical	Glucose	unassigned	unassigned	1	0	1	
+HbA1c	clinical	HbA1c	unassigned	unassigned	2	1	1	
+Insulin	clinical	Insulin	M1	Glycaemic + inflammation / adipokines	1	0	1	
+TC	clinical	Total cholesterol	M3	Lipids + haematology	3	2	1	
+LDL	clinical	LDL-C	M3	Lipids + haematology	2	1	1	
+FFA	clinical	Free fatty acids	unassigned	unassigned	1	0	1	
+CRP	clinical	CRP	M5	Inflammation / adipokines	2	1	1	
+IL_6	clinical	IL-6	M7	Inflammation / adipokines	1	0	1	
+TNF_alpha	clinical	TNF-α	M3	Lipids + haematology	4	1	3	
+Fibrinogen	clinical	Fibrinogen	M5	Inflammation / adipokines	2	1	1	
+Leptin	clinical	Leptin	unassigned	unassigned	1	0	1	
+Adiponectin	clinical	Adiponectin	M1	Glycaemic + inflammation / adipokines	2	0	2	
+Muscle_mass	clinical	Muscle mass	unassigned	unassigned	1	0	1	
+SBP	clinical	SBP	M8	Cardiovascular	2	1	1	
+DBP	clinical	DBP	M8	Cardiovascular	3	1	2	
+FMD	clinical	FMD	unassigned	unassigned	2	0	2	
+PWV_L	clinical	PWV (left)	unassigned	unassigned	1	0	1	
+VO2peak	clinical	VO2peak	M4	Haematology	2	1	1	
+Grip_strength_R	clinical	Grip strength (R)	unassigned	unassigned	1	0	1	
+WBC	clinical	WBC	M3	Lipids + haematology	2	1	1	
+Hb	clinical	Hemoglobin	M2	Haematology	1	0	1	
+Lymphocyte	clinical	Lymphocytes (%)	M4	Haematology	3	2	1	
+Monocyte	clinical	Monocytes (%)	M4	Haematology	2	1	1	
+Eosinophil	clinical	Eosinophils (%)	M4	Haematology	3	2	1	
+Basophil	clinical	Basophils (%)	M1	Glycaemic + inflammation / adipokines	2	1	1	
+Platelet	clinical	Platelets	M3	Lipids + haematology	4	3	1	
+Erythropoietin	clinical	Erythropoietin	M6	Haematology	3	0	3	

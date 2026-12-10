@@ -1,0 +1,441 @@
+arm	node	kind	edge	theta	beta
+MICT	Hct	clinical	True	0.9	0.08473913131245915
+HIIT	Muscle_mass	clinical	True	0.8	0.09091775090677226
+HIIT	Skeletal_muscle_mass	clinical	True	0.8	0.037873802919390326
+HIIT	Hct	clinical	True	0.76	0.07137194287890727
+HIIT	Phocaeicola_A_858004	taxon	True	0.72	0.04600649810043786
+MICT	Veillonella_A	taxon	True	0.72	0.03189208484887851
+MICT	Muscle_mass	clinical	True	0.7	0.05521825639129584
+MICT	Alistipes_A_871400 putredinis	taxon	True	0.68	-0.020259437049689938
+MICT	Fibrinogen	clinical	True	0.66	-0.022636788759673534
+HIIT	FMD	clinical	True	0.6	0.009491261616164128
+HIIT	Eubacterium_G ventriosum	taxon	True	0.58	-0.012426708657178
+MICT	Dysosmobacter	taxon	True	0.54	-0.02029537493539739
+MICT	Leptin	clinical	True	0.52	-0.019040915399960206
+HIIT	Blautia_A_141781 obeum	taxon	True	0.48	0.017269318982768712
+HIIT	HbA1c	clinical	True	0.48	-0.008411363929429002
+MICT	Onthenecus	taxon	True	0.44	0.015075862311356531
+MICT	SBP	clinical	True	0.42	-0.012031498045461346
+HIIT	Agathobacter faecis	taxon	False	0.4	-0.0
+HIIT	LDL	clinical	False	0.38	-0.0
+HIIT	Allisonella	taxon	True	0.36	0.004635165193851324
+MICT	Hb	clinical	False	0.34	0.0
+MICT	Romboutsia_B ilealis	taxon	True	0.34	0.003568413152359895
+MICT	Eubacterium_R	taxon	True	0.34	-0.0006205706431600702
+HIIT	Lymphocyte	clinical	False	0.32	0.0
+HIIT	Fibrinogen	clinical	False	0.32	0.0
+HIIT	Monocyte	clinical	False	0.3	0.0
+MICT	Agathobacter rectalis	taxon	False	0.3	0.0
+HIIT	Glucose	clinical	False	0.28	-0.0
+MICT	Sutterella wadsworthensis_A_565869	taxon	False	0.24	0.0
+MICT	Agathobacter faecis	taxon	False	0.24	0.0
+MICT	DBP	clinical	False	0.22	0.0
+HIIT	Anaerobutyricum soehngenii	taxon	False	0.2	0.0
+MICT	Turicibacter	taxon	False	0.2	0.0
+HIIT	VO2peak	clinical	False	0.2	0.0
+MICT	Anaerobutyricum soehngenii	taxon	False	0.18	0.0
+MICT	Monocyte	clinical	False	0.18	0.0
+HIIT	Acutalibacter	taxon	True	0.18	-0.002200724580120232
+MICT	Butyribacter	taxon	False	0.18	0.0
+HIIT	Leptin	clinical	False	0.16	0.0
+HIIT	Onthenecus	taxon	False	0.16	0.0
+MICT	Dorea_A	taxon	False	0.14	0.0
+HIIT	Anaerobutyricum	taxon	False	0.14	0.0
+MICT	Akkermansia muciniphila_D_776786	taxon	False	0.12	0.0
+HIIT	WBC	clinical	False	0.12	0.0
+MICT	Streptococcus vestibularis	taxon	False	0.12	0.0
+HIIT	Adiponectin	clinical	False	0.12	0.0
+MICT	Limivicinus	taxon	False	0.1	0.0
+HIIT	Grip_strength_R	clinical	False	0.1	0.0
+MICT	Bacteroides_H thetaiotaomicron	taxon	False	0.1	0.0
+HIIT	Dorea_A	taxon	False	0.1	0.0
+MICT	Faecousia	taxon	False	0.1	0.0
+MICT	RBC	clinical	False	0.1	0.0
+MICT	Alistipes_A_871400 communis	taxon	False	0.1	0.0
+MICT	Phocea	taxon	False	0.08	0.0
+MICT	Clostridium_T disporicum_203972	taxon	False	0.08	0.0
+HIIT	TNF_alpha	clinical	False	0.08	0.0
+MICT	Eubacterium_I	taxon	False	0.08	0.0
+HIIT	Clostridium_T disporicum_203972	taxon	False	0.08	0.0
+HIIT	Agathobacter rectalis	taxon	False	0.08	0.0
+MICT	Akkermansia	taxon	False	0.08	0.0
+MICT	Haemophilus_D_735815	taxon	False	0.08	0.0
+MICT	Romboutsia_B	taxon	False	0.06	0.0
+MICT	Ruminococcus_E	taxon	False	0.06	0.0
+MICT	Roseburia hominis	taxon	False	0.06	0.0
+MICT	Dysosmobacter welbionis	taxon	False	0.06	0.0
+MICT	Agathobacter_164117	taxon	False	0.06	0.0
+MICT	Copromorpha	taxon	False	0.06	0.0
+HIIT	HDL	clinical	False	0.06	0.0
+HIIT	Romboutsia_B ilealis	taxon	False	0.06	0.0
+HIIT	PWV_R	clinical	False	0.06	0.0
+HIIT	Eubacterium_R	taxon	False	0.06	0.0
+MICT	Anaerobutyricum	taxon	False	0.04	0.0
+MICT	Phocaeicola_A_858004 vulgatus	taxon	False	0.04	0.0
+MICT	Waist_circumference	clinical	False	0.04	0.0
+MICT	Skeletal_muscle_mass	clinical	False	0.04	0.0
+HIIT	Lawsonibacter asaccharolyticus	taxon	False	0.04	0.0
+HIIT	Mediterraneibacter_A_155507 faecis	taxon	False	0.04	0.0
+HIIT	Blautia_A_141781 massiliensis	taxon	False	0.04	0.0
+MICT	Grip_strength_R	clinical	False	0.04	0.0
+MICT	Gemmiger_A_73129 qucibialis	taxon	False	0.04	0.0
+HIIT	Parasutterella	taxon	False	0.04	0.0
+MICT	Lachnoclostridium_B	taxon	False	0.04	0.0
+MICT	Dialister	taxon	False	0.04	0.0
+MICT	Evtepia	taxon	False	0.04	0.0
+MICT	Allisonella	taxon	False	0.04	0.0
+HIIT	Hb	clinical	False	0.04	0.0
+HIIT	Alistipes_A_871400 shahii	taxon	False	0.04	0.0
+HIIT	Limivivens	taxon	False	0.04	0.0
+HIIT	Fimenecus	taxon	False	0.04	0.0
+HIIT	SBP	clinical	False	0.04	0.0
+MICT	Clostridium_T	taxon	False	0.02	0.0
+MICT	PWV_R	clinical	False	0.02	0.0
+MICT	FMD	clinical	False	0.02	0.0
+HIIT	Bifidobacterium bifidum	taxon	False	0.02	0.0
+MICT	Blautia_A_141781 caecimuris	taxon	False	0.02	0.0
+HIIT	Weissella_A_338544	taxon	False	0.02	0.0
+HIIT	Ruminococcus_C_58660	taxon	False	0.02	0.0
+HIIT	Enterococcus_B	taxon	False	0.02	0.0
+MICT	Bifidobacterium adolescentis	taxon	False	0.02	0.0
+HIIT	Turicibacter	taxon	False	0.02	0.0
+HIIT	Blautia_A_141781 caecimuris	taxon	False	0.02	0.0
+HIIT	Parabacteroides_B_862066 merdae	taxon	False	0.02	0.0
+HIIT	Parabacteroides_B_862066 distasonis	taxon	False	0.02	0.0
+MICT	Bifidobacterium pseudocatenulatum	taxon	False	0.02	0.0
+MICT	Ruminococcus_C_58660 callidus	taxon	False	0.02	0.0
+HIIT	Streptococcus vestibularis	taxon	False	0.02	0.0
+MICT	Glucose	clinical	False	0.02	0.0
+HIIT	CRP	clinical	False	0.02	0.0
+MICT	Escherichia_710834	taxon	False	0.02	0.0
+MICT	Lachnospira eligens	taxon	False	0.02	0.0
+MICT	Vescimonas coprocola	taxon	False	0.02	0.0
+HIIT	Lachnospira rogosae_A	taxon	False	0.02	0.0
+HIIT	Alistipes_A_871400 communis	taxon	False	0.02	0.0
+MICT	Catenibacterium	taxon	False	0.02	0.0
+MICT	Blautia_A_141780	taxon	False	0.02	0.0
+MICT	Barnesiella	taxon	False	0.02	0.0
+HIIT	Roseburia hominis	taxon	False	0.02	0.0
+HIIT	Pseudobutyricicoccus	taxon	False	0.02	0.0
+HIIT	DBP	clinical	False	0.02	0.0
+HIIT	PWV_L	clinical	False	0.02	0.0
+HIIT	Copromonas	taxon	False	0.02	0.0
+HIIT	Phocea	taxon	False	0.0	0.0
+HIIT	Phascolarctobacterium_A	taxon	False	0.0	0.0
+HIIT	Ruminococcus_E	taxon	False	0.0	0.0
+HIIT	Ruminococcus_D	taxon	False	0.0	0.0
+HIIT	Porcincola	taxon	False	0.0	0.0
+HIIT	Romboutsia_B	taxon	False	0.0	0.0
+HIIT	Schaedlerella	taxon	False	0.0	0.0
+HIIT	Ruthenibacterium	taxon	False	0.0	0.0
+HIIT	Ruminiclostridium_E	taxon	False	0.0	0.0
+HIIT	Ruminococcus_B	taxon	False	0.0	0.0
+HIIT	Prevotella	taxon	False	0.0	0.0
+HIIT	Roseburia	taxon	False	0.0	0.0
+HIIT	Faecalibacillus	taxon	False	0.0	0.0
+HIIT	Evtepia	taxon	False	0.0	0.0
+HIIT	Eubacterium_J	taxon	False	0.0	0.0
+HIIT	Eubacterium_I	taxon	False	0.0	0.0
+HIIT	Eubacterium_G	taxon	False	0.0	0.0
+HIIT	Escherichia_710834	taxon	False	0.0	0.0
+HIIT	Erysipelatoclostridium	taxon	False	0.0	0.0
+HIIT	Klebsiella_724518	taxon	False	0.0	0.0
+HIIT	Eisenbergiella	taxon	False	0.0	0.0
+HIIT	Eggerthella	taxon	False	0.0	0.0
+HIIT	Dysosmobacter	taxon	False	0.0	0.0
+HIIT	Dialister	taxon	False	0.0	0.0
+HIIT	Copromorpha	taxon	False	0.0	0.0
+HIIT	Coprococcus_A_187866	taxon	False	0.0	0.0
+HIIT	Coprococcus_A_121497	taxon	False	0.0	0.0
+HIIT	Collinsella	taxon	False	0.0	0.0
+HIIT	Enterocloster	taxon	False	0.0	0.0
+HIIT	Paraprevotella	taxon	False	0.0	0.0
+HIIT	Parabacteroides_B_862066	taxon	False	0.0	0.0
+HIIT	Oliverpabstia	taxon	False	0.0	0.0
+HIIT	Odoribacter_865974	taxon	False	0.0	0.0
+HIIT	Negativibacillus	taxon	False	0.0	0.0
+HIIT	Mediterraneibacter_A_155507	taxon	False	0.0	0.0
+HIIT	Limivicinus	taxon	False	0.0	0.0
+HIIT	Limiplasma	taxon	False	0.0	0.0
+HIIT	Faecalibacterium	taxon	False	0.0	0.0
+HIIT	Lachnospira	taxon	False	0.0	0.0
+HIIT	Lachnoclostridium_B	taxon	False	0.0	0.0
+HIIT	Intestinibacter	taxon	False	0.0	0.0
+HIIT	Haemophilus_D_735815	taxon	False	0.0	0.0
+HIIT	Gemmiger_A_73129	taxon	False	0.0	0.0
+HIIT	Fusicatenibacter	taxon	False	0.0	0.0
+HIIT	Faecousia	taxon	False	0.0	0.0
+HIIT	Faecalimonas	taxon	False	0.0	0.0
+HIIT	Lawsonibacter	taxon	False	0.0	0.0
+HIIT	Basophil	clinical	False	0.0	0.0
+HIIT	Eosinophil	clinical	False	0.0	0.0
+HIIT	RBC	clinical	False	0.0	0.0
+HIIT	Waist_circumference	clinical	False	0.0	0.0
+HIIT	Body_fat_pct	clinical	False	0.0	0.0
+HIIT	Body_fat_mass	clinical	False	0.0	0.0
+HIIT	BMI	clinical	False	0.0	0.0
+HIIT	Weight	clinical	False	0.0	0.0
+HIIT	IL_6	clinical	False	0.0	0.0
+HIIT	Coprobacter	taxon	False	0.0	0.0
+HIIT	Mediterraneibacter_A_155507 torques	taxon	False	0.0	0.0
+HIIT	Lachnospira eligens	taxon	False	0.0	0.0
+HIIT	Gemmiger_A_73129 qucibialis	taxon	False	0.0	0.0
+HIIT	Fusicatenibacter saccharivorans	taxon	False	0.0	0.0
+HIIT	Faecalimonas phoceensis	taxon	False	0.0	0.0
+HIIT	Faecalibacterium prausnitzii_C_71358	taxon	False	0.0	0.0
+HIIT	Faecalibacillus intestinalis	taxon	False	0.0	0.0
+HIIT	Evtepia gabavorous	taxon	False	0.0	0.0
+HIIT	Eubacterium_J plexicaudatum	taxon	False	0.0	0.0
+HIIT	FFA	clinical	False	0.0	0.0
+MICT	Fimenecus	taxon	False	0.0	0.0
+MICT	Faecalimonas	taxon	False	0.0	0.0
+MICT	Faecalibacterium	taxon	False	0.0	0.0
+MICT	Faecalibacillus	taxon	False	0.0	0.0
+MICT	Eubacterium_J	taxon	False	0.0	0.0
+MICT	Eubacterium_G	taxon	False	0.0	0.0
+MICT	Erysipelatoclostridium	taxon	False	0.0	0.0
+MICT	Enterococcus_B	taxon	False	0.0	0.0
+MICT	Enterocloster	taxon	False	0.0	0.0
+HIIT	Platelet	clinical	False	0.0	0.0
+MICT	Eggerthella	taxon	False	0.0	0.0
+MICT	Copromonas	taxon	False	0.0	0.0
+MICT	Coprococcus_A_187866	taxon	False	0.0	0.0
+MICT	Coprococcus_A_121497	taxon	False	0.0	0.0
+MICT	Collinsella	taxon	False	0.0	0.0
+MICT	Clostridium_Q_135822	taxon	False	0.0	0.0
+MICT	Clostridium_AQ	taxon	False	0.0	0.0
+MICT	Clostridium_A	taxon	False	0.0	0.0
+MICT	Butyricimonas	taxon	False	0.0	0.0
+MICT	Anaerostipes	taxon	False	0.0	0.0
+MICT	Eisenbergiella	taxon	False	0.0	0.0
+HIIT	Bacteroides_H cellulosilyticus	taxon	False	0.0	0.0
+HIIT	Bacteroides_H caccae	taxon	False	0.0	0.0
+HIIT	Angelakisella massiliensis	taxon	False	0.0	0.0
+HIIT	Anaerotignum faecicola	taxon	False	0.0	0.0
+HIIT	Anaerostipes hadrus	taxon	False	0.0	0.0
+HIIT	Alistipes_A_871404 indistinctus	taxon	False	0.0	0.0
+HIIT	Alistipes_A_871404 ihumii	taxon	False	0.0	0.0
+HIIT	Alistipes_A_871400 putredinis	taxon	False	0.0	0.0
+HIIT	Alistipes_A_871400 onderdonkii	taxon	False	0.0	0.0
+HIIT	Eggerthella lenta	taxon	False	0.0	0.0
+HIIT	Akkermansia muciniphila_D_776786	taxon	False	0.0	0.0
+HIIT	Agathobaculum butyriciproducens	taxon	False	0.0	0.0
+HIIT	Adlercreutzia equolifaciens	taxon	False	0.0	0.0
+HIIT	Victivallis	taxon	False	0.0	0.0
+HIIT	Vescimonas	taxon	False	0.0	0.0
+HIIT	Ventrimonas	taxon	False	0.0	0.0
+HIIT	Veillonella_A	taxon	False	0.0	0.0
+HIIT	Sutterella	taxon	False	0.0	0.0
+HIIT	Streptococcus	taxon	False	0.0	0.0
+HIIT	Sellimonas	taxon	False	0.0	0.0
+HIIT	Alistipes_A_871400 finegoldii	taxon	False	0.0	0.0
+HIIT	Dysosmobacter welbionis	taxon	False	0.0	0.0
+HIIT	Dorea_A longicatena	taxon	False	0.0	0.0
+HIIT	Dorea_A formicigenerans	taxon	False	0.0	0.0
+HIIT	Coprococcus_A_187866 catus	taxon	False	0.0	0.0
+HIIT	Clostridium_Q_135822 fessum	taxon	False	0.0	0.0
+HIIT	Clostridium_AQ innocuum	taxon	False	0.0	0.0
+HIIT	Clostridium_A leptum	taxon	False	0.0	0.0
+HIIT	Clostridium ramosum	taxon	False	0.0	0.0
+HIIT	Butyricimonas virosa	taxon	False	0.0	0.0
+HIIT	Bacteroides_H fragilis	taxon	False	0.0	0.0
+HIIT	Blautia_A_141781 faecis	taxon	False	0.0	0.0
+HIIT	Bilophila wadsworthia	taxon	False	0.0	0.0
+HIIT	Bifidobacterium pseudocatenulatum	taxon	False	0.0	0.0
+HIIT	Bifidobacterium longum	taxon	False	0.0	0.0
+HIIT	Bifidobacterium adolescentis	taxon	False	0.0	0.0
+HIIT	Barnesiella intestinihominis	taxon	False	0.0	0.0
+HIIT	Bacteroides_H uniformis	taxon	False	0.0	0.0
+HIIT	Bacteroides_H thetaiotaomicron	taxon	False	0.0	0.0
+HIIT	Bacteroides_H stercoris	taxon	False	0.0	0.0
+HIIT	Bacteroides_H ovatus	taxon	False	0.0	0.0
+HIIT	Butyricimonas faecihominis	taxon	False	0.0	0.0
+MICT	Sellimonas	taxon	False	0.0	0.0
+MICT	Schaedlerella	taxon	False	0.0	0.0
+MICT	Ruthenibacterium	taxon	False	0.0	0.0
+MICT	Ruminococcus_D	taxon	False	0.0	0.0
+MICT	Ruminococcus_C_58660	taxon	False	0.0	0.0
+MICT	Ruminococcus_B	taxon	False	0.0	0.0
+MICT	Ruminiclostridium_E	taxon	False	0.0	0.0
+MICT	Roseburia	taxon	False	0.0	0.0
+MICT	Pseudobutyricicoccus	taxon	False	0.0	0.0
+MICT	Prevotella	taxon	False	0.0	0.0
+MICT	Erythropoietin	clinical	False	0.0	0.0
+MICT	Phocaeicola_A_858004	taxon	False	0.0	0.0
+MICT	Phascolarctobacterium_A	taxon	False	0.0	0.0
+MICT	Parasutterella	taxon	False	0.0	0.0
+MICT	Paraprevotella	taxon	False	0.0	0.0
+MICT	Parabacteroides_B_862066	taxon	False	0.0	0.0
+MICT	Oliverpabstia	taxon	False	0.0	0.0
+MICT	Odoribacter_865974	taxon	False	0.0	0.0
+MICT	Negativibacillus	taxon	False	0.0	0.0
+MICT	Mediterraneibacter_A_155507	taxon	False	0.0	0.0
+MICT	Limivivens	taxon	False	0.0	0.0
+MICT	Limiplasma	taxon	False	0.0	0.0
+MICT	Porcincola	taxon	False	0.0	0.0
+MICT	Bifidobacterium bifidum	taxon	False	0.0	0.0
+MICT	Barnesiella intestinihominis	taxon	False	0.0	0.0
+MICT	Bacteroides_H uniformis	taxon	False	0.0	0.0
+MICT	Bacteroides_H stercoris	taxon	False	0.0	0.0
+MICT	Bacteroides_H ovatus	taxon	False	0.0	0.0
+MICT	Bacteroides_H fragilis	taxon	False	0.0	0.0
+MICT	Bacteroides_H cellulosilyticus	taxon	False	0.0	0.0
+MICT	Bacteroides_H caccae	taxon	False	0.0	0.0
+MICT	Angelakisella massiliensis	taxon	False	0.0	0.0
+MICT	Anaerotignum faecicola	taxon	False	0.0	0.0
+MICT	Anaerostipes hadrus	taxon	False	0.0	0.0
+MICT	Streptococcus	taxon	False	0.0	0.0
+MICT	Alistipes_A_871404 ihumii	taxon	False	0.0	0.0
+MICT	Alistipes_A_871400 shahii	taxon	False	0.0	0.0
+MICT	Alistipes_A_871400 onderdonkii	taxon	False	0.0	0.0
+MICT	Alistipes_A_871400 finegoldii	taxon	False	0.0	0.0
+MICT	Agathobaculum butyriciproducens	taxon	False	0.0	0.0
+MICT	Adlercreutzia equolifaciens	taxon	False	0.0	0.0
+MICT	Weissella_A_338544	taxon	False	0.0	0.0
+MICT	Victivallis	taxon	False	0.0	0.0
+MICT	Vescimonas	taxon	False	0.0	0.0
+MICT	Ventrimonas	taxon	False	0.0	0.0
+MICT	Sutterella	taxon	False	0.0	0.0
+MICT	Alistipes_A_871404 indistinctus	taxon	False	0.0	0.0
+HIIT	Phascolarctobacterium_A faecium	taxon	False	0.0	0.0
+HIIT	Paraprevotella clara	taxon	False	0.0	0.0
+HIIT	Odoribacter splanchnicus	taxon	False	0.0	0.0
+HIIT	Negativibacillus massiliensis	taxon	False	0.0	0.0
+MICT	Alistipes_A_871404	taxon	False	0.0	0.0
+MICT	Alistipes_A_871400	taxon	False	0.0	0.0
+MICT	Agathobaculum	taxon	False	0.0	0.0
+MICT	Adlercreutzia_404257	taxon	False	0.0	0.0
+MICT	Acutalibacter	taxon	False	0.0	0.0
+MICT	Acetatifactor	taxon	False	0.0	0.0
+MICT	Lawsonibacter	taxon	False	0.0	0.0
+MICT	Coprobacter	taxon	False	0.0	0.0
+HIIT	Resistin	clinical	False	0.0	0.0
+MICT	Fusicatenibacter	taxon	False	0.0	0.0
+HIIT	Phocaeicola_A_858004 dorei	taxon	False	0.0	0.0
+MICT	Borkfalkia	taxon	False	0.0	0.0
+MICT	Blautia_A_141781	taxon	False	0.0	0.0
+MICT	Bilophila	taxon	False	0.0	0.0
+MICT	Bifidobacterium_388775	taxon	False	0.0	0.0
+MICT	Bariatricus	taxon	False	0.0	0.0
+MICT	Bacteroides_H	taxon	False	0.0	0.0
+MICT	Angelakisella	taxon	False	0.0	0.0
+HIIT	Erythropoietin	clinical	False	0.0	0.0
+MICT	Lachnospira	taxon	False	0.0	0.0
+MICT	Klebsiella_724518	taxon	False	0.0	0.0
+MICT	Intestinibacter	taxon	False	0.0	0.0
+MICT	Gemmiger_A_73129	taxon	False	0.0	0.0
+MICT	Alloprevotella	taxon	False	0.0	0.0
+HIIT	TG	clinical	False	0.0	0.0
+HIIT	TC	clinical	False	0.0	0.0
+HIIT	Insulin	clinical	False	0.0	0.0
+HIIT	Vescimonas coprocola	taxon	False	0.0	0.0
+HIIT	Sutterella wadsworthensis_A_565869	taxon	False	0.0	0.0
+HIIT	Streptococcus parasanguinis	taxon	False	0.0	0.0
+HIIT	Phocaeicola_A_858004 coprocola	taxon	False	0.0	0.0
+HIIT	Schaedlerella glycyrrhizinilytica_A	taxon	False	0.0	0.0
+HIIT	Ruthenibacterium lactatiformans	taxon	False	0.0	0.0
+HIIT	Ruminococcus_D bicirculans	taxon	False	0.0	0.0
+HIIT	Ruminococcus_C_58660 callidus	taxon	False	0.0	0.0
+HIIT	Ruminiclostridium_E siraeum	taxon	False	0.0	0.0
+HIIT	Roseburia inulinivorans	taxon	False	0.0	0.0
+HIIT	Prevotella stercorea	taxon	False	0.0	0.0
+HIIT	Prevotella copri	taxon	False	0.0	0.0
+HIIT	Phocaeicola_A_858004 vulgatus	taxon	False	0.0	0.0
+HIIT	Phocaeicola_A_858004 plebeius	taxon	False	0.0	0.0
+MICT	Anaerotignum_189125	taxon	False	0.0	0.0
+HIIT	Sellimonas intestinalis	taxon	False	0.0	0.0
+HIIT	Agathobacter_164117	taxon	False	0.0	0.0
+HIIT	Adlercreutzia_404257	taxon	False	0.0	0.0
+HIIT	Acetatifactor	taxon	False	0.0	0.0
+MICT	Anaerotruncus	taxon	False	0.0	0.0
+MICT	Platelet	clinical	False	0.0	0.0
+MICT	Basophil	clinical	False	0.0	0.0
+MICT	Eosinophil	clinical	False	0.0	0.0
+MICT	Lymphocyte	clinical	False	0.0	0.0
+MICT	WBC	clinical	False	0.0	0.0
+MICT	VO2peak	clinical	False	0.0	0.0
+MICT	Bifidobacterium longum	taxon	False	0.0	0.0
+MICT	Body_fat_pct	clinical	False	0.0	0.0
+MICT	Body_fat_mass	clinical	False	0.0	0.0
+MICT	BMI	clinical	False	0.0	0.0
+MICT	Weight	clinical	False	0.0	0.0
+MICT	Resistin	clinical	False	0.0	0.0
+MICT	Adiponectin	clinical	False	0.0	0.0
+MICT	TNF_alpha	clinical	False	0.0	0.0
+MICT	IL_6	clinical	False	0.0	0.0
+MICT	CRP	clinical	False	0.0	0.0
+MICT	FFA	clinical	False	0.0	0.0
+MICT	LDL	clinical	False	0.0	0.0
+MICT	PWV_L	clinical	False	0.0	0.0
+HIIT	Clostridium_T	taxon	False	0.0	0.0
+HIIT	Clostridium_Q_135822	taxon	False	0.0	0.0
+HIIT	Clostridium_AQ	taxon	False	0.0	0.0
+HIIT	Clostridium_A	taxon	False	0.0	0.0
+HIIT	Catenibacterium	taxon	False	0.0	0.0
+HIIT	Butyricimonas	taxon	False	0.0	0.0
+HIIT	Butyribacter	taxon	False	0.0	0.0
+HIIT	Borkfalkia	taxon	False	0.0	0.0
+HIIT	Blautia_A_141781	taxon	False	0.0	0.0
+HIIT	Blautia_A_141780	taxon	False	0.0	0.0
+HIIT	Bilophila	taxon	False	0.0	0.0
+HIIT	Agathobaculum	taxon	False	0.0	0.0
+HIIT	Barnesiella	taxon	False	0.0	0.0
+HIIT	Bariatricus	taxon	False	0.0	0.0
+HIIT	Bacteroides_H	taxon	False	0.0	0.0
+HIIT	Angelakisella	taxon	False	0.0	0.0
+HIIT	Anaerotruncus	taxon	False	0.0	0.0
+HIIT	Anaerotignum_189125	taxon	False	0.0	0.0
+HIIT	Anaerostipes	taxon	False	0.0	0.0
+HIIT	Alloprevotella	taxon	False	0.0	0.0
+HIIT	Alistipes_A_871404	taxon	False	0.0	0.0
+HIIT	Alistipes_A_871400	taxon	False	0.0	0.0
+HIIT	Akkermansia	taxon	False	0.0	0.0
+HIIT	Bifidobacterium_388775	taxon	False	0.0	0.0
+MICT	Lawsonibacter asaccharolyticus	taxon	False	0.0	0.0
+MICT	Lachnospira rogosae_A	taxon	False	0.0	0.0
+MICT	Fusicatenibacter saccharivorans	taxon	False	0.0	0.0
+MICT	Faecalimonas phoceensis	taxon	False	0.0	0.0
+MICT	Faecalibacterium prausnitzii_C_71358	taxon	False	0.0	0.0
+MICT	Faecalibacillus intestinalis	taxon	False	0.0	0.0
+MICT	Evtepia gabavorous	taxon	False	0.0	0.0
+MICT	Eubacterium_J plexicaudatum	taxon	False	0.0	0.0
+MICT	Eubacterium_G ventriosum	taxon	False	0.0	0.0
+MICT	Eggerthella lenta	taxon	False	0.0	0.0
+MICT	Dorea_A longicatena	taxon	False	0.0	0.0
+MICT	HDL	clinical	False	0.0	0.0
+MICT	Coprococcus_A_187866 catus	taxon	False	0.0	0.0
+MICT	Clostridium_Q_135822 fessum	taxon	False	0.0	0.0
+MICT	Clostridium_AQ innocuum	taxon	False	0.0	0.0
+MICT	Clostridium_A leptum	taxon	False	0.0	0.0
+MICT	Clostridium ramosum	taxon	False	0.0	0.0
+MICT	Butyricimonas virosa	taxon	False	0.0	0.0
+MICT	Butyricimonas faecihominis	taxon	False	0.0	0.0
+MICT	Blautia_A_141781 obeum	taxon	False	0.0	0.0
+MICT	Blautia_A_141781 massiliensis	taxon	False	0.0	0.0
+MICT	Blautia_A_141781 faecis	taxon	False	0.0	0.0
+MICT	Bilophila wadsworthia	taxon	False	0.0	0.0
+MICT	Dorea_A formicigenerans	taxon	False	0.0	0.0
+MICT	TG	clinical	False	0.0	0.0
+MICT	TC	clinical	False	0.0	0.0
+MICT	Insulin	clinical	False	0.0	0.0
+MICT	HbA1c	clinical	False	0.0	0.0
+MICT	Streptococcus parasanguinis	taxon	False	0.0	0.0
+MICT	Sellimonas intestinalis	taxon	False	0.0	0.0
+MICT	Schaedlerella glycyrrhizinilytica_A	taxon	False	0.0	0.0
+MICT	Ruthenibacterium lactatiformans	taxon	False	0.0	0.0
+MICT	Ruminococcus_D bicirculans	taxon	False	0.0	0.0
+MICT	Ruminiclostridium_E siraeum	taxon	False	0.0	0.0
+MICT	Roseburia inulinivorans	taxon	False	0.0	0.0
+MICT	Mediterraneibacter_A_155507 faecis	taxon	False	0.0	0.0
+MICT	Prevotella copri	taxon	False	0.0	0.0
+MICT	Phocaeicola_A_858004 plebeius	taxon	False	0.0	0.0
+MICT	Phocaeicola_A_858004 dorei	taxon	False	0.0	0.0
+MICT	Phocaeicola_A_858004 coprocola	taxon	False	0.0	0.0
+MICT	Phascolarctobacterium_A faecium	taxon	False	0.0	0.0
+MICT	Paraprevotella clara	taxon	False	0.0	0.0
+MICT	Parabacteroides_B_862066 merdae	taxon	False	0.0	0.0
+MICT	Parabacteroides_B_862066 distasonis	taxon	False	0.0	0.0
+MICT	Odoribacter splanchnicus	taxon	False	0.0	0.0
+MICT	Negativibacillus massiliensis	taxon	False	0.0	0.0
+MICT	Mediterraneibacter_A_155507 torques	taxon	False	0.0	0.0
+MICT	Prevotella stercorea	taxon	False	0.0	0.0

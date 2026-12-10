@@ -1,0 +1,2 @@
+spieceasi_theta	spieceasi_edges	spieceasi_taxon_clinical	spearman_theta	spearman_nodes	spearman_edges	spearman_taxon_clinical	shared	shared_same_sign	shared_taxon_clinical	expected_by_chance	hypergeom_P	spearman_modules	spearman_Z_Q
+0.47	176	58	0.62	104	151	49	80	77	24	4.275418275418275	5.122896906990875e-90	6	6.039877667917399

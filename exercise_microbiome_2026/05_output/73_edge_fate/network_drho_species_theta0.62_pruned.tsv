@@ -1,0 +1,133 @@
+u	v	kind	theta_ref	beta_ref	theta_other	beta_other	change	fate	maintained
+Agathobacter faecis	Fusicatenibacter saccharivorans	taxon–taxon	1.0	0.7353383458646616	0.02	0.25874125874125875	-0.4765970871234029	lost	False
+Agathobacter rectalis	Clostridium_A leptum	taxon–taxon	0.94	-0.7235294117647059	0.0	0.0	-0.7235294117647059	lost	False
+Agathobacter rectalis	CRP	taxon–clinical	0.84	-0.5696507956764405	0.0	0.0	-0.5696507956764405	lost	False
+Agathobaculum butyriciproducens	Bacteroides_H thetaiotaomicron	taxon–taxon	0.94	-0.5947826086956521	0.0	0.045454545454545456	-0.6402371541501976	lost	False
+Agathobaculum butyriciproducens	CAG-41 sp001941225	taxon–taxon	0.9	0.5592307692307692	0.0	-0.3090909090909091	-0.8683216783216783	lost	False
+Agathobaculum butyriciproducens	Dysosmobacter welbionis	taxon–taxon	0.8	-0.575098814229249	0.0	0.1	-0.675098814229249	lost	False
+Agathobaculum butyriciproducens	Unclassified Lachnospiraceae	taxon–taxon	0.72	0.5008547008547009	0.0	-0.17482517482517482	-0.6756798756798756	lost	False
+Agathobaculum butyriciproducens	Unclassified Porcincola	taxon–taxon	0.88	0.6002258610954263	0.0	-0.05454545454545454	-0.6547713156408809	lost	False
+Alistipes_A_871400 putredinis	CAG-41 sp001941225	taxon–taxon	0.86	-0.6617647058823529	0.0	-0.14285714285714285	-0.51890756302521	lost	False
+Alistipes_A_871400 putredinis	Lachnospira rogosae_A	taxon–taxon	0.64	-0.5025799793601651	0.0	0.0	-0.5025799793601651	lost	False
+Anaerostipes hadrus	Clostridium_A leptum	taxon–taxon	0.74	-0.5543859649122806	0.0	0.0	-0.5543859649122806	lost	False
+Anaerostipes hadrus	Faecalibacterium prausnitzii_C_71358	taxon–taxon	0.68	0.4694017094017094	0.14	0.5384615384615384	0.06905982905982905	lost	False
+Anaerostipes hadrus	Fusicatenibacter saccharivorans	taxon–taxon	0.9	0.543931623931624	0.58	0.6783216783216783	0.13439005439005436	retained	True
+Bacteroides_H caccae	Mediterraneibacter_A_155507 torques	taxon–taxon	0.96	0.7529411764705882	0.0	-0.3575757575757576	-1.1105169340463459	lost	False
+Bacteroides_H caccae	Unclassified Blautia_A_141780	taxon–taxon	0.62	0.6087912087912087	0.0	0.0	-0.6087912087912087	lost	False
+Bacteroides_H caccae	TG	taxon–clinical	1.0	0.6790124890200595	0.02	-0.02727272727272727	-0.7062852162927867	lost	False
+Bacteroides_H caccae	TNF_alpha	taxon–clinical	0.9	-0.6480519480519481	0.0	0.2636363636363636	-0.9116883116883117	lost	False
+Bacteroides_H fragilis	Unclassified Blautia_A_141781	taxon–taxon	0.7	-0.6102941176470589	0.0	-0.05	-0.5602941176470588	lost	False
+Bacteroides_H fragilis	Grip_strength_R	taxon–clinical	0.88	0.6421568627450981	0.0	0.2909090909090909	-0.3512477718360072	lost	False
+Bacteroides_H ovatus	Lawsonibacter asaccharolyticus	taxon–taxon	0.98	0.7007223942208463	0.0	0.0	-0.7007223942208463	lost	False
+Bacteroides_H thetaiotaomicron	Dysosmobacter welbionis	taxon–taxon	1.0	0.7573913043478261	0.08	0.4909090909090909	-0.2664822134387352	lost	False
+Bacteroides_H thetaiotaomicron	Unclassified Enterocloster	taxon–taxon	1.0	0.7970588235294118	0.0	0.030303030303030304	-0.7667557932263815	lost	False
+Bacteroides_H uniformis	Lachnospira rogosae_A	taxon–taxon	0.9	-0.5398290598290598	0.0	0.11666666666666667	-0.6564957264957265	lost	False
+Bacteroides_H uniformis	Streptococcus vestibularis	taxon–taxon	0.72	-0.4938461538461538	0.0	-0.01098901098901099	-0.4828571428571428	lost	False
+Bacteroides_H uniformis	Body_fat_mass	taxon–clinical	0.62	-0.4588362419494504	0.0	-0.04945054945054945	-0.40938569249890094	lost	False
+Bacteroides_H uniformis	Body_fat_pct	taxon–clinical	0.78	-0.5067155067155067	0.0	-0.027472527472527472	-0.4792429792429792	lost	False
+Bifidobacterium longum	ER4 sp000765235	taxon–taxon	0.62	-0.5441176470588235	0.0	0.0	-0.5441176470588235	lost	False
+Bifidobacterium longum	Mediterraneibacter_A_155507 faecis	taxon–taxon	0.62	-0.5735294117647058	0.0	0.0	-0.5735294117647058	lost	False
+Bifidobacterium longum	Unclassified Blautia_A_141780	taxon–taxon	0.84	-0.5661764705882353	0.0	0.0	-0.5661764705882353	lost	False
+Bifidobacterium longum	Unclassified Blautia_A_141781	taxon–taxon	0.66	-0.4721739130434783	0.02	0.09090909090909091	-0.5630830039525692	lost	False
+Bifidobacterium longum	Lawsonibacter asaccharolyticus	taxon–taxon	0.78	0.6176470588235294	0.0	0.0	-0.6176470588235294	lost	False
+Bifidobacterium pseudocatenulatum	Sutterella wadsworthensis_A_565869	taxon–taxon	1.0	0.8035714285714286	0.0	0.0	-0.8035714285714286	lost	False
+Bifidobacterium pseudocatenulatum	Ruthenibacterium lactatiformans	taxon–taxon	0.68	-0.5823529411764706	0.0	0.0	-0.5823529411764706	lost	False
+Bilophila wadsworthia	Lachnospira eligens	taxon–taxon	0.96	-0.5879446640316206	0.0	-0.4666666666666667	-0.12127799736495393	lost	False
+Bilophila wadsworthia	Ruminococcus_C_58660 callidus	taxon–taxon	0.74	-0.8272727272727273	0.0	0.0	-0.8272727272727273	lost	False
+Blautia_A_141781 faecis	Lachnospira eligens	taxon–taxon	1.0	0.6362393162393163	0.0	0.14285714285714285	-0.49338217338217344	lost	False
+Blautia_A_141781 faecis	Streptococcus vestibularis	taxon–taxon	1.0	0.6246153846153846	0.1	0.40559440559440557	-0.219020979020979	lost	False
+Blautia_A_141781 faecis	Unclassified Blautia_A_141781	taxon–taxon	0.64	0.5041050903119869	0.0	-0.04195804195804196	-0.5460631322700289	lost	False
+Blautia_A_141781 faecis	FFA	taxon–clinical	0.78	0.46469622331691296	0.0	0.1048951048951049	-0.35980111842180806	lost	False
+Blautia_A_141781 massiliensis	Enterocloster sp000431375	taxon–taxon	0.76	0.5403726708074534	0.0	0.38333333333333336	-0.15703933747412008	lost	False
+Blautia_A_141781 massiliensis	Unclassified Blautia_A_141781	taxon–taxon	0.66	0.5165217391304348	0.56	0.7212121212121212	0.20469038208168644	retained	True
+Blautia_A_141781 massiliensis	Unclassified Ruminococcus_B	taxon–taxon	0.66	0.5833333333333334	0.0	-0.2857142857142857	-0.8690476190476191	lost	False
+Blautia_A_141781 obeum	TC	taxon–clinical	1.0	-0.5920369411305211	0.06	0.5000092953216655	-1.0920462364521866	lost	False
+CAG-41 sp001941225	Ruminococcus_D bicirculans	taxon–taxon	0.72	0.5428571428571428	0.0	0.0	-0.5428571428571428	lost	False
+Clostridium_A leptum	Gemmiger_A_73129 qucibialis	taxon–taxon	0.88	0.6588235294117647	0.0	0.0	-0.6588235294117647	lost	False
+Clostridium_Q_135822 fessum	Copromonas sp900066535	taxon–taxon	0.66	0.525691699604743	0.0	0.006060606060606061	-0.519631093544137	lost	False
+Clostridium_Q_135822 fessum	Roseburia inulinivorans	taxon–taxon	0.78	0.5699248120300752	0.0	0.0	-0.5699248120300752	lost	False
+Copromonas sp900066535	Enterocloster sp000431375	taxon–taxon	1.0	0.7786561264822134	0.0	0.006060606060606061	-0.7725955204216073	lost	False
+Copromonas sp900066535	Unclassified Clostridium_T	taxon–taxon	0.68	-0.6205882352941177	0.0	-0.5714285714285714	-0.049159663865546266	lost	False
+Copromonas sp900066535	Unclassified Faecalibacterium	taxon–taxon	0.74	0.5365612648221344	0.02	0.4727272727272727	-0.06383399209486168	lost	False
+Copromonas sp900066535	Insulin	taxon–clinical	0.68	-0.5083713971014951	0.0	-0.17312117807971797	-0.3352502190217772	lost	False
+Dorea_A formicigenerans	Phocaeicola_A_858004 plebeius	taxon–taxon	0.82	0.7307692307692307	0.0	0.0	-0.7307692307692307	lost	False
+Dorea_A formicigenerans	Unclassified Anaerobutyricum	taxon–taxon	1.0	0.6984754376058724	0.0	0.0	-0.6984754376058724	lost	False
+Dorea_A formicigenerans	Unclassified Blautia_A_141780	taxon–taxon	0.76	-0.611764705882353	0.0	0.0	-0.611764705882353	lost	False
+Dysosmobacter sp000403435	Romboutsia_B ilealis	taxon–taxon	0.88	-0.6285714285714286	0.0	-0.5952380952380952	-0.033333333333333326	lost	False
+Dysosmobacter sp000403435	Ruminococcus_D bicirculans	taxon–taxon	0.68	0.6205882352941177	0.0	0.0	-0.6205882352941177	lost	False
+Dysosmobacter welbionis	Mediterraneibacter_A_155507 torques	taxon–taxon	0.62	0.5456140350877193	0.0	0.18181818181818182	-0.3637958532695375	lost	False
+Dysosmobacter welbionis	Parabacteroides_B_862066 distasonis	taxon–taxon	0.98	0.6668548842461886	0.0	0.17272727272727273	-0.4941276115189158	lost	False
+Dysosmobacter welbionis	Unclassified Lawsonibacter	taxon–taxon	0.94	0.5930769230769231	0.0	-0.07878787878787878	-0.6718648018648018	lost	False
+ER4 sp000765235	Unclassified Eisenbergiella	taxon–taxon	0.9	0.6243550051599587	0.0	0.0	-0.6243550051599587	lost	False
+Enterocloster sp000431375	Unclassified Faecalibacterium	taxon–taxon	0.98	0.6363636363636364	0.0	-0.030303030303030304	-0.6666666666666666	lost	False
+Eubacterium_G ventriosum	Resistin	taxon–clinical	0.8	0.5654135338345865	0.0	-0.18787878787878787	-0.7532923217133743	lost	False
+Evtepia gabavorous	Ruthenibacterium lactatiformans	taxon–taxon	0.82	0.6160990712074303	0.0	0.0	-0.6160990712074303	lost	False
+Evtepia gabavorous	TNF_alpha	taxon–clinical	0.74	-0.5177865612648221	0.0	0.0	-0.5177865612648221	lost	False
+Evtepia gabavorous	Lymphocyte	taxon–clinical	0.68	0.516798418972332	0.0	0.0	-0.516798418972332	lost	False
+Faecalibacterium prausnitzii_C_71358	Unclassified Faecalibacterium	taxon–taxon	0.92	0.5972649572649573	0.28	0.5034965034965035	-0.09376845376845377	weakened	True
+Faecalibacterium prausnitzii_C_71358	HDL	taxon–clinical	0.84	-0.58160190159232	0.0	0.07355527917552636	-0.6551571807678463	lost	False
+Faecalibacterium prausnitzii_C_71358	FFA	taxon–clinical	0.64	0.4590964590964591	0.0	-0.40559440559440557	-0.8646908646908646	lost	False
+Faecousia sp000434635	Unclassified Bariatricus	taxon–taxon	0.64	-0.6527472527472528	0.0	0.0	-0.6527472527472528	lost	False
+Faecousia sp000434635	LDL	taxon–clinical	0.72	-0.5624355005159959	0.0	0.0	-0.5624355005159959	lost	False
+Faecousia sp000434635	TNF_alpha	taxon–clinical	0.94	-0.7089783281733746	0.0	0.0	-0.7089783281733746	lost	False
+Faecousia sp000434635	VO2peak	taxon–clinical	0.78	-0.6264189886480909	0.0	0.0	-0.6264189886480909	lost	False
+Gemmiger_A_73129 qucibialis	Streptococcus vestibularis	taxon–taxon	0.72	0.6135338345864662	0.0	0.3	-0.31353383458646616	lost	False
+Gemmiger_A_73129 qucibialis	Resistin	taxon–clinical	0.66	0.525974025974026	0.0	-0.18333333333333332	-0.7093073593073593	lost	False
+Lachnospira eligens	Phascolarctobacterium_A faecium	taxon–taxon	0.88	-0.6558823529411765	0.0	0.0	-0.6558823529411765	lost	False
+Lachnospira eligens	FFA	taxon–clinical	0.76	0.4905982905982906	0.1	-0.4666666666666667	-0.9572649572649572	lost	False
+Lachnospira rogosae_A	Parabacteroides_B_862066 distasonis	taxon–taxon	1.0	-0.7043478260869566	0.0	0.00909090909090909	-0.7134387351778656	lost	False
+Mediterraneibacter_A_155507 faecis	Unclassified Blautia_A_141781	taxon–taxon	0.76	0.625	0.0	0.0	-0.625	lost	False
+Mediterraneibacter_A_155507 torques	Unclassified Blautia_A_141780	taxon–taxon	0.96	0.7088235294117647	0.0	-0.047619047619047616	-0.7564425770308123	lost	False
+Mediterraneibacter_A_155507 torques	Ruthenibacterium lactatiformans	taxon–taxon	0.62	0.5479876160990712	0.12	0.503030303030303	-0.04495731306876816	lost	False
+Mediterraneibacter_A_155507 torques	TNF_alpha	taxon–clinical	0.9	-0.5889328063241107	0.0	-0.22637362637362637	-0.36255917995048437	lost	False
+Parabacteroides_B_862066 distasonis	Skeletal_muscle_mass	taxon–clinical	0.68	-0.5131677323208534	0.0	0.1036389351673482	-0.6168066674882017	lost	False
+Parabacteroides_B_862066 merdae	Monocyte	taxon–clinical	0.88	0.6170835012044271	0.02	-0.37690143708164003	-0.9939849382860672	lost	False
+Phascolarctobacterium_A faecium	Unclassified Bacteroides_H	taxon–taxon	0.94	0.6740196078431373	0.0	0.0	-0.6740196078431373	lost	False
+Phocaeicola_A_858004 vulgatus	Romboutsia_B ilealis	taxon–taxon	0.68	-0.5069169960474308	0.0	0.04945054945054945	-0.5563675454979803	lost	False
+Phocaeicola_A_858004 vulgatus	TNF_alpha	taxon–clinical	0.74	-0.5321739130434783	0.0	0.002197802197802198	-0.5343717152412805	lost	False
+Prevotella copri	Muscle_mass	taxon–clinical	0.74	-0.5715542150147593	0.0	0.16868694244915797	-0.7402411574639173	lost	False
+Romboutsia_B ilealis	Unclassified Anaerobutyricum	taxon–taxon	0.66	0.5029059829059829	0.08	0.4818181818181818	-0.02108780108780106	lost	False
+Roseburia inulinivorans	Lawsonibacter asaccharolyticus	taxon–taxon	0.86	-0.6676470588235294	0.0	0.0	-0.6676470588235294	lost	False
+Roseburia inulinivorans	LDL	taxon–clinical	0.64	-0.5313382269904009	0.0	0.0	-0.5313382269904009	lost	False
+Roseburia inulinivorans	Basophil	taxon–clinical	1.0	-0.6715894441302395	0.0	0.0	-0.6715894441302395	lost	False
+Ruminococcus_D bicirculans	Unclassified Lachnospira	taxon–taxon	0.84	0.6691176470588235	0.0	0.0	-0.6691176470588235	lost	False
+Streptococcus vestibularis	HDL	taxon–clinical	0.64	-0.48160226243091225	0.02	0.33482663285687775	-0.8164288952877901	lost	False
+Sutterella wadsworthensis_A_565869	Ruthenibacterium lactatiformans	taxon–taxon	0.62	-0.6321428571428571	0.0	0.0	-0.6321428571428571	lost	False
+Sutterella wadsworthensis_A_565869	Muscle_mass	taxon–clinical	0.98	-0.7111646233753575	0.0	0.1673654817511446	-0.8785301051265021	lost	False
+Sutterella wadsworthensis_A_565869	Lymphocyte	taxon–clinical	0.7	-0.5578947368421052	0.0	-0.21666666666666667	-0.34122807017543855	lost	False
+UBA1417 sp003531055	HbA1c	taxon–clinical	0.62	0.5864841071270285	0.0	-0.23034110636021418	-0.8168252134872427	lost	False
+Unclassified Anaerobutyricum	Unclassified Blautia_A_141780	taxon–taxon	0.78	-0.5596491228070175	0.0	0.0	-0.5596491228070175	lost	False
+Unclassified Bariatricus	WBC	taxon–clinical	0.64	0.5706914344685242	0.0	0.03647433262080387	-0.5342171018477203	lost	False
+Unclassified Blautia_A_141780	TNF_alpha	taxon–clinical	0.9	-0.6	0.0	-0.4	-0.19999999999999996	lost	False
+Unclassified Clostridium_T	Fibrinogen	taxon–clinical	0.94	-0.6137646165523434	0.0	0.050228834147494544	-0.663993450699838	lost	False
+Unclassified Collinsella	TC	taxon–clinical	0.72	-0.4846101514595333	0.04	0.4937281711658766	-0.9783383226254099	lost	False
+Unclassified Enterocloster	Unclassified Porcincola	taxon–taxon	0.78	-0.7762237762237763	0.0	0.0	-0.7762237762237763	lost	False
+Unclassified Escherichia_710834	Monocyte	taxon–clinical	0.98	-0.5879939203925286	0.0	-0.027510342394036474	-0.5604835779984921	lost	False
+Unclassified Eubacterium_I	FFA	taxon–clinical	0.62	0.5518796992481203	0.0	-0.20909090909090908	-0.7609706083390294	lost	False
+Unclassified Faecalibacterium	LDL	taxon–clinical	0.7	0.49977103314679244	0.04	0.24518426391842119	-0.25458676922837126	lost	False
+Unclassified Gemmiger_A_73129	Unclassified Lachnospira	taxon–taxon	0.66	0.5049407114624506	0.0	0.2619047619047619	-0.24303594955768865	lost	False
+Unclassified Intestinibacter	Grip_strength_R	taxon–clinical	0.7	-0.5807017543859649	0.0	0.045454545454545456	-0.6261562998405104	lost	False
+Unclassified Intestinibacter	Monocyte	taxon–clinical	0.98	0.7134708892196473	0.0	0.004555820475782052	-0.7089150687438652	lost	False
+Unclassified Lachnospiraceae	Lawsonibacter asaccharolyticus	taxon–taxon	0.62	-0.5548872180451128	0.0	-0.21428571428571427	-0.34060150375939846	lost	False
+Unclassified Lachnospiraceae	Resistin	taxon–clinical	0.8	0.4953475643130816	0.0	0.22857142857142856	-0.26677613574165304	lost	False
+Unclassified Lachnospiraceae	WBC	taxon–clinical	0.72	0.5055426350886871	0.06	0.3699733380824878	-0.13556929700619935	lost	False
+Unclassified Lawsonibacter	Unclassified Porcincola	taxon–taxon	0.88	-0.6250705815923208	0.0	0.38095238095238093	-1.0060229625447017	lost	False
+Unclassified Lawsonibacter	Ruthenibacterium lactatiformans	taxon–taxon	0.84	0.5640880858272163	0.02	0.3575757575757576	-0.20651232825145865	lost	False
+Unclassified Porcincola	Lawsonibacter asaccharolyticus	taxon–taxon	0.68	-0.6053921568627451	0.0	0.0	-0.6053921568627451	lost	False
+Unclassified Porcincola	WBC	taxon–clinical	0.78	0.5691699604743083	0.0	0.2127669402880226	-0.3564030201862858	lost	False
+Ruthenibacterium lactatiformans	Insulin	taxon–clinical	1.0	0.7399040114308685	0.0	-0.44242424242424244	-1.182328253855111	lost	False
+Ruthenibacterium lactatiformans	TNF_alpha	taxon–clinical	1.0	-0.6973461321287409	0.0	0.24848484848484848	-0.9458309806135894	lost	False
+Ruthenibacterium lactatiformans	Lymphocyte	taxon–clinical	0.66	0.5388308602328614	0.0	0.22424242424242424	-0.3145884359904372	lost	False
+Lawsonibacter asaccharolyticus	LDL	taxon–clinical	0.96	0.6596465302897122	0.0	0.0	-0.6596465302897122	lost	False
+Lawsonibacter asaccharolyticus	Waist_circumference	taxon–clinical	0.92	-0.5924812030075188	0.0	-0.4523809523809524	-0.14010025062656645	lost	False
+Lawsonibacter asaccharolyticus	Basophil	taxon–clinical	0.62	0.5400357567322819	0.0	-0.15569141404872366	-0.6957271707810055	lost	False
+Ruminococcus_C_58660 callidus	IL_6	taxon–clinical	0.7	0.7552447552447552	0.0	0.0	-0.7552447552447552	lost	False
+HbA1c	Basophil	clinical–clinical	0.88	-0.5364043595597708	0.0	0.023594088145928654	-0.5599984477056995	lost	False
+LDL	Basophil	clinical–clinical	0.64	0.45121602534684835	0.0	0.21006537266795655	-0.2411506526788918	lost	False
+IL_6	Grip_strength_R	clinical–clinical	0.68	-0.44626971593559034	0.94	-0.6756034869332386	0.22933377099764823	retained	True
+IL_6	WBC	clinical–clinical	0.84	0.530723968292888	0.0	0.3360144326546266	-0.19470953563826143	lost	False
+IL_6	Monocyte	clinical–clinical	0.78	0.5023956618047903	0.0	-0.030384283803875808	-0.5327799456086662	lost	False
+Resistin	WBC	clinical–clinical	0.74	0.48665663518553637	0.0	0.1590706622673498	-0.3275859729181866	lost	False
+Body_fat_mass	Body_fat_pct	clinical–clinical	1.0	0.9683693903171026	1.0	0.975	0.006630609682897415	retained	True
+Body_fat_mass	Waist_circumference	clinical–clinical	0.64	0.4674792277350945	0.0	-0.07864167572767856	-0.5461209034627731	lost	False
+VO2peak	Lymphocyte	clinical–clinical	0.92	0.5146455161350917	0.0	-0.014285714285714285	-0.5289312304208059	lost	False

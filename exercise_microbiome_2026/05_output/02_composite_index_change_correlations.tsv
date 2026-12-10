@@ -1,0 +1,8 @@
+Index	Cardiometabolic risk	Vascular function	Inflammation	Adipokines	Glycaemic control	Fitness	Body composition
+Cardiometabolic risk	1.0	0.56	0.33	0.39	0.49	0.49	0.66
+Vascular function	0.56	1.0	0.54	0.22	0.4	0.6	0.57
+Inflammation	0.33	0.54	1.0	0.35	0.3	0.47	0.33
+Adipokines	0.39	0.22	0.35	1.0	0.32	0.37	0.24
+Glycaemic control	0.49	0.4	0.3	0.32	1.0	0.21	0.34
+Fitness	0.49	0.6	0.47	0.37	0.21	1.0	0.46
+Body composition	0.66	0.57	0.33	0.24	0.34	0.46	1.0

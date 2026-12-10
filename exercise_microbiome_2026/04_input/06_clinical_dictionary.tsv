@@ -1,0 +1,79 @@
+Variable	Name	Unit	Domain	Benefit_direction	Label	Domain_order
+Weight	Body weight	kg	Body composition	-1	Weight	1
+BMI	Body mass index	kg/m²	Body composition	-1	BMI	1
+Body_fat_mass	Body fat mass	kg	Body composition	-1	Body fat mass	1
+Body_fat_pct	Body fat percentage	%	Body composition	-1	Body fat (%)	1
+Muscle_mass	Muscle mass	kg	Body composition	1	Muscle mass	1
+Skeletal_muscle_mass	Skeletal muscle mass	kg	Body composition	1	Skeletal muscle mass	1
+Fat_free_mass	Fat-free mass	kg	Body composition	1	Fat-free mass	1
+Waist_circumference	Waist circumference	cm	Body composition	-1	Waist circumference	1
+Hip_circumference	Hip circumference	cm	Body composition	-1	Hip circumference	1
+WHR	Waist-to-hip ratio	ratio	Body composition	-1	Waist-to-hip ratio	1
+VO2peak	Peak oxygen uptake	mL·kg⁻¹·min⁻¹	Fitness	1	VO2peak	2
+Time_to_exhaustion	Time to exhaustion	s	Fitness	1	Time to exhaustion	2
+HRpeak	Peak heart rate	beats/min	Fitness	1	HRpeak	2
+Grip_strength_R	Handgrip strength (right)	kg	Fitness	1	Grip strength (R)	2
+Grip_strength_L	Handgrip strength (left)	kg	Fitness	1	Grip strength (L)	2
+Sit_ups	Sit-ups	repetitions	Fitness	1	Sit-ups	2
+Sit_and_reach	Sit-and-reach	cm	Fitness	1	Sit-and-reach	2
+EOSS_PL	Postural sway, eyes open, stable surface	cm	Fitness	-1	Sway (EO, stable)	2
+ECSS_PL	Postural sway, eyes closed, stable surface	cm	Fitness	-1	Sway (EC, stable)	2
+EOUS_PL	Postural sway, eyes open, unstable surface	cm	Fitness	-1	Sway (EO, unstable)	2
+ECUS_PL	Postural sway, eyes closed, unstable surface	cm	Fitness	-1	Sway (EC, unstable)	2
+BMD	Total bone mineral density	g/cm²	Bone	1	Total BMD	3
+BMC	Total bone mineral content	g	Bone	1	Total BMC	3
+SBMD	Lumbar spine BMD	g/cm²	Bone	1	Spine BMD	3
+SBMC	Lumbar spine BMC	g	Bone	1	Spine BMC	3
+SArea	Lumbar spine bone area	cm²	Bone	1	Spine area	3
+ST	Lumbar spine T-score	score	Bone	1	Spine T-score	3
+SZ	Lumbar spine Z-score	score	Bone	1	Spine Z-score	3
+FBMD	Femoral BMD	g/cm²	Bone	1	Femur BMD	3
+FBMC	Femoral BMC	g	Bone	1	Femur BMC	3
+FArea	Femoral bone area	cm²	Bone	1	Femur area	3
+FT	Femoral T-score	score	Bone	1	Femur T-score	3
+FZ	Femoral Z-score	score	Bone	1	Femur Z-score	3
+Glucose	Glucose, point-of-care (finger-prick, SD LipidoCare lipid panel; raw column Glucose)	mg/dL	Metabolic	-1	Glucose	4
+Glucose_2nd_assay	Fasting glucose, laboratory (hexokinase UV, Cobas 8000; raw column Fasting_glucose)	mg/dL	Metabolic	-1	Fasting glucose (lab)	4
+HbA1c	Glycated hemoglobin	%	Metabolic	-1	HbA1c	4
+Insulin	Fasting insulin	µU/mL	Metabolic	-1	Insulin	4
+TC	Total cholesterol	mg/dL	Metabolic	-1	Total cholesterol	4
+TG	Triglycerides	mg/dL	Metabolic	-1	Triglycerides	4
+HDL	HDL cholesterol	mg/dL	Metabolic	1	HDL-C	4
+LDL	LDL cholesterol	mg/dL	Metabolic	-1	LDL-C	4
+FFA	Free fatty acids	µEq/L	Metabolic	-1	Free fatty acids	4
+Incretin	Incretin	pg/mL	Metabolic	1	Incretin	4
+Skin_AGE	Skin autofluorescence (AGEs)	AU	Metabolic	-1	Skin AGEs	4
+CRP	C-reactive protein	mg/dL	Inflammation/adipokines	-1	CRP	5
+IL_6	Interleukin-6	pg/mL	Inflammation/adipokines	-1	IL-6	5
+TNF_alpha	Tumor necrosis factor-α	pg/mL	Inflammation/adipokines	-1	TNF-α	5
+Fibrinogen	Fibrinogen	mg/dL	Inflammation/adipokines	-1	Fibrinogen	5
+Homocysteine	Homocysteine	µmol/L	Inflammation/adipokines	-1	Homocysteine	5
+Leptin	Leptin	pg/mL	Inflammation/adipokines	-1	Leptin	5
+Adiponectin	Adiponectin	ng/mL	Inflammation/adipokines	1	Adiponectin	5
+Resistin	Resistin	pg/mL	Inflammation/adipokines	-1	Resistin	5
+VEGF	Vascular endothelial growth factor	pg/mL	Inflammation/adipokines	0	VEGF	5
+SBP	Systolic blood pressure	mmHg	Cardiovascular	-1	SBP	6
+DBP	Diastolic blood pressure	mmHg	Cardiovascular	-1	DBP	6
+MAP	Mean arterial pressure	mmHg	Cardiovascular	-1	MAP	6
+PP	Pulse pressure	mmHg	Cardiovascular	-1	Pulse pressure	6
+FMD	Flow-mediated dilation	%	Cardiovascular	1	FMD	6
+PWV_R	Brachial–ankle pulse wave velocity (right)	cm/s	Cardiovascular	-1	PWV (right)	6
+PWV_L	Brachial–ankle pulse wave velocity (left)	cm/s	Cardiovascular	-1	PWV (left)	6
+ABI_R	Ankle–brachial index (right)	ratio	Cardiovascular	0	ABI (right)	6
+ABI_L	Ankle–brachial index (left)	ratio	Cardiovascular	0	ABI (left)	6
+HR	Resting heart rate	beats/min	Cardiovascular	-1	Resting HR	6
+SV	Stroke volume	mL	Cardiovascular	1	Stroke volume	6
+CO	Cardiac output	L/min	Cardiovascular	0	Cardiac output	6
+SVR	Systemic vascular resistance	dyn·s·cm⁻⁵	Cardiovascular	-1	SVR	6
+Blood_viscosity	Blood viscosity (systolic)	cP	Cardiovascular	-1	Blood viscosity (systolic)	6
+Diastolic_viscosity	Blood viscosity (diastolic)	cP	Cardiovascular	-1	Blood viscosity (diastolic)	6
+WBC	White blood cell count	10³/µL	Hematology	0	WBC	7
+RBC	Red blood cell count	10⁶/µL	Hematology	0	RBC	7
+Hb	Hemoglobin	g/dL	Hematology	0	Hemoglobin	7
+Hct	Hematocrit	%	Hematology	0	Hematocrit	7
+Lymphocyte	Lymphocytes	%	Hematology	0	Lymphocytes (%)	7
+Monocyte	Monocytes	%	Hematology	0	Monocytes (%)	7
+Eosinophil	Eosinophils	%	Hematology	0	Eosinophils (%)	7
+Basophil	Basophils	%	Hematology	0	Basophils (%)	7
+Platelet	Platelet count	10³/µL	Hematology	0	Platelets	7
+Erythropoietin	Erythropoietin	mIU/mL	Hematology	0	Erythropoietin	7

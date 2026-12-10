@@ -1,0 +1,145 @@
+---
+title: "Figure 2: gut community diversity and composition after 12 weeks"
+subtitle: "R reproduction edition, stage 2"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    df_print: paged
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE, dpi = 200)
+# This notebook only loads results. Run run_stage2.R once before knitting.
+source("../scripts/00_setup.R", local = knitr::knit_global())
+SAVE_PANELS <- FALSE
+source("../scripts/07_figure2_panels.R", local = knitr::knit_global())   # loads the results and defines the draw_* functions
+```
+
+## What this notebook shows
+
+Stool was collected at baseline and at week 12 from 43 women (86 samples). The computations are
+in four scripts:
+
+| Script | What it does | Panel |
+|---|---|---|
+| `scripts/03_diversity.R` | alpha diversity, distances, PCoA, PERMANOVA, axis tests | 2B, 2C |
+| `scripts/04_rarefaction_curves.R` | rarefaction curves | 2A |
+| `scripts/05_ternary.R` | week-12 abundance of each species in the three arms | 2D |
+| `scripts/06_lefse.R` | LEfSe-style discriminant analysis on robust CLR values | 2E |
+
+Agreement of the R tables with the Python tables used in the paper:
+
+```{r check, echo=FALSE, comment=""}
+f <- file.path(LOG_DIR, "stage2_check.txt")
+if (file.exists(f)) cat(readLines(f, encoding = "UTF-8"), sep = "\n") else cat("stage2_check.txt not found; run run_stage2.R")
+```
+
+## Three versions of the abundance table
+
+| Version | How it is made | Used for |
+|---|---|---|
+| rarefied | every sample subsampled to `r format(D2$depth, big.mark = ",")` reads, the smallest library | alpha diversity, Bray-Curtis, ternary plot, LEfSe input |
+| CLR | zeros replaced multiplicatively, then centred log-ratio | Aitchison distance, taxon-level statistics |
+| robust CLR | log of the non-zero counts minus their mean; zeros stay missing | robust Aitchison distance |
+
+```{r features}
+read_tsv(file.path(OUT_DIR, "01_feature_summary.tsv"))
+```
+
+## Figure 2A. Rarefaction curves
+
+Each sample was subsampled without replacement at increasing depths, five times per depth.
+Curves are group means with standard-error bands; dashed lines are baseline, solid lines week 12.
+
+```{r fig2a, fig.width=95/25.4, fig.height=62/25.4}
+draw_rarefaction("observed")
+```
+
+Alpha diversity at the rarefaction depth, baseline-adjusted difference between exercise and
+control in baseline-SD units:
+
+```{r alpha}
+a <- read_tsv(file.path(OUT_DIR, "03_alpha_diversity_Ex_vs_C_standardized.tsv")); a[, 3:6] <- signif(a[, 3:6], 3); a
+```
+
+## Figure 2B. Week-12 composition
+
+Principal coordinate analysis of all 86 samples on genus-level robust Aitchison distances. The
+panel shows the week-12 samples; large symbols are arm centroids and ellipses cover one standard
+deviation. The PERMANOVA compares the arms at week 12 (9,999 permutations).
+
+```{r fig2b, fig.width=90/25.4, fig.height=62/25.4}
+draw_pcoa_week12()
+```
+
+PERMANOVA for every level and distance. `P_3groups_week12` is the test reported in the paper for
+genus-level robust Aitchison distance; the other rows are sensitivity analyses. Permutation *P*
+values vary slightly between runs and between R and Python.
+
+```{r beta}
+b <- DV$BETA[, c("level", "metric", "P_3groups_week12", "P_group_week12", "R2_group_week12", "P_group_baseline", "P_deltaPos_ExC", "R2_deltaPos_ExC")]
+b[, 3:8] <- signif(b[, 3:8], 3); b
+```
+
+## Figure 2C. Which axes are associated with exercise
+
+For each of the first ten axes, the week-12 score was regressed on the baseline score and group.
+Left: variance explained by the axis. Right: -log10 *P* of the exercise-vs-control contrast.
+
+```{r fig2c, fig.width=110/25.4, fig.height=58/25.4}
+draw_pco_bars()
+```
+
+```{r axes}
+p <- DV$PA[DV$PA$level == DV$MAIN_LEVEL & DV$PA$metric == DV$MAIN_METRIC, c("axis", "expl", "est_Ex_vs_C", "P_Ex_vs_C", "P_MICT_vs_C", "P_HIIT_vs_C")]
+p[, -1] <- signif(p[, -1], 3); p
+```
+
+The sign of a principal coordinate is arbitrary, so an axis can be flipped relative to the
+Python figure. Variance explained and *P* values are not affected.
+
+## Figure 2D. Ternary plot of week-12 abundance
+
+For every species the mean relative abundance at week 12 in each arm is divided by the sum of
+the three arm means. A species in the centre is equally abundant in the three arms; a species
+near a vertex is enriched in that arm. Symbol area follows mean abundance and colour follows
+family. Numbers refer to the key below.
+
+```{r fig2d, fig.width=140/25.4, fig.height=100/25.4}
+draw_ternary()
+```
+
+```{r ternkey}
+k <- TN$AN[, c("no", "feature", "family", "location", "frac_Control", "frac_MICT", "frac_HIIT", "mean_rel_week12")]
+k[, 5:7] <- round(k[, 5:7], 2); k$mean_rel_week12 <- signif(100 * k$mean_rel_week12, 2); names(k)[8] <- "mean abundance (%)"; k
+```
+
+## Figure 2E. Taxa that separate each exercise arm from control
+
+LEfSe-style analysis at week 12 on robust CLR values: a Mann-Whitney screen (*P* < 0.05) followed
+by a linear discriminant analysis on the retained taxa. Bars to the right are higher in the
+exercise arm, bars to the left are higher in control. Species are shown, plus genera without a
+species-level row. Taxa with a score of at least 0.5 are drawn.
+
+```{r fig2e, fig.width=100/25.4, fig.height=6}
+draw_lefse()
+```
+
+The score is an average over 30 random subsamples. By default the subsamples of the Python
+pipeline are reused, which reproduces the paper. With other subsamples the scores change by up
+to about 0.15 units, so taxa with a score near 0.5 can enter or leave the panel. The screening
+*P* values do not depend on the subsamples.
+
+```{r lefsetab}
+l <- LF$LE[LF$LE$shown == "True" & LF$LE$comparison != "MICT vs HIIT", c("level", "comparison", "feature", "enriched_in", "P_MWU", "q_BH", "LDA_score_rclr")]
+l[, 5:7] <- signif(l[, 5:7], 3); l
+```
+
+## Files
+
+Tables are in `R_reproduction/output/`, panels in `R_reproduction/panels/`.
+
+```{r session, echo=FALSE, comment=""}
+sessionInfo()
+```

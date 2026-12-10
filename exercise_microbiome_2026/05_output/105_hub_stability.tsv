@@ -1,0 +1,1369 @@
+group	network	node	kind	degree_full	degree_matched_mean	top10_share
+Control	SP_E176	Acetatifactor sp900066565	taxon	3	2.84	0.04
+Control	SP_E176	Agathobacter faecis	taxon	4	4.11	0.06
+Control	SP_E176	Agathobacter rectalis	taxon	5	4.54	0.17
+Control	SP_E176	Agathobaculum butyriciproducens	taxon	3	3.29	0.09
+Control	SP_E176	Alistipes_A_871400 putredinis	taxon	3	2.73	0.0
+Control	SP_E176	Alistipes_A_871400 shahii	taxon	6	5.75	0.52
+Control	SP_E176	Anaerostipes hadrus	taxon	3	3.5	0.04
+Control	SP_E176	Bacteroides_H caccae	taxon	2	1.82	0.0
+Control	SP_E176	Bacteroides_H fragilis	taxon	7	5.59	0.28
+Control	SP_E176	Bacteroides_H ovatus	taxon	5	5.15	0.26
+Control	SP_E176	Bacteroides_H thetaiotaomicron	taxon	3	2.61	0.05
+Control	SP_E176	Bacteroides_H uniformis	taxon	2	3.69	0.15
+Control	SP_E176	Bifidobacterium longum	taxon	1	2.03	0.0
+Control	SP_E176	Bifidobacterium pseudocatenulatum	taxon	4	2.84	0.09
+Control	SP_E176	Bilophila wadsworthia	taxon	3	3.86	0.05
+Control	SP_E176	Blautia_A_141781 faecis	taxon	5	3.71	0.04
+Control	SP_E176	Blautia_A_141781 massiliensis	taxon	7	5.84	0.52
+Control	SP_E176	Blautia_A_141781 obeum	taxon	6	5.31	0.48
+Control	SP_E176	CAG-41 sp001941225	taxon	2	1.77	0.0
+Control	SP_E176	Clostridium ramosum	taxon	3	3.51	0.08
+Control	SP_E176	Clostridium_A leptum	taxon	9	6.23	0.6
+Control	SP_E176	Clostridium_Q_135822 fessum	taxon	4	3.27	0.03
+Control	SP_E176	Copromonas sp900066535	taxon	4	3.47	0.07
+Control	SP_E176	Dorea_A formicigenerans	taxon	3	2.31	0.01
+Control	SP_E176	Dorea_A longicatena	taxon	3	2.97	0.1
+Control	SP_E176	Dysosmobacter sp000403435	taxon	7	4.37	0.16
+Control	SP_E176	Dysosmobacter welbionis	taxon	3	2.06	0.0
+Control	SP_E176	ER4 sp000765235	taxon	3	3.42	0.05
+Control	SP_E176	Enterocloster sp000431375	taxon	5	5.96	0.53
+Control	SP_E176	Eubacterium_G ventriosum	taxon	2	2.39	0.0
+Control	SP_E176	Evtepia gabavorous	taxon	4	3.8	0.13
+Control	SP_E176	Faecalibacterium prausnitzii_C_71358	taxon	2	2.24	0.0
+Control	SP_E176	Faecousia sp000434635	taxon	6	5.23	0.36
+Control	SP_E176	Fusicatenibacter saccharivorans	taxon	5	5.14	0.36
+Control	SP_E176	Gemmiger_A_73129 qucibialis	taxon	6	6.36	0.68
+Control	SP_E176	Lachnospira eligens	taxon	2	2.04	0.0
+Control	SP_E176	Lachnospira rogosae_A	taxon	4	3.24	0.08
+Control	SP_E176	Mediterraneibacter_A_155507 faecis	taxon	2	2.53	0.06
+Control	SP_E176	Mediterraneibacter_A_155507 torques	taxon	3	2.87	0.04
+Control	SP_E176	Odoribacter splanchnicus	taxon	4	5.8	0.5
+Control	SP_E176	Parabacteroides_B_862066 distasonis	taxon	1	1.79	0.01
+Control	SP_E176	Parabacteroides_B_862066 merdae	taxon	1	1.84	0.0
+Control	SP_E176	Phascolarctobacterium_A faecium	taxon	1	1.08	0.0
+Control	SP_E176	Phocaeicola_A_858004 plebeius	taxon	0	0.81	0.0
+Control	SP_E176	Phocaeicola_A_858004 vulgatus	taxon	3	2.54	0.01
+Control	SP_E176	Prevotella copri	taxon	3	2.4	0.0
+Control	SP_E176	Romboutsia_B ilealis	taxon	5	5.02	0.23
+Control	SP_E176	Roseburia inulinivorans	taxon	5	4.43	0.23
+Control	SP_E176	Ruminococcus_D bicirculans	taxon	1	2.14	0.0
+Control	SP_E176	Streptococcus vestibularis	taxon	2	1.48	0.0
+Control	SP_E176	Sutterella wadsworthensis_A_565869	taxon	5	3.83	0.09
+Control	SP_E176	UBA1417 sp003531055	taxon	0	1.82	0.01
+Control	SP_E176	Unclassified Anaerobutyricum	taxon	1	2.81	0.0
+Control	SP_E176	Unclassified Bacteroides_H	taxon	4	3.5	0.13
+Control	SP_E176	Unclassified Bariatricus	taxon	0	0.79	0.0
+Control	SP_E176	Unclassified Blautia_A_141780	taxon	2	1.26	0.0
+Control	SP_E176	Unclassified Blautia_A_141781	taxon	3	3.63	0.05
+Control	SP_E176	Unclassified Clostridium_T	taxon	1	1.84	0.0
+Control	SP_E176	Unclassified Collinsella	taxon	8	6.28	0.57
+Control	SP_E176	Unclassified Eisenbergiella	taxon	3	3.32	0.02
+Control	SP_E176	Unclassified Enterocloster	taxon	4	4.2	0.04
+Control	SP_E176	Unclassified Escherichia_710834	taxon	3	3.18	0.07
+Control	SP_E176	Unclassified Eubacterium_I	taxon	6	5.23	0.38
+Control	SP_E176	Unclassified Faecalibacterium	taxon	3	3.04	0.04
+Control	SP_E176	Unclassified Gemmiger_A_73129	taxon	2	2.95	0.01
+Control	SP_E176	Unclassified Intestinibacter	taxon	0	1.48	0.0
+Control	SP_E176	Unclassified Lachnospira	taxon	3	4.13	0.18
+Control	SP_E176	Unclassified Lachnospiraceae	taxon	5	3.71	0.05
+Control	SP_E176	Unclassified Lawsonibacter	taxon	4	4.28	0.06
+Control	SP_E176	Unclassified Porcincola	taxon	4	4.47	0.07
+Control	SP_E176	Unclassified Ruminococcus_B	taxon	2	1.65	0.0
+Control	SP_E176	Ruthenibacterium lactatiformans	taxon	3	3.58	0.01
+Control	SP_E176	Lawsonibacter asaccharolyticus	taxon	2	1.96	0.0
+Control	SP_E176	Ruminococcus_C_58660 callidus	taxon	1	0.67	0.0
+Control	SP_E176	Butyricimonas faecihominis	taxon	4	3.59	0.01
+Control	SP_E176	Glucose	clinical	3	3.49	0.04
+Control	SP_E176	HbA1c	clinical	1	2.21	0.0
+Control	SP_E176	Insulin	clinical	2	0.94	0.0
+Control	SP_E176	TC	clinical	1	1.43	0.0
+Control	SP_E176	TG	clinical	1	1.35	0.0
+Control	SP_E176	HDL	clinical	2	1.78	0.0
+Control	SP_E176	LDL	clinical	3	2.98	0.0
+Control	SP_E176	FFA	clinical	1	1.4	0.0
+Control	SP_E176	CRP	clinical	3	3.74	0.09
+Control	SP_E176	IL_6	clinical	3	2.66	0.0
+Control	SP_E176	TNF_alpha	clinical	3	3.55	0.12
+Control	SP_E176	Fibrinogen	clinical	1	1.07	0.0
+Control	SP_E176	Leptin	clinical	3	3.12	0.03
+Control	SP_E176	Adiponectin	clinical	7	4.37	0.09
+Control	SP_E176	Resistin	clinical	1	2.03	0.0
+Control	SP_E176	Weight	clinical	4	4.43	0.06
+Control	SP_E176	BMI	clinical	4	4.43	0.06
+Control	SP_E176	Body_fat_mass	clinical	3	4.28	0.03
+Control	SP_E176	Body_fat_pct	clinical	3	3.9	0.04
+Control	SP_E176	Muscle_mass	clinical	3	3.19	0.03
+Control	SP_E176	Skeletal_muscle_mass	clinical	2	2.69	0.02
+Control	SP_E176	Waist_circumference	clinical	5	2.77	0.0
+Control	SP_E176	SBP	clinical	1	2.83	0.0
+Control	SP_E176	DBP	clinical	5	3.89	0.05
+Control	SP_E176	FMD	clinical	2	1.81	0.0
+Control	SP_E176	PWV_R	clinical	5	4.95	0.2
+Control	SP_E176	PWV_L	clinical	4	3.34	0.05
+Control	SP_E176	VO2peak	clinical	5	3.65	0.07
+Control	SP_E176	Grip_strength_R	clinical	4	3.51	0.01
+Control	SP_E176	WBC	clinical	0	0.9	0.0
+Control	SP_E176	RBC	clinical	2	2.04	0.0
+Control	SP_E176	Hb	clinical	4	2.7	0.02
+Control	SP_E176	Hct	clinical	1	1.28	0.0
+Control	SP_E176	Lymphocyte	clinical	4	3.31	0.04
+Control	SP_E176	Monocyte	clinical	1	1.11	0.0
+Control	SP_E176	Eosinophil	clinical	1	1.5	0.0
+Control	SP_E176	Basophil	clinical	0	0.49	0.0
+Control	SP_E176	Platelet	clinical	0	0.89	0.0
+Control	SP_E176	Erythropoietin	clinical	1	1.07	0.0
+Exercise	SP_E176	Acetatifactor sp900066565	taxon	4	2.98	0.04
+Exercise	SP_E176	Agathobacter faecis	taxon	2	2.5	0.03
+Exercise	SP_E176	Agathobacter rectalis	taxon	4	3.47	0.14
+Exercise	SP_E176	Agathobaculum butyriciproducens	taxon	5	3.38	0.1
+Exercise	SP_E176	Alistipes_A_871400 putredinis	taxon	3	2.26	0.03
+Exercise	SP_E176	Alistipes_A_871400 shahii	taxon	0	2.38	0.03
+Exercise	SP_E176	Anaerostipes hadrus	taxon	3	2.68	0.07
+Exercise	SP_E176	Bacteroides_H caccae	taxon	8	3.97	0.21
+Exercise	SP_E176	Bacteroides_H fragilis	taxon	4	2.73	0.04
+Exercise	SP_E176	Bacteroides_H ovatus	taxon	1	2.64	0.05
+Exercise	SP_E176	Bacteroides_H thetaiotaomicron	taxon	3	4.03	0.23
+Exercise	SP_E176	Bacteroides_H uniformis	taxon	2	2.69	0.01
+Exercise	SP_E176	Bifidobacterium longum	taxon	4	3.48	0.11
+Exercise	SP_E176	Bifidobacterium pseudocatenulatum	taxon	2	2.49	0.01
+Exercise	SP_E176	Bilophila wadsworthia	taxon	2	3.14	0.1
+Exercise	SP_E176	Blautia_A_141781 faecis	taxon	5	4.17	0.2
+Exercise	SP_E176	Blautia_A_141781 massiliensis	taxon	3	2.77	0.06
+Exercise	SP_E176	Blautia_A_141781 obeum	taxon	2	3.26	0.14
+Exercise	SP_E176	CAG-41 sp001941225	taxon	3	3.24	0.08
+Exercise	SP_E176	Clostridium ramosum	taxon	1	2.47	0.04
+Exercise	SP_E176	Clostridium_A leptum	taxon	4	2.8	0.02
+Exercise	SP_E176	Clostridium_Q_135822 fessum	taxon	2	2.87	0.1
+Exercise	SP_E176	Copromonas sp900066535	taxon	3	3.49	0.12
+Exercise	SP_E176	Dorea_A formicigenerans	taxon	3	2.9	0.05
+Exercise	SP_E176	Dorea_A longicatena	taxon	0	2.2	0.04
+Exercise	SP_E176	Dysosmobacter sp000403435	taxon	1	2.84	0.04
+Exercise	SP_E176	Dysosmobacter welbionis	taxon	6	4.29	0.28
+Exercise	SP_E176	ER4 sp000765235	taxon	1	1.95	0.02
+Exercise	SP_E176	Enterocloster sp000431375	taxon	4	3.72	0.16
+Exercise	SP_E176	Eubacterium_G ventriosum	taxon	1	3.5	0.19
+Exercise	SP_E176	Evtepia gabavorous	taxon	4	2.76	0.04
+Exercise	SP_E176	Faecalibacterium prausnitzii_C_71358	taxon	4	3.64	0.19
+Exercise	SP_E176	Faecousia sp000434635	taxon	1	1.87	0.02
+Exercise	SP_E176	Fusicatenibacter saccharivorans	taxon	5	3.76	0.13
+Exercise	SP_E176	Gemmiger_A_73129 qucibialis	taxon	3	2.63	0.03
+Exercise	SP_E176	Lachnospira eligens	taxon	7	4.08	0.23
+Exercise	SP_E176	Lachnospira rogosae_A	taxon	2	2.98	0.07
+Exercise	SP_E176	Mediterraneibacter_A_155507 faecis	taxon	1	2.65	0.04
+Exercise	SP_E176	Mediterraneibacter_A_155507 torques	taxon	5	3.47	0.13
+Exercise	SP_E176	Odoribacter splanchnicus	taxon	1	2.31	0.02
+Exercise	SP_E176	Parabacteroides_B_862066 distasonis	taxon	6	4.0	0.13
+Exercise	SP_E176	Parabacteroides_B_862066 merdae	taxon	3	3.16	0.1
+Exercise	SP_E176	Phascolarctobacterium_A faecium	taxon	1	2.19	0.02
+Exercise	SP_E176	Phocaeicola_A_858004 plebeius	taxon	1	2.44	0.05
+Exercise	SP_E176	Phocaeicola_A_858004 vulgatus	taxon	1	2.4	0.04
+Exercise	SP_E176	Prevotella copri	taxon	4	3.75	0.21
+Exercise	SP_E176	Romboutsia_B ilealis	taxon	3	2.8	0.07
+Exercise	SP_E176	Roseburia inulinivorans	taxon	4	2.84	0.03
+Exercise	SP_E176	Ruminococcus_D bicirculans	taxon	4	2.92	0.06
+Exercise	SP_E176	Streptococcus vestibularis	taxon	3	3.41	0.13
+Exercise	SP_E176	Sutterella wadsworthensis_A_565869	taxon	5	3.77	0.15
+Exercise	SP_E176	UBA1417 sp003531055	taxon	1	2.5	0.04
+Exercise	SP_E176	Unclassified Anaerobutyricum	taxon	6	3.82	0.18
+Exercise	SP_E176	Unclassified Bacteroides_H	taxon	1	2.78	0.03
+Exercise	SP_E176	Unclassified Bariatricus	taxon	3	4.13	0.22
+Exercise	SP_E176	Unclassified Blautia_A_141780	taxon	7	4.19	0.21
+Exercise	SP_E176	Unclassified Blautia_A_141781	taxon	6	3.51	0.1
+Exercise	SP_E176	Unclassified Clostridium_T	taxon	3	2.97	0.06
+Exercise	SP_E176	Unclassified Collinsella	taxon	1	3.02	0.04
+Exercise	SP_E176	Unclassified Eisenbergiella	taxon	2	2.8	0.05
+Exercise	SP_E176	Unclassified Enterocloster	taxon	3	4.2	0.18
+Exercise	SP_E176	Unclassified Escherichia_710834	taxon	4	2.7	0.04
+Exercise	SP_E176	Unclassified Eubacterium_I	taxon	1	2.45	0.03
+Exercise	SP_E176	Unclassified Faecalibacterium	taxon	4	3.58	0.13
+Exercise	SP_E176	Unclassified Gemmiger_A_73129	taxon	1	3.1	0.1
+Exercise	SP_E176	Unclassified Intestinibacter	taxon	3	2.5	0.03
+Exercise	SP_E176	Unclassified Lachnospira	taxon	1	3.21	0.12
+Exercise	SP_E176	Unclassified Lachnospiraceae	taxon	4	3.21	0.11
+Exercise	SP_E176	Unclassified Lawsonibacter	taxon	3	3.05	0.11
+Exercise	SP_E176	Unclassified Porcincola	taxon	5	3.91	0.15
+Exercise	SP_E176	Unclassified Ruminococcus_B	taxon	2	2.99	0.09
+Exercise	SP_E176	Ruthenibacterium lactatiformans	taxon	6	3.88	0.12
+Exercise	SP_E176	Lawsonibacter asaccharolyticus	taxon	6	3.46	0.13
+Exercise	SP_E176	Ruminococcus_C_58660 callidus	taxon	3	2.5	0.02
+Exercise	SP_E176	Butyricimonas faecihominis	taxon	1	3.02	0.02
+Exercise	SP_E176	Glucose	clinical	0	1.95	0.02
+Exercise	SP_E176	HbA1c	clinical	2	2.38	0.01
+Exercise	SP_E176	Insulin	clinical	2	3.48	0.11
+Exercise	SP_E176	TC	clinical	1	2.89	0.09
+Exercise	SP_E176	TG	clinical	1	2.52	0.05
+Exercise	SP_E176	HDL	clinical	2	2.93	0.06
+Exercise	SP_E176	LDL	clinical	8	3.47	0.11
+Exercise	SP_E176	FFA	clinical	4	2.98	0.1
+Exercise	SP_E176	CRP	clinical	3	2.48	0.01
+Exercise	SP_E176	IL_6	clinical	3	2.78	0.06
+Exercise	SP_E176	TNF_alpha	clinical	8	4.53	0.22
+Exercise	SP_E176	Fibrinogen	clinical	2	2.96	0.09
+Exercise	SP_E176	Leptin	clinical	0	1.53	0.0
+Exercise	SP_E176	Adiponectin	clinical	0	1.72	0.01
+Exercise	SP_E176	Resistin	clinical	4	3.12	0.06
+Exercise	SP_E176	Weight	clinical	4	3.6	0.12
+Exercise	SP_E176	BMI	clinical	3	3.7	0.09
+Exercise	SP_E176	Body_fat_mass	clinical	7	4.65	0.23
+Exercise	SP_E176	Body_fat_pct	clinical	4	4.24	0.16
+Exercise	SP_E176	Muscle_mass	clinical	3	3.2	0.11
+Exercise	SP_E176	Skeletal_muscle_mass	clinical	2	2.94	0.09
+Exercise	SP_E176	Waist_circumference	clinical	6	3.31	0.08
+Exercise	SP_E176	SBP	clinical	3	2.94	0.06
+Exercise	SP_E176	DBP	clinical	4	3.66	0.13
+Exercise	SP_E176	FMD	clinical	3	2.11	0.01
+Exercise	SP_E176	PWV_R	clinical	2	2.82	0.04
+Exercise	SP_E176	PWV_L	clinical	2	2.72	0.0
+Exercise	SP_E176	VO2peak	clinical	1	1.9	0.0
+Exercise	SP_E176	Grip_strength_R	clinical	2	2.18	0.04
+Exercise	SP_E176	WBC	clinical	6	3.9	0.18
+Exercise	SP_E176	RBC	clinical	3	3.11	0.06
+Exercise	SP_E176	Hb	clinical	3	3.46	0.06
+Exercise	SP_E176	Hct	clinical	2	3.24	0.04
+Exercise	SP_E176	Lymphocyte	clinical	3	3.4	0.09
+Exercise	SP_E176	Monocyte	clinical	4	3.24	0.08
+Exercise	SP_E176	Eosinophil	clinical	4	3.84	0.1
+Exercise	SP_E176	Basophil	clinical	6	3.39	0.12
+Exercise	SP_E176	Platelet	clinical	4	3.94	0.16
+Exercise	SP_E176	Erythropoietin	clinical	0	2.19	0.01
+MICT	SP_E176	Acetatifactor sp900066565	taxon	4	3.73	0.07
+MICT	SP_E176	Agathobacter faecis	taxon	6	6.15	0.63
+MICT	SP_E176	Agathobacter rectalis	taxon	5	3.85	0.09
+MICT	SP_E176	Agathobaculum butyriciproducens	taxon	6	3.45	0.0
+MICT	SP_E176	Alistipes_A_871400 putredinis	taxon	1	1.46	0.0
+MICT	SP_E176	Alistipes_A_871400 shahii	taxon	2	2.11	0.0
+MICT	SP_E176	Anaerostipes hadrus	taxon	2	2.24	0.0
+MICT	SP_E176	Bacteroides_H caccae	taxon	2	2.14	0.0
+MICT	SP_E176	Bacteroides_H fragilis	taxon	1	1.13	0.0
+MICT	SP_E176	Bacteroides_H ovatus	taxon	1	1.61	0.0
+MICT	SP_E176	Bacteroides_H thetaiotaomicron	taxon	3	3.04	0.08
+MICT	SP_E176	Bacteroides_H uniformis	taxon	5	3.74	0.02
+MICT	SP_E176	Bifidobacterium longum	taxon	2	2.07	0.0
+MICT	SP_E176	Bifidobacterium pseudocatenulatum	taxon	0	1.19	0.0
+MICT	SP_E176	Bilophila wadsworthia	taxon	2	2.97	0.01
+MICT	SP_E176	Blautia_A_141781 faecis	taxon	4	3.39	0.1
+MICT	SP_E176	Blautia_A_141781 massiliensis	taxon	2	2.04	0.0
+MICT	SP_E176	Blautia_A_141781 obeum	taxon	3	2.15	0.0
+MICT	SP_E176	CAG-41 sp001941225	taxon	1	2.77	0.02
+MICT	SP_E176	Clostridium ramosum	taxon	2	3.07	0.08
+MICT	SP_E176	Clostridium_A leptum	taxon	1	1.75	0.0
+MICT	SP_E176	Clostridium_Q_135822 fessum	taxon	6	4.99	0.33
+MICT	SP_E176	Copromonas sp900066535	taxon	3	2.59	0.05
+MICT	SP_E176	Dorea_A formicigenerans	taxon	4	3.16	0.0
+MICT	SP_E176	Dorea_A longicatena	taxon	3	3.57	0.06
+MICT	SP_E176	Dysosmobacter sp000403435	taxon	4	3.15	0.0
+MICT	SP_E176	Dysosmobacter welbionis	taxon	5	5.17	0.33
+MICT	SP_E176	ER4 sp000765235	taxon	1	1.51	0.0
+MICT	SP_E176	Enterocloster sp000431375	taxon	3	3.22	0.06
+MICT	SP_E176	Eubacterium_G ventriosum	taxon	1	1.94	0.0
+MICT	SP_E176	Evtepia gabavorous	taxon	6	5.52	0.48
+MICT	SP_E176	Faecalibacterium prausnitzii_C_71358	taxon	5	4.67	0.24
+MICT	SP_E176	Faecousia sp000434635	taxon	1	1.15	0.0
+MICT	SP_E176	Fusicatenibacter saccharivorans	taxon	4	2.54	0.0
+MICT	SP_E176	Gemmiger_A_73129 qucibialis	taxon	0	1.05	0.0
+MICT	SP_E176	Lachnospira eligens	taxon	3	2.41	0.0
+MICT	SP_E176	Lachnospira rogosae_A	taxon	4	4.3	0.12
+MICT	SP_E176	Mediterraneibacter_A_155507 faecis	taxon	3	2.7	0.0
+MICT	SP_E176	Mediterraneibacter_A_155507 torques	taxon	2	2.7	0.01
+MICT	SP_E176	Odoribacter splanchnicus	taxon	4	4.08	0.13
+MICT	SP_E176	Parabacteroides_B_862066 distasonis	taxon	3	3.23	0.07
+MICT	SP_E176	Parabacteroides_B_862066 merdae	taxon	4	3.84	0.08
+MICT	SP_E176	Phascolarctobacterium_A faecium	taxon	1	1.57	0.0
+MICT	SP_E176	Phocaeicola_A_858004 plebeius	taxon	0	0.5	0.0
+MICT	SP_E176	Phocaeicola_A_858004 vulgatus	taxon	1	1.84	0.0
+MICT	SP_E176	Prevotella copri	taxon	5	3.64	0.13
+MICT	SP_E176	Romboutsia_B ilealis	taxon	3	1.81	0.0
+MICT	SP_E176	Roseburia inulinivorans	taxon	3	3.6	0.06
+MICT	SP_E176	Ruminococcus_D bicirculans	taxon	4	2.99	0.01
+MICT	SP_E176	Streptococcus vestibularis	taxon	1	1.96	0.0
+MICT	SP_E176	Sutterella wadsworthensis_A_565869	taxon	8	7.44	0.79
+MICT	SP_E176	UBA1417 sp003531055	taxon	5	4.76	0.23
+MICT	SP_E176	Unclassified Anaerobutyricum	taxon	2	2.11	0.01
+MICT	SP_E176	Unclassified Bacteroides_H	taxon	2	1.66	0.0
+MICT	SP_E176	Unclassified Bariatricus	taxon	5	5.47	0.45
+MICT	SP_E176	Unclassified Blautia_A_141780	taxon	4	3.9	0.01
+MICT	SP_E176	Unclassified Blautia_A_141781	taxon	2	2.47	0.01
+MICT	SP_E176	Unclassified Clostridium_T	taxon	5	3.79	0.02
+MICT	SP_E176	Unclassified Collinsella	taxon	3	3.21	0.05
+MICT	SP_E176	Unclassified Eisenbergiella	taxon	3	2.26	0.0
+MICT	SP_E176	Unclassified Enterocloster	taxon	4	2.78	0.02
+MICT	SP_E176	Unclassified Escherichia_710834	taxon	2	2.05	0.0
+MICT	SP_E176	Unclassified Eubacterium_I	taxon	1	1.52	0.02
+MICT	SP_E176	Unclassified Faecalibacterium	taxon	2	2.45	0.0
+MICT	SP_E176	Unclassified Gemmiger_A_73129	taxon	0	1.39	0.0
+MICT	SP_E176	Unclassified Intestinibacter	taxon	4	4.67	0.32
+MICT	SP_E176	Unclassified Lachnospira	taxon	4	3.98	0.14
+MICT	SP_E176	Unclassified Lachnospiraceae	taxon	4	3.39	0.16
+MICT	SP_E176	Unclassified Lawsonibacter	taxon	3	2.25	0.01
+MICT	SP_E176	Unclassified Porcincola	taxon	3	1.96	0.0
+MICT	SP_E176	Unclassified Ruminococcus_B	taxon	4	2.54	0.0
+MICT	SP_E176	Ruthenibacterium lactatiformans	taxon	4	4.67	0.18
+MICT	SP_E176	Lawsonibacter asaccharolyticus	taxon	3	2.6	0.0
+MICT	SP_E176	Ruminococcus_C_58660 callidus	taxon	4	4.18	0.11
+MICT	SP_E176	Butyricimonas faecihominis	taxon	6	3.71	0.1
+MICT	SP_E176	Glucose	clinical	1	1.58	0.0
+MICT	SP_E176	HbA1c	clinical	2	2.02	0.0
+MICT	SP_E176	Insulin	clinical	2	2.19	0.01
+MICT	SP_E176	TC	clinical	1	2.13	0.03
+MICT	SP_E176	TG	clinical	1	2.14	0.0
+MICT	SP_E176	HDL	clinical	3	2.52	0.0
+MICT	SP_E176	LDL	clinical	4	3.85	0.1
+MICT	SP_E176	FFA	clinical	0	1.34	0.0
+MICT	SP_E176	CRP	clinical	1	1.81	0.0
+MICT	SP_E176	IL_6	clinical	1	2.36	0.06
+MICT	SP_E176	TNF_alpha	clinical	7	6.14	0.61
+MICT	SP_E176	Fibrinogen	clinical	1	2.02	0.0
+MICT	SP_E176	Leptin	clinical	1	2.63	0.0
+MICT	SP_E176	Adiponectin	clinical	2	2.24	0.02
+MICT	SP_E176	Resistin	clinical	3	3.12	0.03
+MICT	SP_E176	Weight	clinical	3	3.23	0.02
+MICT	SP_E176	BMI	clinical	3	3.44	0.05
+MICT	SP_E176	Body_fat_mass	clinical	4	5.06	0.34
+MICT	SP_E176	Body_fat_pct	clinical	4	4.44	0.14
+MICT	SP_E176	Muscle_mass	clinical	3	3.04	0.07
+MICT	SP_E176	Skeletal_muscle_mass	clinical	3	3.16	0.0
+MICT	SP_E176	Waist_circumference	clinical	3	3.52	0.1
+MICT	SP_E176	SBP	clinical	8	4.58	0.18
+MICT	SP_E176	DBP	clinical	5	5.59	0.37
+MICT	SP_E176	FMD	clinical	6	5.5	0.41
+MICT	SP_E176	PWV_R	clinical	3	3.7	0.04
+MICT	SP_E176	PWV_L	clinical	3	3.26	0.01
+MICT	SP_E176	VO2peak	clinical	0	1.45	0.0
+MICT	SP_E176	Grip_strength_R	clinical	4	3.68	0.06
+MICT	SP_E176	WBC	clinical	5	3.38	0.03
+MICT	SP_E176	RBC	clinical	6	4.88	0.26
+MICT	SP_E176	Hb	clinical	6	4.38	0.18
+MICT	SP_E176	Hct	clinical	6	5.31	0.35
+MICT	SP_E176	Lymphocyte	clinical	2	2.91	0.01
+MICT	SP_E176	Monocyte	clinical	3	2.6	0.0
+MICT	SP_E176	Eosinophil	clinical	4	5.98	0.51
+MICT	SP_E176	Basophil	clinical	4	3.96	0.06
+MICT	SP_E176	Platelet	clinical	4	3.19	0.06
+MICT	SP_E176	Erythropoietin	clinical	1	1.01	0.0
+HIIT	SP_E176	Acetatifactor sp900066565	taxon	2	2.0	0.0
+HIIT	SP_E176	Agathobacter faecis	taxon	4	4.0	0.0
+HIIT	SP_E176	Agathobacter rectalis	taxon	6	6.0	1.0
+HIIT	SP_E176	Agathobaculum butyriciproducens	taxon	2	2.0	0.0
+HIIT	SP_E176	Alistipes_A_871400 putredinis	taxon	3	3.0	0.0
+HIIT	SP_E176	Alistipes_A_871400 shahii	taxon	0	0.0	0.0
+HIIT	SP_E176	Anaerostipes hadrus	taxon	3	3.0	0.0
+HIIT	SP_E176	Bacteroides_H caccae	taxon	4	4.0	0.0
+HIIT	SP_E176	Bacteroides_H fragilis	taxon	4	4.0	0.0
+HIIT	SP_E176	Bacteroides_H ovatus	taxon	2	2.0	0.0
+HIIT	SP_E176	Bacteroides_H thetaiotaomicron	taxon	7	7.0	1.0
+HIIT	SP_E176	Bacteroides_H uniformis	taxon	9	9.0	1.0
+HIIT	SP_E176	Bifidobacterium longum	taxon	5	5.0	0.0
+HIIT	SP_E176	Bifidobacterium pseudocatenulatum	taxon	4	4.0	0.0
+HIIT	SP_E176	Bilophila wadsworthia	taxon	2	2.0	0.0
+HIIT	SP_E176	Blautia_A_141781 faecis	taxon	3	3.0	0.0
+HIIT	SP_E176	Blautia_A_141781 massiliensis	taxon	2	2.0	0.0
+HIIT	SP_E176	Blautia_A_141781 obeum	taxon	2	2.0	0.0
+HIIT	SP_E176	CAG-41 sp001941225	taxon	5	5.0	0.0
+HIIT	SP_E176	Clostridium ramosum	taxon	3	3.0	0.0
+HIIT	SP_E176	Clostridium_A leptum	taxon	3	3.0	0.0
+HIIT	SP_E176	Clostridium_Q_135822 fessum	taxon	3	3.0	0.0
+HIIT	SP_E176	Copromonas sp900066535	taxon	2	2.0	0.0
+HIIT	SP_E176	Dorea_A formicigenerans	taxon	3	3.0	0.0
+HIIT	SP_E176	Dorea_A longicatena	taxon	5	5.0	0.0
+HIIT	SP_E176	Dysosmobacter sp000403435	taxon	3	3.0	0.0
+HIIT	SP_E176	Dysosmobacter welbionis	taxon	5	5.0	1.0
+HIIT	SP_E176	ER4 sp000765235	taxon	4	4.0	0.0
+HIIT	SP_E176	Enterocloster sp000431375	taxon	2	2.0	0.0
+HIIT	SP_E176	Eubacterium_G ventriosum	taxon	5	5.0	0.0
+HIIT	SP_E176	Evtepia gabavorous	taxon	1	1.0	0.0
+HIIT	SP_E176	Faecalibacterium prausnitzii_C_71358	taxon	2	2.0	0.0
+HIIT	SP_E176	Faecousia sp000434635	taxon	2	2.0	0.0
+HIIT	SP_E176	Fusicatenibacter saccharivorans	taxon	4	4.0	0.0
+HIIT	SP_E176	Gemmiger_A_73129 qucibialis	taxon	4	4.0	0.0
+HIIT	SP_E176	Lachnospira eligens	taxon	3	3.0	0.0
+HIIT	SP_E176	Lachnospira rogosae_A	taxon	3	3.0	0.0
+HIIT	SP_E176	Mediterraneibacter_A_155507 faecis	taxon	4	4.0	0.0
+HIIT	SP_E176	Mediterraneibacter_A_155507 torques	taxon	4	4.0	0.0
+HIIT	SP_E176	Odoribacter splanchnicus	taxon	0	0.0	0.0
+HIIT	SP_E176	Parabacteroides_B_862066 distasonis	taxon	4	4.0	0.0
+HIIT	SP_E176	Parabacteroides_B_862066 merdae	taxon	0	0.0	0.0
+HIIT	SP_E176	Phascolarctobacterium_A faecium	taxon	5	5.0	0.0
+HIIT	SP_E176	Phocaeicola_A_858004 plebeius	taxon	6	6.0	1.0
+HIIT	SP_E176	Phocaeicola_A_858004 vulgatus	taxon	1	1.0	0.0
+HIIT	SP_E176	Prevotella copri	taxon	2	2.0	0.0
+HIIT	SP_E176	Romboutsia_B ilealis	taxon	2	2.0	0.0
+HIIT	SP_E176	Roseburia inulinivorans	taxon	6	6.0	1.0
+HIIT	SP_E176	Ruminococcus_D bicirculans	taxon	2	2.0	0.0
+HIIT	SP_E176	Streptococcus vestibularis	taxon	4	4.0	0.0
+HIIT	SP_E176	Sutterella wadsworthensis_A_565869	taxon	6	6.0	1.0
+HIIT	SP_E176	UBA1417 sp003531055	taxon	3	3.0	0.0
+HIIT	SP_E176	Unclassified Anaerobutyricum	taxon	3	3.0	0.0
+HIIT	SP_E176	Unclassified Bacteroides_H	taxon	2	2.0	0.0
+HIIT	SP_E176	Unclassified Bariatricus	taxon	5	5.0	0.0
+HIIT	SP_E176	Unclassified Blautia_A_141780	taxon	4	4.0	0.0
+HIIT	SP_E176	Unclassified Blautia_A_141781	taxon	6	6.0	1.0
+HIIT	SP_E176	Unclassified Clostridium_T	taxon	2	2.0	0.0
+HIIT	SP_E176	Unclassified Collinsella	taxon	4	4.0	0.0
+HIIT	SP_E176	Unclassified Eisenbergiella	taxon	4	4.0	0.0
+HIIT	SP_E176	Unclassified Enterocloster	taxon	4	4.0	0.0
+HIIT	SP_E176	Unclassified Escherichia_710834	taxon	4	4.0	0.0
+HIIT	SP_E176	Unclassified Eubacterium_I	taxon	4	4.0	0.0
+HIIT	SP_E176	Unclassified Faecalibacterium	taxon	4	4.0	0.0
+HIIT	SP_E176	Unclassified Gemmiger_A_73129	taxon	4	4.0	0.0
+HIIT	SP_E176	Unclassified Intestinibacter	taxon	3	3.0	0.0
+HIIT	SP_E176	Unclassified Lachnospira	taxon	5	5.0	0.0
+HIIT	SP_E176	Unclassified Lachnospiraceae	taxon	3	3.0	0.0
+HIIT	SP_E176	Unclassified Lawsonibacter	taxon	1	1.0	0.0
+HIIT	SP_E176	Unclassified Porcincola	taxon	2	2.0	0.0
+HIIT	SP_E176	Unclassified Ruminococcus_B	taxon	0	0.0	0.0
+HIIT	SP_E176	Ruthenibacterium lactatiformans	taxon	2	2.0	0.0
+HIIT	SP_E176	Lawsonibacter asaccharolyticus	taxon	6	6.0	1.0
+HIIT	SP_E176	Ruminococcus_C_58660 callidus	taxon	0	0.0	0.0
+HIIT	SP_E176	Butyricimonas faecihominis	taxon	4	4.0	0.0
+HIIT	SP_E176	Glucose	clinical	1	1.0	0.0
+HIIT	SP_E176	HbA1c	clinical	0	0.0	0.0
+HIIT	SP_E176	Insulin	clinical	5	5.0	0.0
+HIIT	SP_E176	TC	clinical	3	3.0	0.0
+HIIT	SP_E176	TG	clinical	2	2.0	0.0
+HIIT	SP_E176	HDL	clinical	3	3.0	0.0
+HIIT	SP_E176	LDL	clinical	3	3.0	0.0
+HIIT	SP_E176	FFA	clinical	5	5.0	0.0
+HIIT	SP_E176	CRP	clinical	1	1.0	0.0
+HIIT	SP_E176	IL_6	clinical	5	5.0	0.0
+HIIT	SP_E176	TNF_alpha	clinical	3	3.0	0.0
+HIIT	SP_E176	Fibrinogen	clinical	4	4.0	0.0
+HIIT	SP_E176	Leptin	clinical	1	1.0	0.0
+HIIT	SP_E176	Adiponectin	clinical	2	2.0	0.0
+HIIT	SP_E176	Resistin	clinical	1	1.0	0.0
+HIIT	SP_E176	Weight	clinical	1	1.0	0.0
+HIIT	SP_E176	BMI	clinical	2	2.0	0.0
+HIIT	SP_E176	Body_fat_mass	clinical	5	5.0	0.0
+HIIT	SP_E176	Body_fat_pct	clinical	5	5.0	0.0
+HIIT	SP_E176	Muscle_mass	clinical	4	4.0	0.0
+HIIT	SP_E176	Skeletal_muscle_mass	clinical	2	2.0	0.0
+HIIT	SP_E176	Waist_circumference	clinical	0	0.0	0.0
+HIIT	SP_E176	SBP	clinical	1	1.0	0.0
+HIIT	SP_E176	DBP	clinical	4	4.0	0.0
+HIIT	SP_E176	FMD	clinical	0	0.0	0.0
+HIIT	SP_E176	PWV_R	clinical	3	3.0	0.0
+HIIT	SP_E176	PWV_L	clinical	3	3.0	0.0
+HIIT	SP_E176	VO2peak	clinical	1	1.0	0.0
+HIIT	SP_E176	Grip_strength_R	clinical	1	1.0	0.0
+HIIT	SP_E176	WBC	clinical	2	2.0	0.0
+HIIT	SP_E176	RBC	clinical	2	2.0	0.0
+HIIT	SP_E176	Hb	clinical	3	3.0	0.0
+HIIT	SP_E176	Hct	clinical	2	2.0	0.0
+HIIT	SP_E176	Lymphocyte	clinical	2	2.0	0.0
+HIIT	SP_E176	Monocyte	clinical	5	5.0	0.0
+HIIT	SP_E176	Eosinophil	clinical	2	2.0	0.0
+HIIT	SP_E176	Basophil	clinical	4	4.0	0.0
+HIIT	SP_E176	Platelet	clinical	6	6.0	1.0
+HIIT	SP_E176	Erythropoietin	clinical	2	2.0	0.0
+Control	SE_rule	Acetatifactor sp900066565	taxon	3	3.1	0.07
+Control	SE_rule	Agathobacter faecis	taxon	5	3.33	0.14
+Control	SE_rule	Agathobacter rectalis	taxon	5	3.07	0.1
+Control	SE_rule	Agathobaculum butyriciproducens	taxon	4	3.89	0.21
+Control	SE_rule	Alistipes_A_871400 putredinis	taxon	4	3.65	0.19
+Control	SE_rule	Alistipes_A_871400 shahii	taxon	6	4.5	0.46
+Control	SE_rule	Anaerostipes hadrus	taxon	4	3.47	0.16
+Control	SE_rule	Bacteroides_H caccae	taxon	2	2.3	0.04
+Control	SE_rule	Bacteroides_H fragilis	taxon	7	3.91	0.2
+Control	SE_rule	Bacteroides_H ovatus	taxon	2	2.96	0.1
+Control	SE_rule	Bacteroides_H thetaiotaomicron	taxon	3	3.06	0.03
+Control	SE_rule	Bacteroides_H uniformis	taxon	5	3.09	0.1
+Control	SE_rule	Bifidobacterium longum	taxon	4	2.6	0.06
+Control	SE_rule	Bifidobacterium pseudocatenulatum	taxon	4	3.37	0.11
+Control	SE_rule	Bilophila wadsworthia	taxon	4	3.39	0.09
+Control	SE_rule	Blautia_A_141781 faecis	taxon	2	3.26	0.09
+Control	SE_rule	Blautia_A_141781 massiliensis	taxon	5	3.87	0.23
+Control	SE_rule	Blautia_A_141781 obeum	taxon	6	3.19	0.11
+Control	SE_rule	CAG-41 sp001941225	taxon	3	3.47	0.12
+Control	SE_rule	Clostridium ramosum	taxon	5	3.22	0.09
+Control	SE_rule	Clostridium_A leptum	taxon	4	4.01	0.24
+Control	SE_rule	Clostridium_Q_135822 fessum	taxon	7	3.3	0.13
+Control	SE_rule	Copromonas sp900066535	taxon	5	2.8	0.06
+Control	SE_rule	Dorea_A formicigenerans	taxon	3	3.18	0.09
+Control	SE_rule	Dorea_A longicatena	taxon	3	2.48	0.05
+Control	SE_rule	Dysosmobacter sp000403435	taxon	5	3.75	0.19
+Control	SE_rule	Dysosmobacter welbionis	taxon	3	2.95	0.04
+Control	SE_rule	ER4 sp000765235	taxon	4	3.23	0.18
+Control	SE_rule	Enterocloster sp000431375	taxon	5	2.99	0.05
+Control	SE_rule	Eubacterium_G ventriosum	taxon	4	3.43	0.13
+Control	SE_rule	Evtepia gabavorous	taxon	3	4.29	0.29
+Control	SE_rule	Faecalibacterium prausnitzii_C_71358	taxon	3	3.0	0.06
+Control	SE_rule	Faecousia sp000434635	taxon	4	3.36	0.2
+Control	SE_rule	Fusicatenibacter saccharivorans	taxon	2	3.03	0.06
+Control	SE_rule	Gemmiger_A_73129 qucibialis	taxon	6	3.5	0.11
+Control	SE_rule	Lachnospira eligens	taxon	5	2.26	0.03
+Control	SE_rule	Lachnospira rogosae_A	taxon	3	2.96	0.06
+Control	SE_rule	Mediterraneibacter_A_155507 faecis	taxon	2	2.58	0.03
+Control	SE_rule	Mediterraneibacter_A_155507 torques	taxon	4	3.26	0.08
+Control	SE_rule	Odoribacter splanchnicus	taxon	6	3.91	0.18
+Control	SE_rule	Parabacteroides_B_862066 distasonis	taxon	3	2.62	0.07
+Control	SE_rule	Parabacteroides_B_862066 merdae	taxon	4	2.99	0.02
+Control	SE_rule	Phascolarctobacterium_A faecium	taxon	5	3.26	0.14
+Control	SE_rule	Phocaeicola_A_858004 plebeius	taxon	5	3.2	0.09
+Control	SE_rule	Phocaeicola_A_858004 vulgatus	taxon	3	3.6	0.15
+Control	SE_rule	Prevotella copri	taxon	1	3.63	0.11
+Control	SE_rule	Romboutsia_B ilealis	taxon	6	3.26	0.07
+Control	SE_rule	Roseburia inulinivorans	taxon	8	3.93	0.28
+Control	SE_rule	Ruminococcus_D bicirculans	taxon	5	2.48	0.05
+Control	SE_rule	Streptococcus vestibularis	taxon	4	2.42	0.03
+Control	SE_rule	Sutterella wadsworthensis_A_565869	taxon	4	3.22	0.11
+Control	SE_rule	UBA1417 sp003531055	taxon	4	2.18	0.01
+Control	SE_rule	Unclassified Anaerobutyricum	taxon	2	2.64	0.02
+Control	SE_rule	Unclassified Bacteroides_H	taxon	3	3.37	0.09
+Control	SE_rule	Unclassified Bariatricus	taxon	2	1.72	0.01
+Control	SE_rule	Unclassified Blautia_A_141780	taxon	4	3.03	0.12
+Control	SE_rule	Unclassified Blautia_A_141781	taxon	2	2.78	0.02
+Control	SE_rule	Unclassified Clostridium_T	taxon	2	2.11	0.0
+Control	SE_rule	Unclassified Collinsella	taxon	3	3.45	0.11
+Control	SE_rule	Unclassified Eisenbergiella	taxon	3	3.27	0.09
+Control	SE_rule	Unclassified Enterocloster	taxon	5	3.26	0.11
+Control	SE_rule	Unclassified Escherichia_710834	taxon	3	2.95	0.07
+Control	SE_rule	Unclassified Eubacterium_I	taxon	5	3.26	0.1
+Control	SE_rule	Unclassified Faecalibacterium	taxon	2	3.06	0.04
+Control	SE_rule	Unclassified Gemmiger_A_73129	taxon	5	3.49	0.14
+Control	SE_rule	Unclassified Intestinibacter	taxon	3	2.44	0.0
+Control	SE_rule	Unclassified Lachnospira	taxon	4	2.89	0.01
+Control	SE_rule	Unclassified Lachnospiraceae	taxon	7	3.2	0.01
+Control	SE_rule	Unclassified Lawsonibacter	taxon	5	3.8	0.1
+Control	SE_rule	Unclassified Porcincola	taxon	5	4.23	0.24
+Control	SE_rule	Unclassified Ruminococcus_B	taxon	4	2.52	0.05
+Control	SE_rule	Ruthenibacterium lactatiformans	taxon	4	3.82	0.12
+Control	SE_rule	Lawsonibacter asaccharolyticus	taxon	3	2.71	0.04
+Control	SE_rule	Ruminococcus_C_58660 callidus	taxon	2	3.43	0.12
+Control	SE_rule	Butyricimonas faecihominis	taxon	5	4.45	0.3
+Control	SE_rule	Glucose	clinical	2	2.57	0.01
+Control	SE_rule	HbA1c	clinical	3	3.37	0.11
+Control	SE_rule	Insulin	clinical	3	3.11	0.06
+Control	SE_rule	TC	clinical	3	1.99	0.0
+Control	SE_rule	TG	clinical	6	3.57	0.07
+Control	SE_rule	HDL	clinical	2	2.11	0.03
+Control	SE_rule	LDL	clinical	3	3.02	0.01
+Control	SE_rule	FFA	clinical	3	2.69	0.02
+Control	SE_rule	CRP	clinical	5	4.07	0.18
+Control	SE_rule	IL_6	clinical	7	3.38	0.07
+Control	SE_rule	TNF_alpha	clinical	6	3.79	0.11
+Control	SE_rule	Fibrinogen	clinical	3	2.35	0.01
+Control	SE_rule	Leptin	clinical	3	2.53	0.03
+Control	SE_rule	Adiponectin	clinical	4	3.23	0.05
+Control	SE_rule	Resistin	clinical	3	3.05	0.05
+Control	SE_rule	Weight	clinical	1	1.15	0.0
+Control	SE_rule	BMI	clinical	1	1.36	0.0
+Control	SE_rule	Body_fat_mass	clinical	2	2.24	0.0
+Control	SE_rule	Body_fat_pct	clinical	2	1.51	0.0
+Control	SE_rule	Muscle_mass	clinical	5	3.36	0.09
+Control	SE_rule	Skeletal_muscle_mass	clinical	2	1.72	0.0
+Control	SE_rule	Waist_circumference	clinical	3	2.68	0.02
+Control	SE_rule	SBP	clinical	3	2.24	0.01
+Control	SE_rule	DBP	clinical	4	3.58	0.14
+Control	SE_rule	FMD	clinical	6	2.14	0.01
+Control	SE_rule	PWV_R	clinical	9	4.23	0.21
+Control	SE_rule	PWV_L	clinical	6	4.08	0.21
+Control	SE_rule	VO2peak	clinical	3	3.04	0.07
+Control	SE_rule	Grip_strength_R	clinical	8	4.0	0.18
+Control	SE_rule	WBC	clinical	3	2.62	0.04
+Control	SE_rule	RBC	clinical	3	3.6	0.08
+Control	SE_rule	Hb	clinical	3	3.22	0.03
+Control	SE_rule	Hct	clinical	2	1.61	0.0
+Control	SE_rule	Lymphocyte	clinical	4	3.41	0.06
+Control	SE_rule	Monocyte	clinical	3	2.41	0.01
+Control	SE_rule	Eosinophil	clinical	2	2.24	0.01
+Control	SE_rule	Basophil	clinical	2	1.99	0.01
+Control	SE_rule	Platelet	clinical	2	1.85	0.0
+Control	SE_rule	Erythropoietin	clinical	2	2.47	0.01
+Control	SE_E176	Acetatifactor sp900066565	taxon	3	3.15	0.09
+Control	SE_E176	Agathobacter faecis	taxon	4	3.45	0.17
+Control	SE_E176	Agathobacter rectalis	taxon	3	3.1	0.11
+Control	SE_E176	Agathobaculum butyriciproducens	taxon	4	3.92	0.21
+Control	SE_E176	Alistipes_A_871400 putredinis	taxon	3	3.77	0.23
+Control	SE_E176	Alistipes_A_871400 shahii	taxon	6	4.61	0.46
+Control	SE_E176	Anaerostipes hadrus	taxon	4	3.51	0.16
+Control	SE_E176	Bacteroides_H caccae	taxon	1	2.32	0.01
+Control	SE_E176	Bacteroides_H fragilis	taxon	6	4.03	0.24
+Control	SE_E176	Bacteroides_H ovatus	taxon	2	3.02	0.11
+Control	SE_E176	Bacteroides_H thetaiotaomicron	taxon	3	3.07	0.05
+Control	SE_E176	Bacteroides_H uniformis	taxon	5	3.13	0.08
+Control	SE_E176	Bifidobacterium longum	taxon	4	2.72	0.08
+Control	SE_E176	Bifidobacterium pseudocatenulatum	taxon	3	3.47	0.13
+Control	SE_E176	Bilophila wadsworthia	taxon	3	3.43	0.12
+Control	SE_E176	Blautia_A_141781 faecis	taxon	2	3.25	0.09
+Control	SE_E176	Blautia_A_141781 massiliensis	taxon	5	4.04	0.28
+Control	SE_E176	Blautia_A_141781 obeum	taxon	4	3.32	0.13
+Control	SE_E176	CAG-41 sp001941225	taxon	3	3.49	0.12
+Control	SE_E176	Clostridium ramosum	taxon	5	3.28	0.09
+Control	SE_E176	Clostridium_A leptum	taxon	4	4.06	0.25
+Control	SE_E176	Clostridium_Q_135822 fessum	taxon	4	3.33	0.11
+Control	SE_E176	Copromonas sp900066535	taxon	3	2.85	0.05
+Control	SE_E176	Dorea_A formicigenerans	taxon	3	3.23	0.09
+Control	SE_E176	Dorea_A longicatena	taxon	3	2.58	0.07
+Control	SE_E176	Dysosmobacter sp000403435	taxon	5	3.77	0.19
+Control	SE_E176	Dysosmobacter welbionis	taxon	2	2.98	0.04
+Control	SE_E176	ER4 sp000765235	taxon	3	3.26	0.16
+Control	SE_E176	Enterocloster sp000431375	taxon	3	3.07	0.07
+Control	SE_E176	Eubacterium_G ventriosum	taxon	3	3.46	0.14
+Control	SE_E176	Evtepia gabavorous	taxon	2	4.25	0.27
+Control	SE_E176	Faecalibacterium prausnitzii_C_71358	taxon	3	3.03	0.07
+Control	SE_E176	Faecousia sp000434635	taxon	4	3.37	0.16
+Control	SE_E176	Fusicatenibacter saccharivorans	taxon	0	3.13	0.06
+Control	SE_E176	Gemmiger_A_73129 qucibialis	taxon	5	3.55	0.12
+Control	SE_E176	Lachnospira eligens	taxon	3	2.32	0.03
+Control	SE_E176	Lachnospira rogosae_A	taxon	2	3.06	0.06
+Control	SE_E176	Mediterraneibacter_A_155507 faecis	taxon	2	2.6	0.04
+Control	SE_E176	Mediterraneibacter_A_155507 torques	taxon	4	3.29	0.08
+Control	SE_E176	Odoribacter splanchnicus	taxon	5	3.88	0.2
+Control	SE_E176	Parabacteroides_B_862066 distasonis	taxon	3	2.65	0.08
+Control	SE_E176	Parabacteroides_B_862066 merdae	taxon	4	3.02	0.03
+Control	SE_E176	Phascolarctobacterium_A faecium	taxon	4	3.28	0.14
+Control	SE_E176	Phocaeicola_A_858004 plebeius	taxon	3	3.21	0.09
+Control	SE_E176	Phocaeicola_A_858004 vulgatus	taxon	3	3.68	0.17
+Control	SE_E176	Prevotella copri	taxon	1	3.63	0.14
+Control	SE_E176	Romboutsia_B ilealis	taxon	5	3.24	0.07
+Control	SE_E176	Roseburia inulinivorans	taxon	7	4.01	0.28
+Control	SE_E176	Ruminococcus_D bicirculans	taxon	4	2.53	0.05
+Control	SE_E176	Streptococcus vestibularis	taxon	2	2.46	0.03
+Control	SE_E176	Sutterella wadsworthensis_A_565869	taxon	4	3.26	0.14
+Control	SE_E176	UBA1417 sp003531055	taxon	3	2.25	0.0
+Control	SE_E176	Unclassified Anaerobutyricum	taxon	0	2.77	0.03
+Control	SE_E176	Unclassified Bacteroides_H	taxon	3	3.41	0.08
+Control	SE_E176	Unclassified Bariatricus	taxon	1	1.8	0.0
+Control	SE_E176	Unclassified Blautia_A_141780	taxon	2	2.99	0.13
+Control	SE_E176	Unclassified Blautia_A_141781	taxon	1	2.83	0.01
+Control	SE_E176	Unclassified Clostridium_T	taxon	2	2.13	0.01
+Control	SE_E176	Unclassified Collinsella	taxon	3	3.48	0.11
+Control	SE_E176	Unclassified Eisenbergiella	taxon	2	3.3	0.11
+Control	SE_E176	Unclassified Enterocloster	taxon	2	3.38	0.12
+Control	SE_E176	Unclassified Escherichia_710834	taxon	3	2.98	0.07
+Control	SE_E176	Unclassified Eubacterium_I	taxon	5	3.28	0.1
+Control	SE_E176	Unclassified Faecalibacterium	taxon	2	3.07	0.04
+Control	SE_E176	Unclassified Gemmiger_A_73129	taxon	4	3.51	0.1
+Control	SE_E176	Unclassified Intestinibacter	taxon	3	2.47	0.0
+Control	SE_E176	Unclassified Lachnospira	taxon	3	2.91	0.01
+Control	SE_E176	Unclassified Lachnospiraceae	taxon	3	3.24	0.0
+Control	SE_E176	Unclassified Lawsonibacter	taxon	4	3.85	0.11
+Control	SE_E176	Unclassified Porcincola	taxon	5	4.21	0.19
+Control	SE_E176	Unclassified Ruminococcus_B	taxon	3	2.63	0.06
+Control	SE_E176	Ruthenibacterium lactatiformans	taxon	4	3.88	0.1
+Control	SE_E176	Lawsonibacter asaccharolyticus	taxon	2	2.74	0.05
+Control	SE_E176	Ruminococcus_C_58660 callidus	taxon	1	3.42	0.12
+Control	SE_E176	Butyricimonas faecihominis	taxon	5	4.47	0.23
+Control	SE_E176	Glucose	clinical	2	2.6	0.01
+Control	SE_E176	HbA1c	clinical	3	3.38	0.11
+Control	SE_E176	Insulin	clinical	3	3.09	0.05
+Control	SE_E176	TC	clinical	2	2.03	0.0
+Control	SE_E176	TG	clinical	6	3.59	0.08
+Control	SE_E176	HDL	clinical	1	2.15	0.02
+Control	SE_E176	LDL	clinical	3	3.02	0.02
+Control	SE_E176	FFA	clinical	2	2.73	0.02
+Control	SE_E176	CRP	clinical	5	4.12	0.14
+Control	SE_E176	IL_6	clinical	6	3.45	0.1
+Control	SE_E176	TNF_alpha	clinical	6	3.76	0.06
+Control	SE_E176	Fibrinogen	clinical	2	2.3	0.0
+Control	SE_E176	Leptin	clinical	2	2.59	0.01
+Control	SE_E176	Adiponectin	clinical	3	3.24	0.06
+Control	SE_E176	Resistin	clinical	3	3.04	0.03
+Control	SE_E176	Weight	clinical	1	1.18	0.0
+Control	SE_E176	BMI	clinical	1	1.38	0.0
+Control	SE_E176	Body_fat_mass	clinical	1	2.26	0.0
+Control	SE_E176	Body_fat_pct	clinical	1	1.54	0.0
+Control	SE_E176	Muscle_mass	clinical	5	3.4	0.08
+Control	SE_E176	Skeletal_muscle_mass	clinical	1	1.73	0.0
+Control	SE_E176	Waist_circumference	clinical	1	2.78	0.01
+Control	SE_E176	SBP	clinical	3	2.34	0.02
+Control	SE_E176	DBP	clinical	3	3.72	0.14
+Control	SE_E176	FMD	clinical	3	2.12	0.0
+Control	SE_E176	PWV_R	clinical	7	4.22	0.18
+Control	SE_E176	PWV_L	clinical	5	4.14	0.21
+Control	SE_E176	VO2peak	clinical	3	3.08	0.05
+Control	SE_E176	Grip_strength_R	clinical	6	4.05	0.19
+Control	SE_E176	WBC	clinical	2	2.7	0.02
+Control	SE_E176	RBC	clinical	2	3.6	0.07
+Control	SE_E176	Hb	clinical	3	3.27	0.02
+Control	SE_E176	Hct	clinical	2	1.63	0.0
+Control	SE_E176	Lymphocyte	clinical	4	3.47	0.06
+Control	SE_E176	Monocyte	clinical	2	2.45	0.01
+Control	SE_E176	Eosinophil	clinical	1	2.26	0.01
+Control	SE_E176	Basophil	clinical	2	2.05	0.0
+Control	SE_E176	Platelet	clinical	0	1.92	0.0
+Control	SE_E176	Erythropoietin	clinical	2	2.5	0.0
+Exercise	SE_rule	Acetatifactor sp900066565	taxon	2	3.27	0.16
+Exercise	SE_rule	Agathobacter faecis	taxon	1	2.67	0.04
+Exercise	SE_rule	Agathobacter rectalis	taxon	1	3.13	0.11
+Exercise	SE_rule	Agathobaculum butyriciproducens	taxon	4	3.22	0.17
+Exercise	SE_rule	Alistipes_A_871400 putredinis	taxon	1	2.51	0.06
+Exercise	SE_rule	Alistipes_A_871400 shahii	taxon	1	2.96	0.11
+Exercise	SE_rule	Anaerostipes hadrus	taxon	3	3.63	0.23
+Exercise	SE_rule	Bacteroides_H caccae	taxon	5	3.42	0.21
+Exercise	SE_rule	Bacteroides_H fragilis	taxon	4	3.14	0.11
+Exercise	SE_rule	Bacteroides_H ovatus	taxon	2	2.66	0.03
+Exercise	SE_rule	Bacteroides_H thetaiotaomicron	taxon	4	2.99	0.09
+Exercise	SE_rule	Bacteroides_H uniformis	taxon	5	2.82	0.07
+Exercise	SE_rule	Bifidobacterium longum	taxon	5	3.33	0.14
+Exercise	SE_rule	Bifidobacterium pseudocatenulatum	taxon	3	3.21	0.13
+Exercise	SE_rule	Bilophila wadsworthia	taxon	3	2.96	0.11
+Exercise	SE_rule	Blautia_A_141781 faecis	taxon	2	4.05	0.26
+Exercise	SE_rule	Blautia_A_141781 massiliensis	taxon	3	2.95	0.05
+Exercise	SE_rule	Blautia_A_141781 obeum	taxon	3	2.85	0.11
+Exercise	SE_rule	CAG-41 sp001941225	taxon	4	3.06	0.12
+Exercise	SE_rule	Clostridium ramosum	taxon	0	2.64	0.05
+Exercise	SE_rule	Clostridium_A leptum	taxon	4	2.84	0.1
+Exercise	SE_rule	Clostridium_Q_135822 fessum	taxon	4	3.14	0.15
+Exercise	SE_rule	Copromonas sp900066535	taxon	2	3.01	0.15
+Exercise	SE_rule	Dorea_A formicigenerans	taxon	1	3.07	0.11
+Exercise	SE_rule	Dorea_A longicatena	taxon	3	3.18	0.12
+Exercise	SE_rule	Dysosmobacter sp000403435	taxon	6	3.35	0.21
+Exercise	SE_rule	Dysosmobacter welbionis	taxon	5	3.44	0.17
+Exercise	SE_rule	ER4 sp000765235	taxon	2	3.19	0.13
+Exercise	SE_rule	Enterocloster sp000431375	taxon	4	3.25	0.15
+Exercise	SE_rule	Eubacterium_G ventriosum	taxon	0	3.01	0.09
+Exercise	SE_rule	Evtepia gabavorous	taxon	4	2.92	0.1
+Exercise	SE_rule	Faecalibacterium prausnitzii_C_71358	taxon	2	3.26	0.15
+Exercise	SE_rule	Faecousia sp000434635	taxon	2	2.63	0.07
+Exercise	SE_rule	Fusicatenibacter saccharivorans	taxon	6	3.45	0.1
+Exercise	SE_rule	Gemmiger_A_73129 qucibialis	taxon	5	3.04	0.09
+Exercise	SE_rule	Lachnospira eligens	taxon	4	2.66	0.04
+Exercise	SE_rule	Lachnospira rogosae_A	taxon	2	2.88	0.08
+Exercise	SE_rule	Mediterraneibacter_A_155507 faecis	taxon	1	2.6	0.04
+Exercise	SE_rule	Mediterraneibacter_A_155507 torques	taxon	5	3.38	0.15
+Exercise	SE_rule	Odoribacter splanchnicus	taxon	3	2.82	0.05
+Exercise	SE_rule	Parabacteroides_B_862066 distasonis	taxon	1	3.44	0.18
+Exercise	SE_rule	Parabacteroides_B_862066 merdae	taxon	3	3.0	0.11
+Exercise	SE_rule	Phascolarctobacterium_A faecium	taxon	3	3.03	0.11
+Exercise	SE_rule	Phocaeicola_A_858004 plebeius	taxon	2	3.23	0.11
+Exercise	SE_rule	Phocaeicola_A_858004 vulgatus	taxon	1	3.13	0.05
+Exercise	SE_rule	Prevotella copri	taxon	4	2.99	0.08
+Exercise	SE_rule	Romboutsia_B ilealis	taxon	4	2.56	0.04
+Exercise	SE_rule	Roseburia inulinivorans	taxon	2	2.88	0.06
+Exercise	SE_rule	Ruminococcus_D bicirculans	taxon	3	2.85	0.09
+Exercise	SE_rule	Streptococcus vestibularis	taxon	3	2.96	0.08
+Exercise	SE_rule	Sutterella wadsworthensis_A_565869	taxon	5	3.11	0.14
+Exercise	SE_rule	UBA1417 sp003531055	taxon	2	2.71	0.06
+Exercise	SE_rule	Unclassified Anaerobutyricum	taxon	5	3.7	0.26
+Exercise	SE_rule	Unclassified Bacteroides_H	taxon	5	3.06	0.09
+Exercise	SE_rule	Unclassified Bariatricus	taxon	5	3.54	0.19
+Exercise	SE_rule	Unclassified Blautia_A_141780	taxon	3	2.75	0.08
+Exercise	SE_rule	Unclassified Blautia_A_141781	taxon	3	3.2	0.12
+Exercise	SE_rule	Unclassified Clostridium_T	taxon	4	2.73	0.04
+Exercise	SE_rule	Unclassified Collinsella	taxon	4	3.15	0.11
+Exercise	SE_rule	Unclassified Eisenbergiella	taxon	4	3.17	0.12
+Exercise	SE_rule	Unclassified Enterocloster	taxon	2	3.37	0.15
+Exercise	SE_rule	Unclassified Escherichia_710834	taxon	2	2.73	0.09
+Exercise	SE_rule	Unclassified Eubacterium_I	taxon	3	2.77	0.07
+Exercise	SE_rule	Unclassified Faecalibacterium	taxon	5	3.44	0.18
+Exercise	SE_rule	Unclassified Gemmiger_A_73129	taxon	3	3.31	0.07
+Exercise	SE_rule	Unclassified Intestinibacter	taxon	3	2.69	0.03
+Exercise	SE_rule	Unclassified Lachnospira	taxon	3	3.06	0.05
+Exercise	SE_rule	Unclassified Lachnospiraceae	taxon	4	2.79	0.02
+Exercise	SE_rule	Unclassified Lawsonibacter	taxon	4	2.99	0.05
+Exercise	SE_rule	Unclassified Porcincola	taxon	2	2.96	0.04
+Exercise	SE_rule	Unclassified Ruminococcus_B	taxon	3	2.96	0.05
+Exercise	SE_rule	Ruthenibacterium lactatiformans	taxon	5	3.25	0.08
+Exercise	SE_rule	Lawsonibacter asaccharolyticus	taxon	3	3.54	0.17
+Exercise	SE_rule	Ruminococcus_C_58660 callidus	taxon	3	3.87	0.23
+Exercise	SE_rule	Butyricimonas faecihominis	taxon	2	3.86	0.24
+Exercise	SE_rule	Glucose	clinical	2	2.58	0.05
+Exercise	SE_rule	HbA1c	clinical	2	2.93	0.08
+Exercise	SE_rule	Insulin	clinical	1	3.07	0.09
+Exercise	SE_rule	TC	clinical	5	2.8	0.06
+Exercise	SE_rule	TG	clinical	2	2.65	0.05
+Exercise	SE_rule	HDL	clinical	2	3.05	0.1
+Exercise	SE_rule	LDL	clinical	5	3.31	0.07
+Exercise	SE_rule	FFA	clinical	3	2.66	0.02
+Exercise	SE_rule	CRP	clinical	2	2.86	0.11
+Exercise	SE_rule	IL_6	clinical	3	2.98	0.07
+Exercise	SE_rule	TNF_alpha	clinical	5	3.08	0.07
+Exercise	SE_rule	Fibrinogen	clinical	2	2.91	0.04
+Exercise	SE_rule	Leptin	clinical	1	2.58	0.04
+Exercise	SE_rule	Adiponectin	clinical	4	2.5	0.01
+Exercise	SE_rule	Resistin	clinical	4	3.42	0.07
+Exercise	SE_rule	Weight	clinical	2	1.81	0.0
+Exercise	SE_rule	BMI	clinical	2	2.06	0.01
+Exercise	SE_rule	Body_fat_mass	clinical	3	2.3	0.02
+Exercise	SE_rule	Body_fat_pct	clinical	3	2.36	0.01
+Exercise	SE_rule	Muscle_mass	clinical	5	3.03	0.07
+Exercise	SE_rule	Skeletal_muscle_mass	clinical	3	2.74	0.03
+Exercise	SE_rule	Waist_circumference	clinical	5	2.87	0.02
+Exercise	SE_rule	SBP	clinical	2	2.92	0.03
+Exercise	SE_rule	DBP	clinical	4	2.73	0.02
+Exercise	SE_rule	FMD	clinical	4	2.48	0.04
+Exercise	SE_rule	PWV_R	clinical	2	2.36	0.01
+Exercise	SE_rule	PWV_L	clinical	2	2.47	0.01
+Exercise	SE_rule	VO2peak	clinical	1	2.59	0.01
+Exercise	SE_rule	Grip_strength_R	clinical	3	2.83	0.07
+Exercise	SE_rule	WBC	clinical	3	3.02	0.04
+Exercise	SE_rule	RBC	clinical	2	2.47	0.02
+Exercise	SE_rule	Hb	clinical	1	2.4	0.02
+Exercise	SE_rule	Hct	clinical	2	2.33	0.01
+Exercise	SE_rule	Lymphocyte	clinical	5	3.22	0.08
+Exercise	SE_rule	Monocyte	clinical	7	3.11	0.07
+Exercise	SE_rule	Eosinophil	clinical	4	3.13	0.03
+Exercise	SE_rule	Basophil	clinical	3	3.54	0.14
+Exercise	SE_rule	Platelet	clinical	6	3.13	0.02
+Exercise	SE_rule	Erythropoietin	clinical	1	2.89	0.04
+Exercise	SE_E176	Acetatifactor sp900066565	taxon	2	3.4	0.17
+Exercise	SE_E176	Agathobacter faecis	taxon	1	2.82	0.04
+Exercise	SE_E176	Agathobacter rectalis	taxon	1	3.29	0.16
+Exercise	SE_E176	Agathobaculum butyriciproducens	taxon	4	3.35	0.21
+Exercise	SE_E176	Alistipes_A_871400 putredinis	taxon	1	2.65	0.06
+Exercise	SE_E176	Alistipes_A_871400 shahii	taxon	1	3.1	0.1
+Exercise	SE_E176	Anaerostipes hadrus	taxon	3	3.75	0.26
+Exercise	SE_E176	Bacteroides_H caccae	taxon	5	3.55	0.22
+Exercise	SE_E176	Bacteroides_H fragilis	taxon	4	3.29	0.14
+Exercise	SE_E176	Bacteroides_H ovatus	taxon	2	2.78	0.07
+Exercise	SE_E176	Bacteroides_H thetaiotaomicron	taxon	4	3.07	0.1
+Exercise	SE_E176	Bacteroides_H uniformis	taxon	5	2.94	0.09
+Exercise	SE_E176	Bifidobacterium longum	taxon	5	3.51	0.18
+Exercise	SE_E176	Bifidobacterium pseudocatenulatum	taxon	3	3.28	0.12
+Exercise	SE_E176	Bilophila wadsworthia	taxon	3	3.15	0.1
+Exercise	SE_E176	Blautia_A_141781 faecis	taxon	2	4.21	0.3
+Exercise	SE_E176	Blautia_A_141781 massiliensis	taxon	3	3.0	0.07
+Exercise	SE_E176	Blautia_A_141781 obeum	taxon	3	3.1	0.12
+Exercise	SE_E176	CAG-41 sp001941225	taxon	4	3.12	0.11
+Exercise	SE_E176	Clostridium ramosum	taxon	0	2.68	0.03
+Exercise	SE_E176	Clostridium_A leptum	taxon	4	2.97	0.11
+Exercise	SE_E176	Clostridium_Q_135822 fessum	taxon	4	3.29	0.16
+Exercise	SE_E176	Copromonas sp900066535	taxon	2	3.11	0.12
+Exercise	SE_E176	Dorea_A formicigenerans	taxon	1	3.22	0.1
+Exercise	SE_E176	Dorea_A longicatena	taxon	3	3.35	0.13
+Exercise	SE_E176	Dysosmobacter sp000403435	taxon	6	3.55	0.2
+Exercise	SE_E176	Dysosmobacter welbionis	taxon	5	3.54	0.19
+Exercise	SE_E176	ER4 sp000765235	taxon	2	3.38	0.14
+Exercise	SE_E176	Enterocloster sp000431375	taxon	4	3.35	0.16
+Exercise	SE_E176	Eubacterium_G ventriosum	taxon	0	3.13	0.1
+Exercise	SE_E176	Evtepia gabavorous	taxon	4	2.99	0.09
+Exercise	SE_E176	Faecalibacterium prausnitzii_C_71358	taxon	2	3.33	0.13
+Exercise	SE_E176	Faecousia sp000434635	taxon	2	2.72	0.03
+Exercise	SE_E176	Fusicatenibacter saccharivorans	taxon	6	3.59	0.12
+Exercise	SE_E176	Gemmiger_A_73129 qucibialis	taxon	5	3.15	0.08
+Exercise	SE_E176	Lachnospira eligens	taxon	4	2.77	0.03
+Exercise	SE_E176	Lachnospira rogosae_A	taxon	2	3.02	0.13
+Exercise	SE_E176	Mediterraneibacter_A_155507 faecis	taxon	1	2.76	0.04
+Exercise	SE_E176	Mediterraneibacter_A_155507 torques	taxon	5	3.53	0.14
+Exercise	SE_E176	Odoribacter splanchnicus	taxon	3	2.97	0.07
+Exercise	SE_E176	Parabacteroides_B_862066 distasonis	taxon	1	3.56	0.18
+Exercise	SE_E176	Parabacteroides_B_862066 merdae	taxon	3	3.17	0.13
+Exercise	SE_E176	Phascolarctobacterium_A faecium	taxon	3	3.07	0.08
+Exercise	SE_E176	Phocaeicola_A_858004 plebeius	taxon	2	3.3	0.12
+Exercise	SE_E176	Phocaeicola_A_858004 vulgatus	taxon	1	3.21	0.05
+Exercise	SE_E176	Prevotella copri	taxon	4	3.18	0.08
+Exercise	SE_E176	Romboutsia_B ilealis	taxon	4	2.69	0.04
+Exercise	SE_E176	Roseburia inulinivorans	taxon	2	3.01	0.1
+Exercise	SE_E176	Ruminococcus_D bicirculans	taxon	3	2.92	0.1
+Exercise	SE_E176	Streptococcus vestibularis	taxon	3	3.12	0.09
+Exercise	SE_E176	Sutterella wadsworthensis_A_565869	taxon	5	3.26	0.16
+Exercise	SE_E176	UBA1417 sp003531055	taxon	2	2.84	0.06
+Exercise	SE_E176	Unclassified Anaerobutyricum	taxon	5	3.78	0.22
+Exercise	SE_E176	Unclassified Bacteroides_H	taxon	5	3.17	0.12
+Exercise	SE_E176	Unclassified Bariatricus	taxon	5	3.65	0.16
+Exercise	SE_E176	Unclassified Blautia_A_141780	taxon	3	2.92	0.08
+Exercise	SE_E176	Unclassified Blautia_A_141781	taxon	3	3.35	0.11
+Exercise	SE_E176	Unclassified Clostridium_T	taxon	4	2.82	0.05
+Exercise	SE_E176	Unclassified Collinsella	taxon	4	3.3	0.12
+Exercise	SE_E176	Unclassified Eisenbergiella	taxon	4	3.3	0.12
+Exercise	SE_E176	Unclassified Enterocloster	taxon	2	3.52	0.14
+Exercise	SE_E176	Unclassified Escherichia_710834	taxon	2	2.81	0.08
+Exercise	SE_E176	Unclassified Eubacterium_I	taxon	3	2.87	0.07
+Exercise	SE_E176	Unclassified Faecalibacterium	taxon	5	3.59	0.15
+Exercise	SE_E176	Unclassified Gemmiger_A_73129	taxon	3	3.33	0.06
+Exercise	SE_E176	Unclassified Intestinibacter	taxon	3	2.79	0.01
+Exercise	SE_E176	Unclassified Lachnospira	taxon	3	3.16	0.06
+Exercise	SE_E176	Unclassified Lachnospiraceae	taxon	4	2.88	0.02
+Exercise	SE_E176	Unclassified Lawsonibacter	taxon	4	3.04	0.06
+Exercise	SE_E176	Unclassified Porcincola	taxon	2	3.08	0.01
+Exercise	SE_E176	Unclassified Ruminococcus_B	taxon	3	3.11	0.06
+Exercise	SE_E176	Ruthenibacterium lactatiformans	taxon	5	3.33	0.06
+Exercise	SE_E176	Lawsonibacter asaccharolyticus	taxon	3	3.64	0.13
+Exercise	SE_E176	Ruminococcus_C_58660 callidus	taxon	3	3.92	0.19
+Exercise	SE_E176	Butyricimonas faecihominis	taxon	2	3.95	0.23
+Exercise	SE_E176	Glucose	clinical	2	2.65	0.07
+Exercise	SE_E176	HbA1c	clinical	2	3.02	0.07
+Exercise	SE_E176	Insulin	clinical	1	3.2	0.08
+Exercise	SE_E176	TC	clinical	5	2.84	0.03
+Exercise	SE_E176	TG	clinical	2	2.78	0.04
+Exercise	SE_E176	HDL	clinical	2	3.14	0.11
+Exercise	SE_E176	LDL	clinical	5	3.44	0.06
+Exercise	SE_E176	FFA	clinical	3	2.73	0.01
+Exercise	SE_E176	CRP	clinical	2	2.99	0.1
+Exercise	SE_E176	IL_6	clinical	3	3.09	0.06
+Exercise	SE_E176	TNF_alpha	clinical	5	3.22	0.08
+Exercise	SE_E176	Fibrinogen	clinical	2	3.0	0.04
+Exercise	SE_E176	Leptin	clinical	1	2.66	0.04
+Exercise	SE_E176	Adiponectin	clinical	4	2.63	0.01
+Exercise	SE_E176	Resistin	clinical	4	3.5	0.07
+Exercise	SE_E176	Weight	clinical	2	1.86	0.0
+Exercise	SE_E176	BMI	clinical	2	2.07	0.0
+Exercise	SE_E176	Body_fat_mass	clinical	3	2.38	0.03
+Exercise	SE_E176	Body_fat_pct	clinical	3	2.42	0.01
+Exercise	SE_E176	Muscle_mass	clinical	5	3.15	0.05
+Exercise	SE_E176	Skeletal_muscle_mass	clinical	3	2.8	0.03
+Exercise	SE_E176	Waist_circumference	clinical	5	2.96	0.02
+Exercise	SE_E176	SBP	clinical	2	2.96	0.02
+Exercise	SE_E176	DBP	clinical	4	2.87	0.02
+Exercise	SE_E176	FMD	clinical	4	2.64	0.05
+Exercise	SE_E176	PWV_R	clinical	2	2.46	0.02
+Exercise	SE_E176	PWV_L	clinical	2	2.57	0.01
+Exercise	SE_E176	VO2peak	clinical	1	2.63	0.01
+Exercise	SE_E176	Grip_strength_R	clinical	3	2.81	0.03
+Exercise	SE_E176	WBC	clinical	3	3.15	0.04
+Exercise	SE_E176	RBC	clinical	2	2.57	0.02
+Exercise	SE_E176	Hb	clinical	1	2.47	0.02
+Exercise	SE_E176	Hct	clinical	2	2.4	0.0
+Exercise	SE_E176	Lymphocyte	clinical	5	3.28	0.06
+Exercise	SE_E176	Monocyte	clinical	7	3.22	0.06
+Exercise	SE_E176	Eosinophil	clinical	4	3.25	0.04
+Exercise	SE_E176	Basophil	clinical	3	3.62	0.12
+Exercise	SE_E176	Platelet	clinical	6	3.18	0.02
+Exercise	SE_E176	Erythropoietin	clinical	1	2.99	0.03
+MICT	SE_rule	Acetatifactor sp900066565	taxon	2	2.51	0.05
+MICT	SE_rule	Agathobacter faecis	taxon	4	3.17	0.1
+MICT	SE_rule	Agathobacter rectalis	taxon	2	2.33	0.01
+MICT	SE_rule	Agathobaculum butyriciproducens	taxon	4	2.8	0.03
+MICT	SE_rule	Alistipes_A_871400 putredinis	taxon	2	2.49	0.03
+MICT	SE_rule	Alistipes_A_871400 shahii	taxon	2	2.0	0.01
+MICT	SE_rule	Anaerostipes hadrus	taxon	5	3.6	0.18
+MICT	SE_rule	Bacteroides_H caccae	taxon	2	3.35	0.16
+MICT	SE_rule	Bacteroides_H fragilis	taxon	2	2.21	0.01
+MICT	SE_rule	Bacteroides_H ovatus	taxon	0	1.75	0.0
+MICT	SE_rule	Bacteroides_H thetaiotaomicron	taxon	5	4.34	0.42
+MICT	SE_rule	Bacteroides_H uniformis	taxon	5	3.06	0.05
+MICT	SE_rule	Bifidobacterium longum	taxon	4	3.49	0.23
+MICT	SE_rule	Bifidobacterium pseudocatenulatum	taxon	1	2.24	0.08
+MICT	SE_rule	Bilophila wadsworthia	taxon	2	2.27	0.01
+MICT	SE_rule	Blautia_A_141781 faecis	taxon	4	3.32	0.08
+MICT	SE_rule	Blautia_A_141781 massiliensis	taxon	4	3.45	0.2
+MICT	SE_rule	Blautia_A_141781 obeum	taxon	6	3.44	0.14
+MICT	SE_rule	CAG-41 sp001941225	taxon	4	3.4	0.13
+MICT	SE_rule	Clostridium ramosum	taxon	3	2.64	0.02
+MICT	SE_rule	Clostridium_A leptum	taxon	3	3.0	0.07
+MICT	SE_rule	Clostridium_Q_135822 fessum	taxon	4	3.18	0.13
+MICT	SE_rule	Copromonas sp900066535	taxon	4	3.07	0.06
+MICT	SE_rule	Dorea_A formicigenerans	taxon	5	3.58	0.18
+MICT	SE_rule	Dorea_A longicatena	taxon	4	4.15	0.38
+MICT	SE_rule	Dysosmobacter sp000403435	taxon	3	3.36	0.16
+MICT	SE_rule	Dysosmobacter welbionis	taxon	4	3.18	0.11
+MICT	SE_rule	ER4 sp000765235	taxon	4	2.9	0.06
+MICT	SE_rule	Enterocloster sp000431375	taxon	5	3.63	0.24
+MICT	SE_rule	Eubacterium_G ventriosum	taxon	2	2.32	0.03
+MICT	SE_rule	Evtepia gabavorous	taxon	4	3.69	0.23
+MICT	SE_rule	Faecalibacterium prausnitzii_C_71358	taxon	6	3.73	0.23
+MICT	SE_rule	Faecousia sp000434635	taxon	2	2.49	0.03
+MICT	SE_rule	Fusicatenibacter saccharivorans	taxon	3	2.52	0.02
+MICT	SE_rule	Gemmiger_A_73129 qucibialis	taxon	3	3.31	0.12
+MICT	SE_rule	Lachnospira eligens	taxon	2	1.89	0.02
+MICT	SE_rule	Lachnospira rogosae_A	taxon	2	3.43	0.13
+MICT	SE_rule	Mediterraneibacter_A_155507 faecis	taxon	6	3.27	0.1
+MICT	SE_rule	Mediterraneibacter_A_155507 torques	taxon	4	3.97	0.33
+MICT	SE_rule	Odoribacter splanchnicus	taxon	5	3.71	0.2
+MICT	SE_rule	Parabacteroides_B_862066 distasonis	taxon	2	2.99	0.12
+MICT	SE_rule	Parabacteroides_B_862066 merdae	taxon	5	3.7	0.24
+MICT	SE_rule	Phascolarctobacterium_A faecium	taxon	3	3.68	0.23
+MICT	SE_rule	Phocaeicola_A_858004 plebeius	taxon	4	2.7	0.04
+MICT	SE_rule	Phocaeicola_A_858004 vulgatus	taxon	4	3.22	0.12
+MICT	SE_rule	Prevotella copri	taxon	3	3.79	0.26
+MICT	SE_rule	Romboutsia_B ilealis	taxon	3	2.82	0.04
+MICT	SE_rule	Roseburia inulinivorans	taxon	2	3.15	0.07
+MICT	SE_rule	Ruminococcus_D bicirculans	taxon	2	2.42	0.01
+MICT	SE_rule	Streptococcus vestibularis	taxon	5	2.92	0.06
+MICT	SE_rule	Sutterella wadsworthensis_A_565869	taxon	4	3.8	0.27
+MICT	SE_rule	UBA1417 sp003531055	taxon	5	3.82	0.28
+MICT	SE_rule	Unclassified Anaerobutyricum	taxon	6	3.95	0.26
+MICT	SE_rule	Unclassified Bacteroides_H	taxon	3	2.94	0.06
+MICT	SE_rule	Unclassified Bariatricus	taxon	2	2.85	0.06
+MICT	SE_rule	Unclassified Blautia_A_141780	taxon	3	2.07	0.0
+MICT	SE_rule	Unclassified Blautia_A_141781	taxon	5	3.49	0.13
+MICT	SE_rule	Unclassified Clostridium_T	taxon	5	4.09	0.25
+MICT	SE_rule	Unclassified Collinsella	taxon	4	3.66	0.15
+MICT	SE_rule	Unclassified Eisenbergiella	taxon	2	1.92	0.0
+MICT	SE_rule	Unclassified Enterocloster	taxon	3	3.32	0.09
+MICT	SE_rule	Unclassified Escherichia_710834	taxon	2	2.49	0.04
+MICT	SE_rule	Unclassified Eubacterium_I	taxon	3	2.85	0.01
+MICT	SE_rule	Unclassified Faecalibacterium	taxon	5	3.07	0.08
+MICT	SE_rule	Unclassified Gemmiger_A_73129	taxon	3	2.52	0.0
+MICT	SE_rule	Unclassified Intestinibacter	taxon	2	3.23	0.1
+MICT	SE_rule	Unclassified Lachnospira	taxon	4	3.75	0.15
+MICT	SE_rule	Unclassified Lachnospiraceae	taxon	3	2.86	0.03
+MICT	SE_rule	Unclassified Lawsonibacter	taxon	4	2.71	0.03
+MICT	SE_rule	Unclassified Porcincola	taxon	3	2.94	0.03
+MICT	SE_rule	Unclassified Ruminococcus_B	taxon	3	3.35	0.08
+MICT	SE_rule	Ruthenibacterium lactatiformans	taxon	2	2.62	0.02
+MICT	SE_rule	Lawsonibacter asaccharolyticus	taxon	4	3.31	0.08
+MICT	SE_rule	Ruminococcus_C_58660 callidus	taxon	4	4.13	0.23
+MICT	SE_rule	Butyricimonas faecihominis	taxon	1	2.93	0.06
+MICT	SE_rule	Glucose	clinical	2	1.95	0.01
+MICT	SE_rule	HbA1c	clinical	3	2.72	0.04
+MICT	SE_rule	Insulin	clinical	3	2.52	0.02
+MICT	SE_rule	TC	clinical	2	2.64	0.03
+MICT	SE_rule	TG	clinical	3	2.75	0.03
+MICT	SE_rule	HDL	clinical	3	2.89	0.02
+MICT	SE_rule	LDL	clinical	3	2.66	0.03
+MICT	SE_rule	FFA	clinical	1	1.61	0.0
+MICT	SE_rule	CRP	clinical	3	2.34	0.01
+MICT	SE_rule	IL_6	clinical	1	1.72	0.0
+MICT	SE_rule	TNF_alpha	clinical	4	3.02	0.03
+MICT	SE_rule	Fibrinogen	clinical	4	2.93	0.04
+MICT	SE_rule	Leptin	clinical	3	2.96	0.02
+MICT	SE_rule	Adiponectin	clinical	2	1.61	0.0
+MICT	SE_rule	Resistin	clinical	2	2.97	0.02
+MICT	SE_rule	Weight	clinical	4	1.83	0.0
+MICT	SE_rule	BMI	clinical	1	1.63	0.0
+MICT	SE_rule	Body_fat_mass	clinical	4	3.24	0.08
+MICT	SE_rule	Body_fat_pct	clinical	2	1.94	0.0
+MICT	SE_rule	Muscle_mass	clinical	1	2.14	0.03
+MICT	SE_rule	Skeletal_muscle_mass	clinical	3	2.9	0.03
+MICT	SE_rule	Waist_circumference	clinical	2	2.75	0.02
+MICT	SE_rule	SBP	clinical	6	3.33	0.06
+MICT	SE_rule	DBP	clinical	4	3.17	0.07
+MICT	SE_rule	FMD	clinical	4	3.78	0.15
+MICT	SE_rule	PWV_R	clinical	3	3.35	0.05
+MICT	SE_rule	PWV_L	clinical	3	2.5	0.0
+MICT	SE_rule	VO2peak	clinical	4	3.34	0.06
+MICT	SE_rule	Grip_strength_R	clinical	3	3.02	0.03
+MICT	SE_rule	WBC	clinical	5	3.83	0.16
+MICT	SE_rule	RBC	clinical	5	2.96	0.02
+MICT	SE_rule	Hb	clinical	1	1.96	0.01
+MICT	SE_rule	Hct	clinical	5	4.06	0.16
+MICT	SE_rule	Lymphocyte	clinical	3	3.39	0.09
+MICT	SE_rule	Monocyte	clinical	3	2.94	0.02
+MICT	SE_rule	Eosinophil	clinical	6	3.13	0.05
+MICT	SE_rule	Basophil	clinical	2	2.3	0.0
+MICT	SE_rule	Platelet	clinical	4	3.83	0.12
+MICT	SE_rule	Erythropoietin	clinical	3	3.39	0.04
+MICT	SE_E176	Acetatifactor sp900066565	taxon	2	2.57	0.03
+MICT	SE_E176	Agathobacter faecis	taxon	4	3.3	0.13
+MICT	SE_E176	Agathobacter rectalis	taxon	2	2.52	0.0
+MICT	SE_E176	Agathobaculum butyriciproducens	taxon	4	2.98	0.06
+MICT	SE_E176	Alistipes_A_871400 putredinis	taxon	2	2.66	0.05
+MICT	SE_E176	Alistipes_A_871400 shahii	taxon	2	2.07	0.01
+MICT	SE_E176	Anaerostipes hadrus	taxon	5	3.67	0.15
+MICT	SE_E176	Bacteroides_H caccae	taxon	1	3.51	0.17
+MICT	SE_E176	Bacteroides_H fragilis	taxon	2	2.32	0.01
+MICT	SE_E176	Bacteroides_H ovatus	taxon	0	1.91	0.01
+MICT	SE_E176	Bacteroides_H thetaiotaomicron	taxon	5	4.51	0.46
+MICT	SE_E176	Bacteroides_H uniformis	taxon	5	3.18	0.08
+MICT	SE_E176	Bifidobacterium longum	taxon	4	3.53	0.23
+MICT	SE_E176	Bifidobacterium pseudocatenulatum	taxon	1	2.32	0.07
+MICT	SE_E176	Bilophila wadsworthia	taxon	2	2.44	0.03
+MICT	SE_E176	Blautia_A_141781 faecis	taxon	4	3.43	0.11
+MICT	SE_E176	Blautia_A_141781 massiliensis	taxon	4	3.46	0.18
+MICT	SE_E176	Blautia_A_141781 obeum	taxon	5	3.58	0.18
+MICT	SE_E176	CAG-41 sp001941225	taxon	4	3.6	0.19
+MICT	SE_E176	Clostridium ramosum	taxon	3	2.76	0.04
+MICT	SE_E176	Clostridium_A leptum	taxon	3	3.08	0.09
+MICT	SE_E176	Clostridium_Q_135822 fessum	taxon	4	3.29	0.15
+MICT	SE_E176	Copromonas sp900066535	taxon	4	3.24	0.09
+MICT	SE_E176	Dorea_A formicigenerans	taxon	5	3.67	0.2
+MICT	SE_E176	Dorea_A longicatena	taxon	4	4.28	0.38
+MICT	SE_E176	Dysosmobacter sp000403435	taxon	3	3.44	0.12
+MICT	SE_E176	Dysosmobacter welbionis	taxon	3	3.47	0.16
+MICT	SE_E176	ER4 sp000765235	taxon	4	3.09	0.02
+MICT	SE_E176	Enterocloster sp000431375	taxon	5	3.76	0.21
+MICT	SE_E176	Eubacterium_G ventriosum	taxon	2	2.43	0.02
+MICT	SE_E176	Evtepia gabavorous	taxon	4	3.77	0.18
+MICT	SE_E176	Faecalibacterium prausnitzii_C_71358	taxon	5	3.85	0.26
+MICT	SE_E176	Faecousia sp000434635	taxon	1	2.57	0.03
+MICT	SE_E176	Fusicatenibacter saccharivorans	taxon	3	2.64	0.0
+MICT	SE_E176	Gemmiger_A_73129 qucibialis	taxon	3	3.39	0.09
+MICT	SE_E176	Lachnospira eligens	taxon	2	2.0	0.01
+MICT	SE_E176	Lachnospira rogosae_A	taxon	2	3.46	0.09
+MICT	SE_E176	Mediterraneibacter_A_155507 faecis	taxon	6	3.44	0.13
+MICT	SE_E176	Mediterraneibacter_A_155507 torques	taxon	4	4.15	0.34
+MICT	SE_E176	Odoribacter splanchnicus	taxon	5	3.88	0.22
+MICT	SE_E176	Parabacteroides_B_862066 distasonis	taxon	2	3.17	0.12
+MICT	SE_E176	Parabacteroides_B_862066 merdae	taxon	4	3.84	0.22
+MICT	SE_E176	Phascolarctobacterium_A faecium	taxon	3	3.72	0.23
+MICT	SE_E176	Phocaeicola_A_858004 plebeius	taxon	2	2.8	0.03
+MICT	SE_E176	Phocaeicola_A_858004 vulgatus	taxon	2	3.32	0.12
+MICT	SE_E176	Prevotella copri	taxon	3	3.9	0.29
+MICT	SE_E176	Romboutsia_B ilealis	taxon	3	2.92	0.03
+MICT	SE_E176	Roseburia inulinivorans	taxon	2	3.17	0.07
+MICT	SE_E176	Ruminococcus_D bicirculans	taxon	2	2.4	0.01
+MICT	SE_E176	Streptococcus vestibularis	taxon	4	3.09	0.06
+MICT	SE_E176	Sutterella wadsworthensis_A_565869	taxon	4	3.94	0.29
+MICT	SE_E176	UBA1417 sp003531055	taxon	5	4.04	0.33
+MICT	SE_E176	Unclassified Anaerobutyricum	taxon	6	4.13	0.28
+MICT	SE_E176	Unclassified Bacteroides_H	taxon	2	3.07	0.07
+MICT	SE_E176	Unclassified Bariatricus	taxon	2	2.98	0.06
+MICT	SE_E176	Unclassified Blautia_A_141780	taxon	3	2.24	0.0
+MICT	SE_E176	Unclassified Blautia_A_141781	taxon	5	3.6	0.11
+MICT	SE_E176	Unclassified Clostridium_T	taxon	5	4.17	0.28
+MICT	SE_E176	Unclassified Collinsella	taxon	4	3.86	0.22
+MICT	SE_E176	Unclassified Eisenbergiella	taxon	2	1.95	0.0
+MICT	SE_E176	Unclassified Enterocloster	taxon	3	3.42	0.08
+MICT	SE_E176	Unclassified Escherichia_710834	taxon	2	2.56	0.03
+MICT	SE_E176	Unclassified Eubacterium_I	taxon	2	2.92	0.03
+MICT	SE_E176	Unclassified Faecalibacterium	taxon	4	3.14	0.04
+MICT	SE_E176	Unclassified Gemmiger_A_73129	taxon	3	2.63	0.0
+MICT	SE_E176	Unclassified Intestinibacter	taxon	2	3.24	0.06
+MICT	SE_E176	Unclassified Lachnospira	taxon	3	3.94	0.17
+MICT	SE_E176	Unclassified Lachnospiraceae	taxon	3	3.01	0.02
+MICT	SE_E176	Unclassified Lawsonibacter	taxon	4	2.92	0.02
+MICT	SE_E176	Unclassified Porcincola	taxon	3	3.0	0.02
+MICT	SE_E176	Unclassified Ruminococcus_B	taxon	3	3.42	0.08
+MICT	SE_E176	Ruthenibacterium lactatiformans	taxon	2	2.69	0.0
+MICT	SE_E176	Lawsonibacter asaccharolyticus	taxon	4	3.35	0.07
+MICT	SE_E176	Ruminococcus_C_58660 callidus	taxon	4	4.16	0.22
+MICT	SE_E176	Butyricimonas faecihominis	taxon	1	3.07	0.07
+MICT	SE_E176	Glucose	clinical	2	2.12	0.01
+MICT	SE_E176	HbA1c	clinical	3	2.74	0.02
+MICT	SE_E176	Insulin	clinical	3	2.49	0.01
+MICT	SE_E176	TC	clinical	1	2.68	0.02
+MICT	SE_E176	TG	clinical	2	2.84	0.04
+MICT	SE_E176	HDL	clinical	2	3.01	0.02
+MICT	SE_E176	LDL	clinical	3	2.7	0.01
+MICT	SE_E176	FFA	clinical	1	1.65	0.0
+MICT	SE_E176	CRP	clinical	3	2.4	0.01
+MICT	SE_E176	IL_6	clinical	1	1.79	0.0
+MICT	SE_E176	TNF_alpha	clinical	4	3.23	0.04
+MICT	SE_E176	Fibrinogen	clinical	2	3.13	0.02
+MICT	SE_E176	Leptin	clinical	3	3.08	0.02
+MICT	SE_E176	Adiponectin	clinical	2	1.71	0.0
+MICT	SE_E176	Resistin	clinical	2	3.0	0.04
+MICT	SE_E176	Weight	clinical	4	1.91	0.0
+MICT	SE_E176	BMI	clinical	1	1.62	0.0
+MICT	SE_E176	Body_fat_mass	clinical	4	3.27	0.07
+MICT	SE_E176	Body_fat_pct	clinical	2	1.97	0.01
+MICT	SE_E176	Muscle_mass	clinical	1	2.17	0.02
+MICT	SE_E176	Skeletal_muscle_mass	clinical	3	2.97	0.01
+MICT	SE_E176	Waist_circumference	clinical	2	2.82	0.01
+MICT	SE_E176	SBP	clinical	6	3.46	0.08
+MICT	SE_E176	DBP	clinical	4	3.28	0.05
+MICT	SE_E176	FMD	clinical	4	3.82	0.12
+MICT	SE_E176	PWV_R	clinical	3	3.41	0.04
+MICT	SE_E176	PWV_L	clinical	2	2.56	0.0
+MICT	SE_E176	VO2peak	clinical	3	3.48	0.05
+MICT	SE_E176	Grip_strength_R	clinical	3	3.07	0.04
+MICT	SE_E176	WBC	clinical	5	3.88	0.09
+MICT	SE_E176	RBC	clinical	3	3.09	0.03
+MICT	SE_E176	Hb	clinical	1	2.02	0.0
+MICT	SE_E176	Hct	clinical	5	4.22	0.19
+MICT	SE_E176	Lymphocyte	clinical	3	3.44	0.06
+MICT	SE_E176	Monocyte	clinical	3	3.08	0.03
+MICT	SE_E176	Eosinophil	clinical	6	3.19	0.03
+MICT	SE_E176	Basophil	clinical	2	2.34	0.0
+MICT	SE_E176	Platelet	clinical	4	3.97	0.06
+MICT	SE_E176	Erythropoietin	clinical	3	3.39	0.04
+HIIT	SE_rule	Acetatifactor sp900066565	taxon	2	3.0	0.0
+HIIT	SE_rule	Agathobacter faecis	taxon	2	3.0	0.0
+HIIT	SE_rule	Agathobacter rectalis	taxon	2	2.0	0.0
+HIIT	SE_rule	Agathobaculum butyriciproducens	taxon	3	4.0	0.0
+HIIT	SE_rule	Alistipes_A_871400 putredinis	taxon	2	3.0	0.0
+HIIT	SE_rule	Alistipes_A_871400 shahii	taxon	2	2.0	0.0
+HIIT	SE_rule	Anaerostipes hadrus	taxon	1	3.0	0.0
+HIIT	SE_rule	Bacteroides_H caccae	taxon	3	3.0	0.0
+HIIT	SE_rule	Bacteroides_H fragilis	taxon	3	3.0	0.0
+HIIT	SE_rule	Bacteroides_H ovatus	taxon	4	1.0	0.0
+HIIT	SE_rule	Bacteroides_H thetaiotaomicron	taxon	5	5.0	1.0
+HIIT	SE_rule	Bacteroides_H uniformis	taxon	4	2.0	0.0
+HIIT	SE_rule	Bifidobacterium longum	taxon	2	4.0	0.0
+HIIT	SE_rule	Bifidobacterium pseudocatenulatum	taxon	5	4.0	0.0
+HIIT	SE_rule	Bilophila wadsworthia	taxon	2	3.0	0.0
+HIIT	SE_rule	Blautia_A_141781 faecis	taxon	3	3.0	0.0
+HIIT	SE_rule	Blautia_A_141781 massiliensis	taxon	2	3.0	0.0
+HIIT	SE_rule	Blautia_A_141781 obeum	taxon	2	3.0	0.0
+HIIT	SE_rule	CAG-41 sp001941225	taxon	2	3.0	0.0
+HIIT	SE_rule	Clostridium ramosum	taxon	2	3.0	0.0
+HIIT	SE_rule	Clostridium_A leptum	taxon	2	2.0	0.0
+HIIT	SE_rule	Clostridium_Q_135822 fessum	taxon	3	3.0	0.0
+HIIT	SE_rule	Copromonas sp900066535	taxon	1	2.0	0.0
+HIIT	SE_rule	Dorea_A formicigenerans	taxon	3	6.0	1.0
+HIIT	SE_rule	Dorea_A longicatena	taxon	2	3.0	0.0
+HIIT	SE_rule	Dysosmobacter sp000403435	taxon	2	2.0	0.0
+HIIT	SE_rule	Dysosmobacter welbionis	taxon	4	5.0	1.0
+HIIT	SE_rule	ER4 sp000765235	taxon	7	5.0	1.0
+HIIT	SE_rule	Enterocloster sp000431375	taxon	4	4.0	0.0
+HIIT	SE_rule	Eubacterium_G ventriosum	taxon	2	3.0	0.0
+HIIT	SE_rule	Evtepia gabavorous	taxon	2	3.0	0.0
+HIIT	SE_rule	Faecalibacterium prausnitzii_C_71358	taxon	2	2.0	0.0
+HIIT	SE_rule	Faecousia sp000434635	taxon	3	4.0	0.0
+HIIT	SE_rule	Fusicatenibacter saccharivorans	taxon	2	4.0	0.0
+HIIT	SE_rule	Gemmiger_A_73129 qucibialis	taxon	5	5.0	0.0
+HIIT	SE_rule	Lachnospira eligens	taxon	3	2.0	0.0
+HIIT	SE_rule	Lachnospira rogosae_A	taxon	1	4.0	0.0
+HIIT	SE_rule	Mediterraneibacter_A_155507 faecis	taxon	4	5.0	1.0
+HIIT	SE_rule	Mediterraneibacter_A_155507 torques	taxon	3	3.0	0.0
+HIIT	SE_rule	Odoribacter splanchnicus	taxon	3	3.0	0.0
+HIIT	SE_rule	Parabacteroides_B_862066 distasonis	taxon	4	5.0	1.0
+HIIT	SE_rule	Parabacteroides_B_862066 merdae	taxon	1	1.0	0.0
+HIIT	SE_rule	Phascolarctobacterium_A faecium	taxon	2	2.0	0.0
+HIIT	SE_rule	Phocaeicola_A_858004 plebeius	taxon	3	4.0	0.0
+HIIT	SE_rule	Phocaeicola_A_858004 vulgatus	taxon	5	5.0	1.0
+HIIT	SE_rule	Prevotella copri	taxon	2	3.0	0.0
+HIIT	SE_rule	Romboutsia_B ilealis	taxon	3	5.0	0.0
+HIIT	SE_rule	Roseburia inulinivorans	taxon	2	3.0	0.0
+HIIT	SE_rule	Ruminococcus_D bicirculans	taxon	4	4.0	0.0
+HIIT	SE_rule	Streptococcus vestibularis	taxon	5	5.0	1.0
+HIIT	SE_rule	Sutterella wadsworthensis_A_565869	taxon	4	3.0	0.0
+HIIT	SE_rule	UBA1417 sp003531055	taxon	2	2.0	0.0
+HIIT	SE_rule	Unclassified Anaerobutyricum	taxon	5	5.0	0.0
+HIIT	SE_rule	Unclassified Bacteroides_H	taxon	2	2.0	0.0
+HIIT	SE_rule	Unclassified Bariatricus	taxon	7	7.0	1.0
+HIIT	SE_rule	Unclassified Blautia_A_141780	taxon	4	5.0	0.0
+HIIT	SE_rule	Unclassified Blautia_A_141781	taxon	3	4.0	0.0
+HIIT	SE_rule	Unclassified Clostridium_T	taxon	2	1.0	0.0
+HIIT	SE_rule	Unclassified Collinsella	taxon	2	3.0	0.0
+HIIT	SE_rule	Unclassified Eisenbergiella	taxon	3	3.0	0.0
+HIIT	SE_rule	Unclassified Enterocloster	taxon	2	5.0	1.0
+HIIT	SE_rule	Unclassified Escherichia_710834	taxon	2	2.0	0.0
+HIIT	SE_rule	Unclassified Eubacterium_I	taxon	2	2.0	0.0
+HIIT	SE_rule	Unclassified Faecalibacterium	taxon	2	3.0	0.0
+HIIT	SE_rule	Unclassified Gemmiger_A_73129	taxon	6	5.0	0.0
+HIIT	SE_rule	Unclassified Intestinibacter	taxon	3	2.0	0.0
+HIIT	SE_rule	Unclassified Lachnospira	taxon	1	1.0	0.0
+HIIT	SE_rule	Unclassified Lachnospiraceae	taxon	1	1.0	0.0
+HIIT	SE_rule	Unclassified Lawsonibacter	taxon	3	4.0	0.0
+HIIT	SE_rule	Unclassified Porcincola	taxon	2	2.0	0.0
+HIIT	SE_rule	Unclassified Ruminococcus_B	taxon	2	3.0	0.0
+HIIT	SE_rule	Ruthenibacterium lactatiformans	taxon	1	2.0	0.0
+HIIT	SE_rule	Lawsonibacter asaccharolyticus	taxon	5	4.0	0.0
+HIIT	SE_rule	Ruminococcus_C_58660 callidus	taxon	3	3.0	0.0
+HIIT	SE_rule	Butyricimonas faecihominis	taxon	3	5.0	0.0
+HIIT	SE_rule	Glucose	clinical	2	3.0	0.0
+HIIT	SE_rule	HbA1c	clinical	1	2.0	0.0
+HIIT	SE_rule	Insulin	clinical	2	2.0	0.0
+HIIT	SE_rule	TC	clinical	3	3.0	0.0
+HIIT	SE_rule	TG	clinical	3	3.0	0.0
+HIIT	SE_rule	HDL	clinical	1	2.0	0.0
+HIIT	SE_rule	LDL	clinical	3	3.0	0.0
+HIIT	SE_rule	FFA	clinical	4	4.0	0.0
+HIIT	SE_rule	CRP	clinical	1	2.0	0.0
+HIIT	SE_rule	IL_6	clinical	2	2.0	0.0
+HIIT	SE_rule	TNF_alpha	clinical	1	1.0	0.0
+HIIT	SE_rule	Fibrinogen	clinical	4	4.0	0.0
+HIIT	SE_rule	Leptin	clinical	5	3.0	0.0
+HIIT	SE_rule	Adiponectin	clinical	5	3.0	0.0
+HIIT	SE_rule	Resistin	clinical	4	4.0	0.0
+HIIT	SE_rule	Weight	clinical	1	2.0	0.0
+HIIT	SE_rule	BMI	clinical	3	2.0	0.0
+HIIT	SE_rule	Body_fat_mass	clinical	2	2.0	0.0
+HIIT	SE_rule	Body_fat_pct	clinical	3	2.0	0.0
+HIIT	SE_rule	Muscle_mass	clinical	1	1.0	0.0
+HIIT	SE_rule	Skeletal_muscle_mass	clinical	3	1.0	0.0
+HIIT	SE_rule	Waist_circumference	clinical	2	1.0	0.0
+HIIT	SE_rule	SBP	clinical	2	2.0	0.0
+HIIT	SE_rule	DBP	clinical	3	3.0	0.0
+HIIT	SE_rule	FMD	clinical	3	3.0	0.0
+HIIT	SE_rule	PWV_R	clinical	2	2.0	0.0
+HIIT	SE_rule	PWV_L	clinical	1	1.0	0.0
+HIIT	SE_rule	VO2peak	clinical	2	2.0	0.0
+HIIT	SE_rule	Grip_strength_R	clinical	2	0.0	0.0
+HIIT	SE_rule	WBC	clinical	4	5.0	0.0
+HIIT	SE_rule	RBC	clinical	2	2.0	0.0
+HIIT	SE_rule	Hb	clinical	1	3.0	0.0
+HIIT	SE_rule	Hct	clinical	2	3.0	0.0
+HIIT	SE_rule	Lymphocyte	clinical	4	5.0	0.0
+HIIT	SE_rule	Monocyte	clinical	3	3.0	0.0
+HIIT	SE_rule	Eosinophil	clinical	3	3.0	0.0
+HIIT	SE_rule	Basophil	clinical	5	5.0	0.0
+HIIT	SE_rule	Platelet	clinical	2	2.0	0.0
+HIIT	SE_rule	Erythropoietin	clinical	5	4.0	0.0
+HIIT	SE_E176	Acetatifactor sp900066565	taxon	2	3.0	0.0
+HIIT	SE_E176	Agathobacter faecis	taxon	2	3.0	0.0
+HIIT	SE_E176	Agathobacter rectalis	taxon	2	2.0	0.0
+HIIT	SE_E176	Agathobaculum butyriciproducens	taxon	3	4.0	0.0
+HIIT	SE_E176	Alistipes_A_871400 putredinis	taxon	2	3.0	0.0
+HIIT	SE_E176	Alistipes_A_871400 shahii	taxon	2	2.0	0.0
+HIIT	SE_E176	Anaerostipes hadrus	taxon	3	3.0	0.0
+HIIT	SE_E176	Bacteroides_H caccae	taxon	4	3.0	0.0
+HIIT	SE_E176	Bacteroides_H fragilis	taxon	3	3.0	0.0
+HIIT	SE_E176	Bacteroides_H ovatus	taxon	4	1.0	0.0
+HIIT	SE_E176	Bacteroides_H thetaiotaomicron	taxon	5	5.0	1.0
+HIIT	SE_E176	Bacteroides_H uniformis	taxon	4	2.0	0.0
+HIIT	SE_E176	Bifidobacterium longum	taxon	4	4.0	0.0
+HIIT	SE_E176	Bifidobacterium pseudocatenulatum	taxon	5	4.0	0.0
+HIIT	SE_E176	Bilophila wadsworthia	taxon	2	3.0	0.0
+HIIT	SE_E176	Blautia_A_141781 faecis	taxon	3	3.0	0.0
+HIIT	SE_E176	Blautia_A_141781 massiliensis	taxon	2	3.0	0.0
+HIIT	SE_E176	Blautia_A_141781 obeum	taxon	2	4.0	0.0
+HIIT	SE_E176	CAG-41 sp001941225	taxon	2	3.0	0.0
+HIIT	SE_E176	Clostridium ramosum	taxon	3	3.0	0.0
+HIIT	SE_E176	Clostridium_A leptum	taxon	2	2.0	0.0
+HIIT	SE_E176	Clostridium_Q_135822 fessum	taxon	3	3.0	0.0
+HIIT	SE_E176	Copromonas sp900066535	taxon	1	2.0	0.0
+HIIT	SE_E176	Dorea_A formicigenerans	taxon	4	6.0	1.0
+HIIT	SE_E176	Dorea_A longicatena	taxon	4	3.0	0.0
+HIIT	SE_E176	Dysosmobacter sp000403435	taxon	3	3.0	0.0
+HIIT	SE_E176	Dysosmobacter welbionis	taxon	4	5.0	0.0
+HIIT	SE_E176	ER4 sp000765235	taxon	7	5.0	1.0
+HIIT	SE_E176	Enterocloster sp000431375	taxon	4	4.0	0.0
+HIIT	SE_E176	Eubacterium_G ventriosum	taxon	3	3.0	0.0
+HIIT	SE_E176	Evtepia gabavorous	taxon	3	3.0	0.0
+HIIT	SE_E176	Faecalibacterium prausnitzii_C_71358	taxon	2	2.0	0.0
+HIIT	SE_E176	Faecousia sp000434635	taxon	4	4.0	0.0
+HIIT	SE_E176	Fusicatenibacter saccharivorans	taxon	3	4.0	0.0
+HIIT	SE_E176	Gemmiger_A_73129 qucibialis	taxon	5	5.0	0.0
+HIIT	SE_E176	Lachnospira eligens	taxon	3	2.0	0.0
+HIIT	SE_E176	Lachnospira rogosae_A	taxon	1	4.0	0.0
+HIIT	SE_E176	Mediterraneibacter_A_155507 faecis	taxon	4	5.0	1.0
+HIIT	SE_E176	Mediterraneibacter_A_155507 torques	taxon	4	3.0	0.0
+HIIT	SE_E176	Odoribacter splanchnicus	taxon	3	3.0	0.0
+HIIT	SE_E176	Parabacteroides_B_862066 distasonis	taxon	4	5.0	1.0
+HIIT	SE_E176	Parabacteroides_B_862066 merdae	taxon	1	1.0	0.0
+HIIT	SE_E176	Phascolarctobacterium_A faecium	taxon	2	2.0	0.0
+HIIT	SE_E176	Phocaeicola_A_858004 plebeius	taxon	3	4.0	0.0
+HIIT	SE_E176	Phocaeicola_A_858004 vulgatus	taxon	5	5.0	1.0
+HIIT	SE_E176	Prevotella copri	taxon	2	3.0	0.0
+HIIT	SE_E176	Romboutsia_B ilealis	taxon	3	5.0	0.0
+HIIT	SE_E176	Roseburia inulinivorans	taxon	2	3.0	0.0
+HIIT	SE_E176	Ruminococcus_D bicirculans	taxon	5	4.0	0.0
+HIIT	SE_E176	Streptococcus vestibularis	taxon	5	5.0	1.0
+HIIT	SE_E176	Sutterella wadsworthensis_A_565869	taxon	4	3.0	0.0
+HIIT	SE_E176	UBA1417 sp003531055	taxon	2	2.0	0.0
+HIIT	SE_E176	Unclassified Anaerobutyricum	taxon	5	5.0	0.0
+HIIT	SE_E176	Unclassified Bacteroides_H	taxon	2	2.0	0.0
+HIIT	SE_E176	Unclassified Bariatricus	taxon	7	7.0	1.0
+HIIT	SE_E176	Unclassified Blautia_A_141780	taxon	5	5.0	0.0
+HIIT	SE_E176	Unclassified Blautia_A_141781	taxon	3	4.0	0.0
+HIIT	SE_E176	Unclassified Clostridium_T	taxon	3	2.0	0.0
+HIIT	SE_E176	Unclassified Collinsella	taxon	3	3.0	0.0
+HIIT	SE_E176	Unclassified Eisenbergiella	taxon	3	3.0	0.0
+HIIT	SE_E176	Unclassified Enterocloster	taxon	2	5.0	1.0
+HIIT	SE_E176	Unclassified Escherichia_710834	taxon	3	2.0	0.0
+HIIT	SE_E176	Unclassified Eubacterium_I	taxon	2	2.0	0.0
+HIIT	SE_E176	Unclassified Faecalibacterium	taxon	2	3.0	0.0
+HIIT	SE_E176	Unclassified Gemmiger_A_73129	taxon	6	6.0	1.0
+HIIT	SE_E176	Unclassified Intestinibacter	taxon	3	2.0	0.0
+HIIT	SE_E176	Unclassified Lachnospira	taxon	1	1.0	0.0
+HIIT	SE_E176	Unclassified Lachnospiraceae	taxon	1	1.0	0.0
+HIIT	SE_E176	Unclassified Lawsonibacter	taxon	3	4.0	0.0
+HIIT	SE_E176	Unclassified Porcincola	taxon	2	2.0	0.0
+HIIT	SE_E176	Unclassified Ruminococcus_B	taxon	4	3.0	0.0
+HIIT	SE_E176	Ruthenibacterium lactatiformans	taxon	1	2.0	0.0
+HIIT	SE_E176	Lawsonibacter asaccharolyticus	taxon	6	4.0	0.0
+HIIT	SE_E176	Ruminococcus_C_58660 callidus	taxon	4	3.0	0.0
+HIIT	SE_E176	Butyricimonas faecihominis	taxon	4	5.0	0.0
+HIIT	SE_E176	Glucose	clinical	3	3.0	0.0
+HIIT	SE_E176	HbA1c	clinical	3	3.0	0.0
+HIIT	SE_E176	Insulin	clinical	2	2.0	0.0
+HIIT	SE_E176	TC	clinical	3	3.0	0.0
+HIIT	SE_E176	TG	clinical	3	3.0	0.0
+HIIT	SE_E176	HDL	clinical	1	2.0	0.0
+HIIT	SE_E176	LDL	clinical	4	3.0	0.0
+HIIT	SE_E176	FFA	clinical	4	4.0	0.0
+HIIT	SE_E176	CRP	clinical	1	2.0	0.0
+HIIT	SE_E176	IL_6	clinical	2	2.0	0.0
+HIIT	SE_E176	TNF_alpha	clinical	2	1.0	0.0
+HIIT	SE_E176	Fibrinogen	clinical	6	4.0	0.0
+HIIT	SE_E176	Leptin	clinical	5	4.0	0.0
+HIIT	SE_E176	Adiponectin	clinical	5	3.0	0.0
+HIIT	SE_E176	Resistin	clinical	4	4.0	0.0
+HIIT	SE_E176	Weight	clinical	1	2.0	0.0
+HIIT	SE_E176	BMI	clinical	3	2.0	0.0
+HIIT	SE_E176	Body_fat_mass	clinical	2	2.0	0.0
+HIIT	SE_E176	Body_fat_pct	clinical	3	2.0	0.0
+HIIT	SE_E176	Muscle_mass	clinical	1	1.0	0.0
+HIIT	SE_E176	Skeletal_muscle_mass	clinical	3	1.0	0.0
+HIIT	SE_E176	Waist_circumference	clinical	2	1.0	0.0
+HIIT	SE_E176	SBP	clinical	2	2.0	0.0
+HIIT	SE_E176	DBP	clinical	3	3.0	0.0
+HIIT	SE_E176	FMD	clinical	3	3.0	0.0
+HIIT	SE_E176	PWV_R	clinical	2	2.0	0.0
+HIIT	SE_E176	PWV_L	clinical	1	1.0	0.0
+HIIT	SE_E176	VO2peak	clinical	2	2.0	0.0
+HIIT	SE_E176	Grip_strength_R	clinical	2	0.0	0.0
+HIIT	SE_E176	WBC	clinical	4	5.0	0.0
+HIIT	SE_E176	RBC	clinical	2	2.0	0.0
+HIIT	SE_E176	Hb	clinical	1	3.0	0.0
+HIIT	SE_E176	Hct	clinical	2	3.0	0.0
+HIIT	SE_E176	Lymphocyte	clinical	4	5.0	0.0
+HIIT	SE_E176	Monocyte	clinical	6	3.0	0.0
+HIIT	SE_E176	Eosinophil	clinical	3	3.0	0.0
+HIIT	SE_E176	Basophil	clinical	5	5.0	0.0
+HIIT	SE_E176	Platelet	clinical	3	2.0	0.0
+HIIT	SE_E176	Erythropoietin	clinical	5	4.0	0.0

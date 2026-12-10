@@ -1,0 +1,59 @@
+taxon	clinical	theta	beta	label	domain	in_controls
+Blautia_A_141781 obeum	TC	0.96	-0.1416594425166678	Total cholesterol	Metabolic	False
+Ruthenibacterium lactatiformans	Insulin	0.92	0.20216329052327714	Insulin	Metabolic	False
+Unclassified Clostridium_T	Fibrinogen	0.92	-0.14217711380806994	Fibrinogen	Inflammation/adipokines	False
+Butyricimonas faecihominis	Platelet	0.84	-0.14200250157217964	Platelets	Hematology	False
+Unclassified Anaerobutyricum	Fibrinogen	0.82	-0.12579717611610125	Fibrinogen	Inflammation/adipokines	False
+Roseburia inulinivorans	Basophil	0.82	-0.1673020032791278	Basophils (%)	Hematology	False
+Unclassified Intestinibacter	Monocyte	0.8	0.09223782335523725	Monocytes (%)	Hematology	False
+Unclassified Clostridium_T	Adiponectin	0.78	-0.02522598715543538	Adiponectin	Inflammation/adipokines	False
+Bacteroides_H caccae	TG	0.76	0.04455739679139927	Triglycerides	Metabolic	False
+Bacteroides_H caccae	TNF_alpha	0.76	-0.156783406717527	TNF-α	Inflammation/adipokines	False
+Prevotella copri	Muscle_mass	0.74	-0.06055067853809528	Muscle mass	Body composition	False
+Bacteroides_H uniformis	Body_fat_pct	0.74	-0.08160726675153465	Body fat (%)	Body composition	False
+UBA1417 sp003531055	Adiponectin	0.72	0.03721369269200863	Adiponectin	Inflammation/adipokines	False
+Acetatifactor sp900066565	CRP	0.68	0.06372433363203434	CRP	Inflammation/adipokines	False
+Sutterella wadsworthensis_A_565869	Muscle_mass	0.68	-0.03855866108205323	Muscle mass	Body composition	False
+Evtepia gabavorous	Eosinophil	0.66	0.0842985228033625	Eosinophils (%)	Hematology	False
+Unclassified Faecalibacterium	LDL	0.66	0.05714429757555065	LDL-C	Metabolic	False
+Unclassified Bacteroides_H	FMD	0.66	0.03571401510971638	FMD	Cardiovascular	False
+Unclassified Gemmiger_A_73129	DBP	0.66	0.004328828771201997	DBP	Cardiovascular	False
+Faecousia sp000434635	TNF_alpha	0.66	-0.027626780307221085	TNF-α	Inflammation/adipokines	False
+Ruthenibacterium lactatiformans	TNF_alpha	0.66	-0.04000027392976934	TNF-α	Inflammation/adipokines	False
+Unclassified Intestinibacter	Grip_strength_R	0.66	-0.0649723169746104	Grip strength (R)	Fitness	False
+Parabacteroides_B_862066 merdae	LDL	0.64	0.08814793781450195	LDL-C	Metabolic	False
+Lachnospira eligens	FFA	0.64	0.05787585594446226	Free fatty acids	Metabolic	False
+Bacteroides_H thetaiotaomicron	Resistin	0.64	-0.025443995291018956	Resistin	Inflammation/adipokines	False
+Unclassified Escherichia_710834	FMD	0.64	-0.027038693654914462	FMD	Cardiovascular	False
+Faecalibacterium prausnitzii_C_71358	HDL	0.64	-0.09268530664219268	HDL-C	Metabolic	False
+Sutterella wadsworthensis_A_565869	Lymphocyte	0.64	-0.0942231839492185	Lymphocytes (%)	Hematology	False
+Unclassified Lachnospira	Eosinophil	0.62	0.041561260109126204	Eosinophils (%)	Hematology	False
+Evtepia gabavorous	Lymphocyte	0.6	0.027223377837366947	Lymphocytes (%)	Hematology	False
+Bacteroides_H uniformis	Waist_circumference	0.6	-0.005894235903737152	Waist circumference	Body composition	False
+Unclassified Eubacterium_I	PWV_L	0.6	-0.02641075519528284	PWV (left)	Cardiovascular	False
+Dysosmobacter sp000403435	DBP	0.58	0.03935101390141944	DBP	Cardiovascular	False
+Clostridium_Q_135822 fessum	IL_6	0.58	0.03047403227956482	IL-6	Inflammation/adipokines	False
+Gemmiger_A_73129 qucibialis	IL_6	0.58	0.00968403767952208	IL-6	Inflammation/adipokines	False
+Lachnospira eligens	Monocyte	0.56	0.05776094066634884	Monocytes (%)	Hematology	False
+Sutterella wadsworthensis_A_565869	Leptin	0.56	0.0	Leptin	Inflammation/adipokines	False
+Bacteroides_H fragilis	Grip_strength_R	0.54	0.01029187635253642	Grip strength (R)	Fitness	False
+Unclassified Lachnospiraceae	Resistin	0.54	0.00811901152371975	Resistin	Inflammation/adipokines	False
+Ruminococcus_C_58660 callidus	Resistin	0.52	0.0367771169402578	Resistin	Inflammation/adipokines	False
+Odoribacter splanchnicus	CRP	0.52	0.035165370651247585	CRP	Inflammation/adipokines	False
+Lawsonibacter asaccharolyticus	LDL	0.52	0.025814846691997947	LDL-C	Metabolic	False
+Parabacteroides_B_862066 merdae	Monocyte	0.52	0.025571724330475644	Monocytes (%)	Hematology	False
+Bacteroides_H caccae	LDL	0.52	0.0	LDL-C	Metabolic	False
+Bifidobacterium pseudocatenulatum	Muscle_mass	0.52	-0.0	Muscle mass	Body composition	False
+Clostridium_Q_135822 fessum	HbA1c	0.52	0.0	HbA1c	Metabolic	False
+Phocaeicola_A_858004 vulgatus	Monocyte	0.52	-0.0027911825494400058	Monocytes (%)	Hematology	False
+Agathobaculum butyriciproducens	Basophil	0.5	-0.0	Basophils (%)	Hematology	False
+Mediterraneibacter_A_155507 torques	TNF_alpha	0.5	-0.0	TNF-α	Inflammation/adipokines	False
+Unclassified Collinsella	TC	0.5	-0.0011990570443440873	Total cholesterol	Metabolic	False
+Alistipes_A_871400 putredinis	FFA	0.5	-0.04750007334972668	Free fatty acids	Metabolic	False
+Unclassified Lawsonibacter	Adiponectin	0.48	0.006722233546326896	Adiponectin	Inflammation/adipokines	False
+Bacteroides_H fragilis	Muscle_mass	0.48	0.0	Muscle mass	Body composition	False
+Gemmiger_A_73129 qucibialis	WBC	0.48	0.0	WBC	Hematology	False
+Romboutsia_B ilealis	Waist_circumference	0.48	-0.0	Waist circumference	Body composition	False
+Romboutsia_B ilealis	Lymphocyte	0.48	-0.0	Lymphocytes (%)	Hematology	False
+Bacteroides_H ovatus	Monocyte	0.48	-0.006249938448867916	Monocytes (%)	Hematology	False
+Blautia_A_141781 obeum	Platelet	0.48	-0.04998790768820777	Platelets	Hematology	False

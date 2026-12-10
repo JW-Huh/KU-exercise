@@ -1,0 +1,1016 @@
+a	b	kind	beta	theta
+Acetatifactor	Eggerthella	taxon–taxon	-0.041264220074137485	0.44
+Acetatifactor	Roseburia	taxon–taxon	0.0733027954931215	0.72
+Acetatifactor	Ruminococcus_D	taxon–taxon	0.0006929271817242647	0.24
+Acetatifactor	Alistipes_A_871404 indistinctus	taxon–taxon	-0.00884908983363247	0.36
+Acetatifactor	Bacteroides_H caccae	taxon–taxon	-0.009299816869693207	0.52
+Acetatifactor	Blautia_A_141781 caecimuris	taxon–taxon	-0.002440459854170718	0.4
+Acetatifactor	Roseburia inulinivorans	taxon–taxon	0.14793308701523492	0.88
+Acetatifactor	HDL	taxon–clinical	0.04626023350413468	0.68
+Acetatifactor	TNF_alpha	taxon–clinical	0.0400803861454698	0.72
+Acetatifactor	Body_fat_mass	taxon–clinical	-0.03467878455189244	0.64
+Acutalibacter	Alistipes_A_871404	taxon–taxon	0.024148701075738736	0.58
+Acutalibacter	Allisonella	taxon–taxon	-0.040426291060809603	0.56
+Acutalibacter	Coprococcus_A_121497	taxon–taxon	0.04075610738613264	0.72
+Acutalibacter	Escherichia_710834	taxon–taxon	0.09462925323377025	0.68
+Acutalibacter	Ruminococcus_D	taxon–taxon	-0.011006219047687175	0.38
+Acutalibacter	Alistipes_A_871404 indistinctus	taxon–taxon	0.1987255523646198	0.8
+Acutalibacter	Anaerobutyricum soehngenii	taxon–taxon	0.017710887861038645	0.68
+Acutalibacter	Clostridium_AQ innocuum	taxon–taxon	0.019139789784917174	0.42
+Acutalibacter	Eggerthella lenta	taxon–taxon	0.01255209192187507	0.46
+Acutalibacter	Lawsonibacter asaccharolyticus	taxon–taxon	0.004985280595253083	0.32
+Acutalibacter	Roseburia hominis	taxon–taxon	-0.06049460170178683	0.72
+Acutalibacter	Vescimonas coprocola	taxon–taxon	0.0335798458609115	0.46
+Acutalibacter	CRP	taxon–clinical	-0.020881165438108168	0.54
+Acutalibacter	RBC	taxon–clinical	-0.007496347301421167	0.4
+Acutalibacter	Monocyte	taxon–clinical	-0.1337525733659066	0.8
+Acutalibacter	Erythropoietin	taxon–clinical	-0.030708925569010382	0.62
+Acutalibacter	HIIT	taxon–arm	-0.002200724580120232	0.18
+Adlercreutzia_404257	Blautia_A_141780	taxon–taxon	-0.06896015267446139	0.82
+Adlercreutzia_404257	Ruminococcus_B	taxon–taxon	-0.027160721105931828	0.42
+Adlercreutzia_404257	Adlercreutzia equolifaciens	taxon–taxon	0.6980816180669192	1.0
+Adlercreutzia_404257	Vescimonas coprocola	taxon–taxon	0.08997364529703611	0.94
+Agathobacter_164117	Coprococcus_A_187866	taxon–taxon	-0.005779643972138132	0.46
+Agathobacter_164117	Agathobacter faecis	taxon–taxon	0.4642487217500632	1.0
+Agathobacter_164117	Agathobacter rectalis	taxon–taxon	0.1371216304450307	0.98
+Agathobacter_164117	Alistipes_A_871400 shahii	taxon–taxon	-0.035707152919976004	0.58
+Agathobacter_164117	TNF_alpha	taxon–clinical	6.37251976362578e-05	0.5
+Agathobaculum	Blautia_A_141781	taxon–taxon	0.24062129326780263	1.0
+Agathobaculum	Clostridium_T	taxon–taxon	-0.03715691525710733	0.7
+Agathobaculum	Lachnospira	taxon–taxon	0.07204059824766945	0.82
+Agathobaculum	Limivivens	taxon–taxon	0.029508630155159466	0.42
+Agathobaculum	Roseburia	taxon–taxon	0.006573891301902469	0.26
+Agathobaculum	Agathobaculum butyriciproducens	taxon–taxon	0.5340333115638315	1.0
+Agathobaculum	Bacteroides_H fragilis	taxon–taxon	-0.0686500513014831	0.94
+Agathobaculum	Bacteroides_H stercoris	taxon–taxon	-0.03835105231546182	0.58
+Akkermansia	Alistipes_A_871400	taxon–taxon	0.0051275746389053784	0.28
+Akkermansia	Anaerotruncus	taxon–taxon	-0.00032132248378678003	0.28
+Akkermansia	Fimenecus	taxon–taxon	-0.05452576344161314	0.54
+Akkermansia	Limivicinus	taxon–taxon	-0.06447448517952058	0.56
+Akkermansia	Akkermansia muciniphila_D_776786	taxon–taxon	0.754978267788304	1.0
+Akkermansia	Prevotella stercorea	taxon–taxon	0.0032791720343116537	0.28
+Alistipes_A_871400	Clostridium_T	taxon–taxon	-0.03968147039550689	0.66
+Alistipes_A_871400	Copromonas	taxon–taxon	0.006895950578882857	0.52
+Alistipes_A_871400	Copromorpha	taxon–taxon	0.1051011023817535	0.9
+Alistipes_A_871400	Dysosmobacter	taxon–taxon	0.015321545487700336	0.46
+Alistipes_A_871400	Alistipes_A_871400 onderdonkii	taxon–taxon	0.19244425294271292	0.98
+Alistipes_A_871400	Alistipes_A_871400 putredinis	taxon–taxon	0.27348008912463895	1.0
+Alistipes_A_871400	Blautia_A_141781 caecimuris	taxon–taxon	0.0626146306125959	0.7
+Alistipes_A_871400	Phocaeicola_A_858004 dorei	taxon–taxon	-0.02914914943600675	0.38
+Alistipes_A_871400	Streptococcus parasanguinis	taxon–taxon	0.0025779717088643453	0.32
+Alistipes_A_871400	Sutterella wadsworthensis_A_565869	taxon–taxon	-0.0757490123039355	0.8
+Alistipes_A_871400	Muscle_mass	taxon–clinical	-0.015025305426557318	0.3
+Alistipes_A_871400	VO2peak	taxon–clinical	-0.02038609168733896	0.52
+Alistipes_A_871404	Allisonella	taxon–taxon	-0.005622016611096186	0.34
+Alistipes_A_871404	Butyricimonas	taxon–taxon	0.06898491598420364	0.78
+Alistipes_A_871404	Faecousia	taxon–taxon	0.07861727839230623	0.8
+Alistipes_A_871404	Porcincola	taxon–taxon	-0.026855352427755105	0.4
+Alistipes_A_871404	Agathobaculum butyriciproducens	taxon–taxon	-0.03332084355675853	0.52
+Alistipes_A_871404	Alistipes_A_871404 ihumii	taxon–taxon	0.3079362574665696	1.0
+Alistipes_A_871404	Alistipes_A_871404 indistinctus	taxon–taxon	0.06517031582884276	0.74
+Alistipes_A_871404	HbA1c	taxon–clinical	-0.013574237862147426	0.46
+Alistipes_A_871404	TNF_alpha	taxon–clinical	-0.03871794850936518	0.74
+Alistipes_A_871404	Platelet	taxon–clinical	-0.05979936906359605	0.82
+Allisonella	Anaerobutyricum	taxon–taxon	0.014693087786105466	0.42
+Allisonella	Parasutterella	taxon–taxon	0.04740208875015842	0.7
+Allisonella	Bacteroides_H thetaiotaomicron	taxon–taxon	-0.004490325337676121	0.58
+Allisonella	Bifidobacterium bifidum	taxon–taxon	0.05684998979506936	0.64
+Allisonella	Mediterraneibacter_A_155507 faecis	taxon–taxon	-0.014306697948963443	0.5
+Allisonella	Prevotella stercorea	taxon–taxon	0.11831409176344151	0.74
+Allisonella	DBP	taxon–clinical	-0.015940594407074547	0.38
+Allisonella	HIIT	taxon–arm	0.004635165193851324	0.36
+Alloprevotella	Coprococcus_A_121497	taxon–taxon	-0.07806174930306833	0.84
+Alloprevotella	Faecalibacillus	taxon–taxon	0.00546240560021273	0.56
+Alloprevotella	Intestinibacter	taxon–taxon	-0.00413532308631344	0.32
+Alloprevotella	Ruminococcus_D	taxon–taxon	-0.021602038698452106	0.52
+Alloprevotella	Veillonella_A	taxon–taxon	0.0625343693606539	0.7
+Alloprevotella	Phocaeicola_A_858004 plebeius	taxon–taxon	0.07062167912025363	0.74
+Alloprevotella	Phocaeicola_A_858004 vulgatus	taxon–taxon	-0.0007817263828398723	0.58
+Alloprevotella	Body_fat_mass	taxon–clinical	0.0031425418110518546	0.4
+Alloprevotella	Body_fat_pct	taxon–clinical	0.09749263384231549	0.82
+Alloprevotella	Skeletal_muscle_mass	taxon–clinical	0.009012762707128256	0.8
+Anaerobutyricum	Bifidobacterium_388775	taxon–taxon	0.09434960288156753	0.76
+Anaerobutyricum	Blautia_A_141780	taxon–taxon	-0.06222581118449007	0.7
+Anaerobutyricum	Coprococcus_A_187866	taxon–taxon	0.019818077288530068	0.64
+Anaerobutyricum	Copromonas	taxon–taxon	0.022062277588610898	0.68
+Anaerobutyricum	Ventrimonas	taxon–taxon	0.07185159845072195	0.68
+Anaerobutyricum	Agathobacter faecis	taxon–taxon	0.020902199117403788	0.6
+Anaerobutyricum	Dorea_A formicigenerans	taxon–taxon	0.21287591583638257	0.94
+Anaerobutyricum	Romboutsia_B ilealis	taxon–taxon	0.0683869537257522	0.52
+Anaerobutyricum	LDL	taxon–clinical	0.0042585525906423125	0.4
+Anaerobutyricum	Fibrinogen	taxon–clinical	-0.02044041726082071	0.44
+Anaerobutyricum	Lymphocyte	taxon–clinical	-0.003264673176499482	0.36
+Anaerostipes	Alistipes_A_871400 finegoldii	taxon–taxon	-0.0006973948138756462	0.32
+Anaerostipes	Alistipes_A_871404 indistinctus	taxon–taxon	-0.049908975127273804	0.62
+Anaerostipes	Anaerostipes hadrus	taxon–taxon	0.7441035959096847	1.0
+Anaerotignum_189125	Bifidobacterium_388775	taxon–taxon	-0.0055398245958079035	0.44
+Anaerotignum_189125	Lachnoclostridium_B	taxon–taxon	-0.03895680946121579	0.58
+Anaerotignum_189125	Parasutterella	taxon–taxon	-0.009894975571601879	0.58
+Anaerotignum_189125	Anaerotignum faecicola	taxon–taxon	0.467706772901728	1.0
+Anaerotignum_189125	Blautia_A_141781 caecimuris	taxon–taxon	0.1104371245450122	0.8
+Anaerotignum_189125	Parabacteroides_B_862066 merdae	taxon–taxon	0.0015075754852475608	0.36
+Anaerotruncus	Butyribacter	taxon–taxon	0.10663938622102055	0.8
+Anaerotruncus	Clostridium_A	taxon–taxon	0.03488458991678798	0.56
+Anaerotruncus	Fimenecus	taxon–taxon	0.030433913753778564	0.5
+Anaerotruncus	Agathobacter rectalis	taxon–taxon	-0.11687414153566543	0.8
+Anaerotruncus	Akkermansia muciniphila_D_776786	taxon–taxon	-0.00578150810759691	0.28
+Anaerotruncus	Anaerotignum faecicola	taxon–taxon	0.021411553759737773	0.44
+Anaerotruncus	Blautia_A_141781 obeum	taxon–taxon	0.027471650335889303	0.5
+Angelakisella	Faecousia	taxon–taxon	0.06418796593692223	0.76
+Angelakisella	Limivivens	taxon–taxon	-0.08475796053923643	0.8
+Angelakisella	Victivallis	taxon–taxon	0.05570484627773863	0.5
+Angelakisella	Anaerobutyricum soehngenii	taxon–taxon	0.03597149727177918	0.46
+Angelakisella	Angelakisella massiliensis	taxon–taxon	0.7501136776263405	1.0
+Bacteroides_H	Blautia_A_141780	taxon–taxon	0.028799758791474107	0.34
+Bacteroides_H	Collinsella	taxon–taxon	-0.00927329807011823	0.5
+Bacteroides_H	Dorea_A	taxon–taxon	-0.015528302234657235	0.6
+Bacteroides_H	Eubacterium_G	taxon–taxon	-0.00044740760988494705	0.38
+Bacteroides_H	Faecalibacillus	taxon–taxon	-0.045297994817952505	0.8
+Bacteroides_H	Lawsonibacter	taxon–taxon	0.011743756825924042	0.64
+Bacteroides_H	Parabacteroides_B_862066	taxon–taxon	0.1225568694115559	0.9
+Bacteroides_H	Turicibacter	taxon–taxon	-0.04944620672268609	0.66
+Bacteroides_H	Weissella_A_338544	taxon–taxon	-0.03912544262031236	0.5
+Bacteroides_H	Bacteroides_H ovatus	taxon–taxon	0.07042108323460197	0.74
+Bacteroides_H	Bacteroides_H thetaiotaomicron	taxon–taxon	0.08585395561539613	0.82
+Bacteroides_H	Bacteroides_H uniformis	taxon–taxon	0.14389282559856803	0.92
+Bacteroides_H	Dorea_A formicigenerans	taxon–taxon	-0.023838162573277935	0.52
+Bacteroides_H	Lawsonibacter asaccharolyticus	taxon–taxon	0.11368020530203879	0.92
+Bacteroides_H	Phocaeicola_A_858004 plebeius	taxon–taxon	-0.01628968775556585	0.24
+Bacteroides_H	Streptococcus parasanguinis	taxon–taxon	-0.027466680590759313	0.48
+Bariatricus	Dorea_A	taxon–taxon	0.008034219706283052	0.42
+Bariatricus	Negativibacillus	taxon–taxon	-0.0640488553680967	0.7
+Bariatricus	Porcincola	taxon–taxon	0.0066371919249732505	0.22
+Bariatricus	Streptococcus	taxon–taxon	0.11221020581495464	0.8
+Bariatricus	Alistipes_A_871400 onderdonkii	taxon–taxon	-0.024596835697716833	0.62
+Bariatricus	Alistipes_A_871404 indistinctus	taxon–taxon	-0.0772761584092535	0.62
+Bariatricus	Blautia_A_141781 faecis	taxon–taxon	0.008447481960974364	0.4
+Bariatricus	Blautia_A_141781 massiliensis	taxon–taxon	0.15771825845640894	0.9
+Bariatricus	Dorea_A longicatena	taxon–taxon	0.047168084196204475	0.66
+Bariatricus	Ruminococcus_C_58660 callidus	taxon–taxon	0.0632336626771922	0.7
+Bariatricus	Waist_circumference	taxon–clinical	0.01105294904755213	0.54
+Barnesiella	Alistipes_A_871400 communis	taxon–taxon	0.07355812451158039	0.6
+Barnesiella	Bacteroides_H uniformis	taxon–taxon	-0.0035872605738204097	0.42
+Barnesiella	Barnesiella intestinihominis	taxon–taxon	0.7539395554250719	0.96
+Barnesiella	Bifidobacterium pseudocatenulatum	taxon–taxon	0.011517972871691455	0.58
+Barnesiella	Lawsonibacter asaccharolyticus	taxon–taxon	0.0011233947848481936	0.48
+Barnesiella	Insulin	taxon–clinical	0.02576346884358809	0.62
+Barnesiella	Adiponectin	taxon–clinical	-0.03321561457761382	0.66
+Bifidobacterium_388775	Eubacterium_G	taxon–taxon	0.04698122577480421	0.62
+Bifidobacterium_388775	Sellimonas	taxon–taxon	0.0014795495039110912	0.34
+Bifidobacterium_388775	Bifidobacterium adolescentis	taxon–taxon	0.07926819388410697	0.72
+Bifidobacterium_388775	Bifidobacterium bifidum	taxon–taxon	0.27641170190900943	0.98
+Bifidobacterium_388775	Bifidobacterium longum	taxon–taxon	0.19465544458264764	0.92
+Bifidobacterium_388775	Bifidobacterium pseudocatenulatum	taxon–taxon	0.11845332217234421	0.86
+Bifidobacterium_388775	Eubacterium_J plexicaudatum	taxon–taxon	-0.028149345191327828	0.52
+Bifidobacterium_388775	Lachnospira eligens	taxon–taxon	0.0008433546099405239	0.36
+Bifidobacterium_388775	Lawsonibacter asaccharolyticus	taxon–taxon	0.0016170946061766706	0.42
+Bifidobacterium_388775	Odoribacter splanchnicus	taxon–taxon	-0.003398352804051287	0.18
+Bilophila	Collinsella	taxon–taxon	-0.006268611134742879	0.14
+Bilophila	Bilophila wadsworthia	taxon–taxon	0.7534866211571117	1.0
+Bilophila	PWV_R	taxon–clinical	0.02577733421608293	0.38
+Blautia_A_141780	Klebsiella_724518	taxon–taxon	-0.006772139517227834	0.44
+Blautia_A_141780	Parasutterella	taxon–taxon	-0.06697768012270679	0.58
+Blautia_A_141780	Prevotella	taxon–taxon	-0.002361925736998651	0.42
+Blautia_A_141780	Alistipes_A_871400 shahii	taxon–taxon	0.0002918107007895356	0.32
+Blautia_A_141780	Bacteroides_H caccae	taxon–taxon	0.0404306989131396	0.66
+Blautia_A_141780	Bifidobacterium adolescentis	taxon–taxon	-0.02384772576845421	0.4
+Blautia_A_141780	Phascolarctobacterium_A faecium	taxon–taxon	-0.008466389941086946	0.28
+Blautia_A_141780	Phocaeicola_A_858004 vulgatus	taxon–taxon	0.03419616878762724	0.66
+Blautia_A_141780	Streptococcus parasanguinis	taxon–taxon	-0.005774229324638746	0.5
+Blautia_A_141780	TNF_alpha	taxon–clinical	-0.10428372904151566	0.8
+Blautia_A_141780	FMD	taxon–clinical	0.006570272886879385	0.28
+Blautia_A_141780	WBC	taxon–clinical	-0.0353256980207325	0.7
+Blautia_A_141781	Klebsiella_724518	taxon–taxon	-0.026893630997728898	0.48
+Blautia_A_141781	Sellimonas	taxon–taxon	0.004663082251888719	0.52
+Blautia_A_141781	Anaerostipes hadrus	taxon–taxon	0.08172418592241845	0.78
+Blautia_A_141781	Bacteroides_H fragilis	taxon–taxon	-0.07835566099672364	0.84
+Blautia_A_141781	Blautia_A_141781 faecis	taxon–taxon	0.08129038003107329	0.78
+Blautia_A_141781	Blautia_A_141781 massiliensis	taxon–taxon	0.06055826505489799	0.82
+Blautia_A_141781	Phocaeicola_A_858004 vulgatus	taxon–taxon	-0.033844737436634645	0.7
+Blautia_A_141781	CRP	taxon–clinical	0.010806240712759959	0.48
+Borkfalkia	Schaedlerella	taxon–taxon	0.004644551731160544	0.54
+Borkfalkia	Angelakisella massiliensis	taxon–taxon	0.014614626676190231	0.54
+Borkfalkia	Bifidobacterium longum	taxon–taxon	0.005820260759519966	0.52
+Borkfalkia	Gemmiger_A_73129 qucibialis	taxon–taxon	-0.027038675117985456	0.56
+Borkfalkia	Streptococcus parasanguinis	taxon–taxon	-0.17924422001056012	0.92
+Borkfalkia	RBC	taxon–clinical	-0.0062432351193782085	0.48
+Butyribacter	Escherichia_710834	taxon–taxon	-0.14949913223758637	0.88
+Butyribacter	Eubacterium_R	taxon–taxon	-0.1630642571262903	0.82
+Butyribacter	Limivicinus	taxon–taxon	-0.018185657802396723	0.56
+Butyribacter	Oliverpabstia	taxon–taxon	0.08844118437758126	0.82
+Butyribacter	Onthenecus	taxon–taxon	0.01160083902391442	0.42
+Butyribacter	Ruminococcus_D	taxon–taxon	0.016473954938119973	0.52
+Butyribacter	Alistipes_A_871400 communis	taxon–taxon	-0.10335978699838486	0.76
+Butyribacter	Anaerostipes hadrus	taxon–taxon	-0.004363140282598755	0.3
+Butyribacter	Bacteroides_H cellulosilyticus	taxon–taxon	0.034483267779977	0.62
+Butyribacter	Gemmiger_A_73129 qucibialis	taxon–taxon	0.05004829341420122	0.72
+Butyribacter	Phocaeicola_A_858004 coprocola	taxon–taxon	-0.03570727444008063	0.8
+Butyribacter	LDL	taxon–clinical	-0.0012211616887097341	0.32
+Butyribacter	IL_6	taxon–clinical	0.03253405744657434	0.54
+Butyricimonas	Odoribacter_865974	taxon–taxon	0.013429925747001078	0.56
+Butyricimonas	Phocea	taxon–taxon	0.027741863439933317	0.52
+Butyricimonas	Alistipes_A_871400 communis	taxon–taxon	0.008872735871704866	0.54
+Butyricimonas	Bacteroides_H ovatus	taxon–taxon	0.010978292222217884	0.5
+Butyricimonas	Butyricimonas faecihominis	taxon–taxon	0.356857669716835	1.0
+Butyricimonas	Butyricimonas virosa	taxon–taxon	0.31440926961834403	1.0
+Butyricimonas	Mediterraneibacter_A_155507 faecis	taxon–taxon	-0.02928093029276957	0.68
+Butyricimonas	PWV_L	taxon–clinical	-8.406719468778691e-05	0.4
+Catenibacterium	Faecalibacillus	taxon–taxon	0.015064134604756689	0.38
+Catenibacterium	Klebsiella_724518	taxon–taxon	0.05398679125225395	0.62
+Catenibacterium	Veillonella_A	taxon–taxon	0.07680055675896102	0.6
+Catenibacterium	Vescimonas	taxon–taxon	-0.016424760398285547	0.42
+Catenibacterium	Victivallis	taxon–taxon	-0.07964523392607853	0.86
+Catenibacterium	Alistipes_A_871400 putredinis	taxon–taxon	-0.021757135521140607	0.64
+Catenibacterium	Bacteroides_H caccae	taxon–taxon	-0.018239588258092677	0.48
+Catenibacterium	Bacteroides_H fragilis	taxon–taxon	-0.08393907824845595	0.66
+Catenibacterium	Bacteroides_H stercoris	taxon–taxon	-0.061507679767636506	0.72
+Catenibacterium	Faecalibacillus intestinalis	taxon–taxon	0.05565524093843443	0.72
+Catenibacterium	Gemmiger_A_73129 qucibialis	taxon–taxon	0.014961538476091723	0.7
+Catenibacterium	Paraprevotella clara	taxon–taxon	0.006750020660822239	0.66
+Catenibacterium	Ruminococcus_C_58660 callidus	taxon–taxon	0.03924298880562326	0.76
+Clostridium_A	Collinsella	taxon–taxon	0.029523192062779424	0.4
+Clostridium_A	Limivicinus	taxon–taxon	0.003215835970465961	0.2
+Clostridium_A	Ventrimonas	taxon–taxon	-0.022010263909690866	0.48
+Clostridium_A	Agathobacter rectalis	taxon–taxon	-0.03507597221649296	0.6
+Clostridium_A	Alistipes_A_871404 indistinctus	taxon–taxon	0.0640150475572996	0.72
+Clostridium_A	Clostridium_A leptum	taxon–taxon	0.7225851108826049	1.0
+Clostridium_A	Mediterraneibacter_A_155507 torques	taxon–taxon	0.009422278009290663	0.36
+Clostridium_AQ	Pseudobutyricicoccus	taxon–taxon	0.05038411901328553	0.78
+Clostridium_AQ	Ruminococcus_B	taxon–taxon	0.09870129797274782	0.96
+Clostridium_AQ	Clostridium_AQ innocuum	taxon–taxon	0.7424358299470231	1.0
+Clostridium_Q_135822	Collinsella	taxon–taxon	0.020136778937117596	0.2
+Clostridium_Q_135822	Eubacterium_I	taxon–taxon	0.07834850730732358	0.68
+Clostridium_Q_135822	Vescimonas	taxon–taxon	-0.00123468352408198	0.28
+Clostridium_Q_135822	Clostridium_Q_135822 fessum	taxon–taxon	0.709640906273275	1.0
+Clostridium_Q_135822	Phocaeicola_A_858004 coprocola	taxon–taxon	0.044918359038209635	0.58
+Clostridium_Q_135822	Phocaeicola_A_858004 dorei	taxon–taxon	0.021924591170676307	0.38
+Clostridium_T	Copromorpha	taxon–taxon	-0.0034602298357935056	0.44
+Clostridium_T	Dysosmobacter	taxon–taxon	-0.06504549227779084	0.52
+Clostridium_T	Clostridium_T disporicum_203972	taxon–taxon	0.31985211286281817	1.0
+Clostridium_T	HbA1c	taxon–clinical	-0.16249670396603988	0.92
+Clostridium_T	Platelet	taxon–clinical	0.027486623648408957	0.62
+Collinsella	Coprobacter	taxon–taxon	0.011066458959682956	0.54
+Collinsella	Enterocloster	taxon–taxon	-0.17597779087470594	0.9
+Collinsella	Parabacteroides_B_862066	taxon–taxon	-0.07929243414770139	0.82
+Collinsella	Prevotella	taxon–taxon	0.00033664152003102095	0.32
+Collinsella	Turicibacter	taxon–taxon	0.009910291022515571	0.32
+Collinsella	Victivallis	taxon–taxon	-0.047162375771140984	0.62
+Collinsella	Bifidobacterium adolescentis	taxon–taxon	0.08901747559281155	0.64
+Collinsella	TC	taxon–clinical	-0.05262905076722553	0.66
+Collinsella	Body_fat_mass	taxon–clinical	0.013967792040677109	0.4
+Coprobacter	Eubacterium_R	taxon–taxon	-0.08874026738259497	0.84
+Coprobacter	Faecousia	taxon–taxon	-0.021321692566869388	0.62
+Coprobacter	Alistipes_A_871400 putredinis	taxon–taxon	0.03984883726168135	0.68
+Coprobacter	Clostridium_A leptum	taxon–taxon	0.11306684162603772	0.84
+Coprobacter	Lachnospira rogosae_A	taxon–taxon	-0.022070550345941943	0.5
+Coprobacter	Prevotella copri	taxon–taxon	0.006169975141888419	0.64
+Coprobacter	PWV_L	taxon–clinical	-0.034834978275474215	0.68
+Coprococcus_A_121497	Negativibacillus	taxon–taxon	0.05898479127239732	0.64
+Coprococcus_A_121497	Porcincola	taxon–taxon	0.11854499341528263	0.84
+Coprococcus_A_121497	Pseudobutyricicoccus	taxon–taxon	0.014211142670317312	0.58
+Coprococcus_A_121497	Bacteroides_H ovatus	taxon–taxon	0.011187703209639004	0.6
+Coprococcus_A_121497	Resistin	taxon–clinical	0.04992402477811228	0.84
+Coprococcus_A_121497	Erythropoietin	taxon–clinical	-0.09962599863840788	0.84
+Coprococcus_A_187866	Lachnoclostridium_B	taxon–taxon	0.04786121738116629	0.74
+Coprococcus_A_187866	Limivivens	taxon–taxon	0.019506959209381437	0.56
+Coprococcus_A_187866	Blautia_A_141781 faecis	taxon–taxon	0.06806015405073548	0.66
+Coprococcus_A_187866	Blautia_A_141781 obeum	taxon–taxon	0.013629426905507617	0.48
+Coprococcus_A_187866	Coprococcus_A_187866 catus	taxon–taxon	0.6963915532291332	1.0
+Copromonas	Limiplasma	taxon–taxon	-0.011456240850765803	0.46
+Copromonas	Mediterraneibacter_A_155507	taxon–taxon	0.0034910761476279867	0.52
+Copromonas	Odoribacter_865974	taxon–taxon	0.013625544289106886	0.38
+Copromonas	Ventrimonas	taxon–taxon	0.36485246663013915	1.0
+Copromonas	Bacteroides_H uniformis	taxon–taxon	0.04242840049029555	0.56
+Copromonas	Barnesiella intestinihominis	taxon–taxon	-0.047723344150580035	0.66
+Copromonas	Prevotella stercorea	taxon–taxon	0.011824118649238624	0.52
+Copromorpha	Vescimonas	taxon–taxon	0.06771837756921545	0.78
+Copromorpha	Agathobacter rectalis	taxon–taxon	-0.006446544971478519	0.52
+Copromorpha	Evtepia gabavorous	taxon–taxon	0.02823348894930175	0.64
+Copromorpha	Gemmiger_A_73129 qucibialis	taxon–taxon	-0.007940210650604277	0.52
+Copromorpha	Lawsonibacter asaccharolyticus	taxon–taxon	0.06312334083011711	0.66
+Copromorpha	Prevotella copri	taxon–taxon	-0.08293630670795507	0.9
+Copromorpha	Sutterella wadsworthensis_A_565869	taxon–taxon	-0.0417120547525816	0.74
+Dialister	Haemophilus_D_735815	taxon–taxon	0.022946050005356072	0.58
+Dialister	Mediterraneibacter_A_155507	taxon–taxon	-0.00402390560577446	0.46
+Dialister	Ruminococcus_B	taxon–taxon	-0.0024276692851755975	0.38
+Dialister	Ruminococcus_E	taxon–taxon	0.10314030331346073	0.82
+Dialister	Sellimonas	taxon–taxon	0.043808328842039855	0.54
+Dialister	Anaerobutyricum soehngenii	taxon–taxon	-0.220076575123843	0.96
+Dialister	Bifidobacterium bifidum	taxon–taxon	0.013191446731736403	0.46
+Dialister	Blautia_A_141781 obeum	taxon–taxon	0.030039956813964156	0.38
+Dialister	Mediterraneibacter_A_155507 torques	taxon–taxon	-0.09328157400291608	0.92
+Dialister	Ruminococcus_C_58660 callidus	taxon–taxon	-0.0004243803132970147	0.36
+Dialister	Schaedlerella glycyrrhizinilytica_A	taxon–taxon	-0.03743585678380137	0.72
+Dorea_A	Onthenecus	taxon–taxon	-0.005443738015223962	0.2
+Dorea_A	Streptococcus	taxon–taxon	0.0008096737131617309	0.36
+Dorea_A	Clostridium_T disporicum_203972	taxon–taxon	0.019182296159587414	0.56
+Dorea_A	Dorea_A formicigenerans	taxon–taxon	0.20826449068052402	1.0
+Dorea_A	Dorea_A longicatena	taxon–taxon	0.5555977912440971	1.0
+Dorea_A	Grip_strength_R	taxon–clinical	0.023761525258796126	0.6
+Dorea_A	Erythropoietin	taxon–clinical	0.04667886783529719	0.68
+Dysosmobacter	Lawsonibacter	taxon–taxon	0.05179446918468132	0.66
+Dysosmobacter	Mediterraneibacter_A_155507	taxon–taxon	0.0006320647746571595	0.56
+Dysosmobacter	Parabacteroides_B_862066	taxon–taxon	0.019267572075140082	0.76
+Dysosmobacter	Agathobaculum butyriciproducens	taxon–taxon	-0.011138955243648814	0.42
+Dysosmobacter	Bacteroides_H thetaiotaomicron	taxon–taxon	0.18225394482084123	0.98
+Dysosmobacter	Clostridium ramosum	taxon–taxon	0.02644969271172731	0.64
+Dysosmobacter	Dysosmobacter welbionis	taxon–taxon	0.4520260505101573	1.0
+Dysosmobacter	Sutterella wadsworthensis_A_565869	taxon–taxon	-0.02971026890924784	0.66
+Dysosmobacter	LDL	taxon–clinical	0.154220942805274	0.94
+Dysosmobacter	SBP	taxon–clinical	0.05401475091686709	0.9
+Dysosmobacter	MICT	taxon–arm	-0.02029537493539739	0.54
+Eggerthella	Lachnoclostridium_B	taxon–taxon	0.02340851859622241	0.52
+Eggerthella	Lawsonibacter	taxon–taxon	0.0479687046443679	0.34
+Eggerthella	Bacteroides_H caccae	taxon–taxon	0.028547083477270127	0.32
+Eggerthella	Eggerthella lenta	taxon–taxon	0.754895231820121	1.0
+Eggerthella	Lachnospira eligens	taxon–taxon	-0.062075791069789096	0.8
+Eggerthella	VO2peak	taxon–clinical	-0.013798699736062297	0.48
+Eisenbergiella	Paraprevotella	taxon–taxon	-0.014848071657973834	0.48
+Eisenbergiella	Agathobacter rectalis	taxon–taxon	-0.038290314815337644	0.7
+Eisenbergiella	Alistipes_A_871400 onderdonkii	taxon–taxon	-0.02634722909648771	0.52
+Eisenbergiella	Lachnospira eligens	taxon–taxon	0.0024661889577150147	0.62
+Eisenbergiella	Parabacteroides_B_862066 distasonis	taxon–taxon	-0.002291687707895498	0.46
+Eisenbergiella	Basophil	taxon–clinical	-0.041975463144744984	0.6
+Eisenbergiella	Erythropoietin	taxon–clinical	0.11414573897246194	0.8
+Enterocloster	Eubacterium_R	taxon–taxon	-0.08074541085542296	0.66
+Enterocloster	Limiplasma	taxon–taxon	-0.01383277191229391	0.42
+Enterocloster	Onthenecus	taxon–taxon	-0.002558185939831761	0.32
+Enterocloster	Parabacteroides_B_862066	taxon–taxon	0.14738063165743587	0.96
+Enterocloster	Phocaeicola_A_858004	taxon–taxon	0.02307997227805848	0.56
+Enterocloster	Pseudobutyricicoccus	taxon–taxon	-0.053500728309806414	0.82
+Enterocloster	Vescimonas	taxon–taxon	-0.15531002788215506	0.92
+Enterocloster	Blautia_A_141781 massiliensis	taxon–taxon	0.017163248198778097	0.5
+Enterocloster	VO2peak	taxon–clinical	0.017084076986790483	0.56
+Enterococcus_B	Eubacterium_R	taxon–taxon	0.1483637502392201	0.8
+Enterococcus_B	Lachnospira	taxon–taxon	-0.043116406911535496	0.74
+Enterococcus_B	Weissella_A_338544	taxon–taxon	0.03307190515401765	0.56
+Enterococcus_B	Butyricimonas virosa	taxon–taxon	-0.1471741532649486	0.9
+Enterococcus_B	Faecalibacterium prausnitzii_C_71358	taxon–taxon	-0.011665516175048445	0.36
+Enterococcus_B	Faecalimonas phoceensis	taxon–taxon	-0.000506677968495768	0.34
+Enterococcus_B	Parabacteroides_B_862066 merdae	taxon–taxon	-0.1565169090394804	0.88
+Enterococcus_B	Sutterella wadsworthensis_A_565869	taxon–taxon	0.08190998527013697	0.76
+Enterococcus_B	HDL	taxon–clinical	0.0009412584174153567	0.44
+Enterococcus_B	FFA	taxon–clinical	-0.07835260470894666	0.72
+Erysipelatoclostridium	Lawsonibacter	taxon–taxon	0.10320000547564448	0.98
+Erysipelatoclostridium	Roseburia	taxon–taxon	0.002952400456194091	0.24
+Erysipelatoclostridium	Ruminococcus_C_58660	taxon–taxon	-0.07256172041411364	0.96
+Erysipelatoclostridium	Bifidobacterium bifidum	taxon–taxon	0.008251978978480977	0.16
+Erysipelatoclostridium	Clostridium ramosum	taxon–taxon	0.6753060473683936	1.0
+Escherichia_710834	Fusicatenibacter	taxon–taxon	-0.05157854516421008	0.66
+Escherichia_710834	Roseburia	taxon–taxon	-0.12077612197032712	0.86
+Escherichia_710834	Alistipes_A_871400 onderdonkii	taxon–taxon	-0.09862544709697116	0.76
+Escherichia_710834	Alistipes_A_871404 indistinctus	taxon–taxon	0.0017836548011024248	0.44
+Escherichia_710834	Bifidobacterium bifidum	taxon–taxon	-0.0021010061696625413	0.52
+Escherichia_710834	Clostridium_AQ innocuum	taxon–taxon	0.01965497170844362	0.42
+Escherichia_710834	Eubacterium_J plexicaudatum	taxon–taxon	0.04127861094190347	0.6
+Escherichia_710834	Phascolarctobacterium_A faecium	taxon–taxon	0.01715197188383994	0.54
+Escherichia_710834	FMD	taxon–clinical	-0.013175206643082941	0.46
+Eubacterium_G	Klebsiella_724518	taxon–taxon	-0.004446760437722382	0.32
+Eubacterium_G	Eubacterium_G ventriosum	taxon–taxon	0.48978443173420505	1.0
+Eubacterium_G	Faecalibacterium prausnitzii_C_71358	taxon–taxon	0.030531955465770394	0.42
+Eubacterium_G	Lachnospira eligens	taxon–taxon	0.026026770894921218	0.52
+Eubacterium_G	Lachnospira rogosae_A	taxon–taxon	0.0589932056376594	0.66
+Eubacterium_G	WBC	taxon–clinical	0.038201244878350166	0.76
+Eubacterium_G	Erythropoietin	taxon–clinical	0.019784311081839256	0.36
+Eubacterium_I	Faecalibacterium	taxon–taxon	0.024220939450622675	0.52
+Eubacterium_I	Ruminococcus_B	taxon–taxon	0.10526590775436367	0.8
+Eubacterium_I	Alistipes_A_871404 indistinctus	taxon–taxon	-0.05522390013638223	0.62
+Eubacterium_I	Anaerotignum faecicola	taxon–taxon	0.029168397429672185	0.66
+Eubacterium_I	Roseburia inulinivorans	taxon–taxon	0.005122223448878265	0.32
+Eubacterium_I	Vescimonas coprocola	taxon–taxon	-0.008831120634962445	0.42
+Eubacterium_I	PWV_L	taxon–clinical	-0.04477322912077468	0.56
+Eubacterium_J	Vescimonas	taxon–taxon	0.049944645273657814	0.48
+Eubacterium_J	Eubacterium_J plexicaudatum	taxon–taxon	0.7535257291542583	0.98
+Eubacterium_J	Phocaeicola_A_858004 vulgatus	taxon–taxon	0.011050670678740552	0.28
+Eubacterium_J	Roseburia inulinivorans	taxon–taxon	0.005265697763136321	0.56
+Eubacterium_J	TNF_alpha	taxon–clinical	-0.0068831628128492835	0.42
+Eubacterium_R	Limiplasma	taxon–taxon	0.013470483245572432	0.42
+Eubacterium_R	Limivivens	taxon–taxon	-0.03857669510059644	0.56
+Eubacterium_R	Blautia_A_141781 massiliensis	taxon–taxon	-0.019201393665851333	0.4
+Eubacterium_R	Faecalibacterium prausnitzii_C_71358	taxon–taxon	-0.02673287715297743	0.4
+Eubacterium_R	Phascolarctobacterium_A faecium	taxon–taxon	0.006098437812531281	0.44
+Eubacterium_R	Phocaeicola_A_858004 vulgatus	taxon–taxon	0.0013217338800950546	0.38
+Eubacterium_R	Romboutsia_B ilealis	taxon–taxon	-0.03092642530315524	0.44
+Eubacterium_R	Monocyte	taxon–clinical	-0.01764563974384969	0.54
+Eubacterium_R	MICT	taxon–arm	-0.0006205706431600702	0.34
+Evtepia	Vescimonas	taxon–taxon	0.07788375657347793	0.68
+Evtepia	Alistipes_A_871400 finegoldii	taxon–taxon	0.049596318753511316	0.56
+Evtepia	Evtepia gabavorous	taxon–taxon	0.666877705228184	1.0
+Faecalibacillus	Anaerobutyricum soehngenii	taxon–taxon	0.0608678197342247	0.84
+Faecalibacillus	Anaerotignum faecicola	taxon–taxon	-0.01973385468966955	0.46
+Faecalibacillus	Bacteroides_H caccae	taxon–taxon	-0.0019047300605074344	0.36
+Faecalibacillus	Bifidobacterium bifidum	taxon–taxon	-0.054797951124996476	0.72
+Faecalibacillus	Faecalibacillus intestinalis	taxon–taxon	0.6920643033667937	1.0
+Faecalibacillus	CRP	taxon–clinical	-0.014290630414411587	0.56
+Faecalibacterium	Limivivens	taxon–taxon	0.00894331505730032	0.36
+Faecalibacterium	Alistipes_A_871400 finegoldii	taxon–taxon	-0.0022784559312545517	0.28
+Faecalibacterium	Bacteroides_H cellulosilyticus	taxon–taxon	0.021000617531429223	0.54
+Faecalibacterium	Blautia_A_141781 faecis	taxon–taxon	0.041632107566903956	0.52
+Faecalibacterium	Faecalibacterium prausnitzii_C_71358	taxon–taxon	0.6681307431908716	1.0
+Faecalibacterium	Lachnospira eligens	taxon–taxon	0.028474581752421648	0.52
+Faecalibacterium	WBC	taxon–clinical	0.021026174479928845	0.58
+Faecalimonas	Onthenecus	taxon–taxon	0.039637196927630694	0.64
+Faecalimonas	Roseburia	taxon–taxon	0.00227443697495617	0.38
+Faecalimonas	Alistipes_A_871400 finegoldii	taxon–taxon	0.003124431177381524	0.3
+Faecalimonas	Faecalimonas phoceensis	taxon–taxon	0.7054442419952857	1.0
+Faecousia	Lachnospira	taxon–taxon	-0.028003596793033006	0.56
+Faecousia	Phocea	taxon–taxon	0.03727681787610884	0.72
+Faecousia	Vescimonas	taxon–taxon	0.04060087265087234	0.44
+Faecousia	Lachnospira rogosae_A	taxon–taxon	-0.07583425865466878	0.64
+Faecousia	Mediterraneibacter_A_155507 faecis	taxon–taxon	-0.0934119847571015	0.84
+Faecousia	Vescimonas coprocola	taxon–taxon	0.011147084019610959	0.46
+Faecousia	VO2peak	taxon–clinical	-0.06921800360930862	0.72
+Faecousia	Hct	taxon–clinical	-0.03871597492865404	0.58
+Faecousia	Lymphocyte	taxon–clinical	-0.0004349701532657362	0.38
+Fimenecus	Lachnoclostridium_B	taxon–taxon	-0.1531831533449171	0.92
+Fimenecus	Bacteroides_H cellulosilyticus	taxon–taxon	0.19337114998959912	0.98
+Fimenecus	Bifidobacterium pseudocatenulatum	taxon–taxon	-0.011015277885777348	0.48
+Fimenecus	Gemmiger_A_73129 qucibialis	taxon–taxon	0.11730028043468246	1.0
+Fimenecus	Phocaeicola_A_858004 plebeius	taxon–taxon	-0.010396189409919715	0.48
+Fimenecus	Ruminococcus_C_58660 callidus	taxon–taxon	0.018222935811672145	0.48
+Fimenecus	PWV_L	taxon–clinical	0.024517211394822574	0.6
+Fusicatenibacter	Ventrimonas	taxon–taxon	0.10556770082113069	0.8
+Fusicatenibacter	Alistipes_A_871404 indistinctus	taxon–taxon	-0.0006194458489749766	0.26
+Fusicatenibacter	Butyricimonas virosa	taxon–taxon	0.1104669476507156	0.88
+Fusicatenibacter	Fusicatenibacter saccharivorans	taxon–taxon	0.7521021367405003	1.0
+Gemmiger_A_73129	Agathobacter rectalis	taxon–taxon	0.08594564548565939	0.76
+Gemmiger_A_73129	Bifidobacterium bifidum	taxon–taxon	-0.0642616141405363	0.74
+Gemmiger_A_73129	Dorea_A longicatena	taxon–taxon	0.017448831235124005	0.5
+Gemmiger_A_73129	Gemmiger_A_73129 qucibialis	taxon–taxon	0.18648280275931148	0.96
+Gemmiger_A_73129	Phocaeicola_A_858004 coprocola	taxon–taxon	0.011406165231564923	0.56
+Gemmiger_A_73129	Ruminiclostridium_E siraeum	taxon–taxon	-0.05797318314159679	0.56
+Gemmiger_A_73129	Sellimonas intestinalis	taxon–taxon	-0.00018891238522704466	0.38
+Gemmiger_A_73129	VO2peak	taxon–clinical	-0.0030432833617860056	0.52
+Haemophilus_D_735815	Oliverpabstia	taxon–taxon	0.04632349312484859	0.7
+Haemophilus_D_735815	Parasutterella	taxon–taxon	0.020731164938846785	0.44
+Haemophilus_D_735815	Phocea	taxon–taxon	-0.019460865909772723	0.54
+Haemophilus_D_735815	Alistipes_A_871400 finegoldii	taxon–taxon	-0.017625207299825713	0.46
+Haemophilus_D_735815	Bacteroides_H caccae	taxon–taxon	-0.035941076518603676	0.56
+Haemophilus_D_735815	Bacteroides_H ovatus	taxon–taxon	-0.019867470729163797	0.66
+Haemophilus_D_735815	Bifidobacterium pseudocatenulatum	taxon–taxon	-0.0032240687987899236	0.42
+Haemophilus_D_735815	Mediterraneibacter_A_155507 torques	taxon–taxon	-0.25640804383619525	0.98
+Haemophilus_D_735815	Streptococcus parasanguinis	taxon–taxon	0.06582361725907317	0.82
+Haemophilus_D_735815	Leptin	taxon–clinical	-0.09074842922790154	0.62
+Haemophilus_D_735815	Monocyte	taxon–clinical	0.03646265328478268	0.72
+Intestinibacter	Lawsonibacter	taxon–taxon	0.09116681668214215	0.68
+Intestinibacter	Phocaeicola_A_858004	taxon–taxon	-0.08102993650437992	0.8
+Intestinibacter	Ruminococcus_E	taxon–taxon	0.07363575330856481	0.62
+Intestinibacter	Veillonella_A	taxon–taxon	-0.0017121569088744853	0.4
+Intestinibacter	Phocaeicola_A_858004 vulgatus	taxon–taxon	-0.00024068185008224453	0.46
+Intestinibacter	PWV_R	taxon–clinical	0.053241703444392066	0.68
+Intestinibacter	VO2peak	taxon–clinical	-0.014917126959030172	0.52
+Klebsiella_724518	Limivicinus	taxon–taxon	-0.024269341681494274	0.48
+Klebsiella_724518	Anaerobutyricum soehngenii	taxon–taxon	-0.025244134426347858	0.4
+Klebsiella_724518	Clostridium_T disporicum_203972	taxon–taxon	-0.0026896771323558105	0.46
+Klebsiella_724518	Mediterraneibacter_A_155507 faecis	taxon–taxon	-0.012140167684729317	0.4
+Klebsiella_724518	Mediterraneibacter_A_155507 torques	taxon–taxon	-0.006659919132207481	0.34
+Klebsiella_724518	Insulin	taxon–clinical	0.0007235677232815898	0.4
+Klebsiella_724518	Resistin	taxon–clinical	-0.0030765051792538307	0.38
+Klebsiella_724518	FMD	taxon–clinical	-0.021705615502084948	0.46
+Klebsiella_724518	WBC	taxon–clinical	-0.02336845595548741	0.36
+Klebsiella_724518	RBC	taxon–clinical	0.03804076516158088	0.64
+Klebsiella_724518	Lymphocyte	taxon–clinical	0.012764885694428452	0.6
+Lachnoclostridium_B	Victivallis	taxon–taxon	-0.08755610845020281	0.8
+Lachnoclostridium_B	Anaerotignum faecicola	taxon–taxon	-0.019687613107460884	0.58
+Lachnoclostridium_B	Bacteroides_H ovatus	taxon–taxon	0.054449390363930705	0.74
+Lachnoclostridium_B	Evtepia gabavorous	taxon–taxon	0.004912993020496864	0.26
+Lachnoclostridium_B	Vescimonas coprocola	taxon–taxon	0.0339028300952972	0.56
+Lachnoclostridium_B	FFA	taxon–clinical	-0.0030355540825015258	0.5
+Lachnoclostridium_B	TNF_alpha	taxon–clinical	-0.016175717998081974	0.56
+Lachnospira	Paraprevotella	taxon–taxon	0.02430591543760456	0.38
+Lachnospira	Porcincola	taxon–taxon	0.008837243397908043	0.42
+Lachnospira	Streptococcus	taxon–taxon	0.023411980942599435	0.6
+Lachnospira	Ventrimonas	taxon–taxon	0.04390403794465461	0.64
+Lachnospira	Clostridium_AQ innocuum	taxon–taxon	-0.0015022274540231282	0.16
+Lachnospira	Faecalibacterium prausnitzii_C_71358	taxon–taxon	0.020444893540631958	0.44
+Lachnospira	Lachnospira eligens	taxon–taxon	0.32330773013888847	1.0
+Lachnospira	Lachnospira rogosae_A	taxon–taxon	0.04133091173299945	0.68
+Lachnospira	Vescimonas coprocola	taxon–taxon	-0.06921824681632081	0.84
+Lachnospira	Basophil	taxon–clinical	-0.07762249048481373	0.9
+Lawsonibacter	Odoribacter_865974	taxon–taxon	0.03663128077284857	0.68
+Lawsonibacter	Phocea	taxon–taxon	0.002840553315711108	0.38
+Lawsonibacter	Turicibacter	taxon–taxon	-0.1190801101510297	0.82
+Lawsonibacter	Bacteroides_H caccae	taxon–taxon	0.014135842785087463	0.3
+Lawsonibacter	Bifidobacterium bifidum	taxon–taxon	0.008937162246848247	0.36
+Lawsonibacter	Blautia_A_141781 caecimuris	taxon–taxon	0.012709050836685696	0.44
+Lawsonibacter	Clostridium ramosum	taxon–taxon	0.008763858933235195	0.34
+Lawsonibacter	Glucose	taxon–clinical	0.0006587000084010697	0.26
+Lawsonibacter	LDL	taxon–clinical	0.01606830160562293	0.26
+Lawsonibacter	Muscle_mass	taxon–clinical	-0.009713573065833177	0.48
+Limiplasma	Sutterella	taxon–taxon	-0.012667431610477944	0.4
+Limiplasma	Turicibacter	taxon–taxon	0.03683759304539401	0.58
+Limiplasma	Vescimonas	taxon–taxon	0.0036016231877965808	0.46
+Limiplasma	Adlercreutzia equolifaciens	taxon–taxon	0.008166311616242112	0.44
+Limiplasma	Agathobaculum butyriciproducens	taxon–taxon	0.0015947983260007773	0.52
+Limiplasma	Bifidobacterium bifidum	taxon–taxon	-0.0167116821323423	0.58
+Limiplasma	Coprococcus_A_187866 catus	taxon–taxon	0.055449648745799676	0.68
+Limiplasma	Negativibacillus massiliensis	taxon–taxon	0.09772616961283655	0.7
+Limiplasma	Prevotella copri	taxon–taxon	-0.1105538458803388	0.88
+Limivicinus	Vescimonas	taxon–taxon	0.03851938508035289	0.54
+Limivicinus	Angelakisella massiliensis	taxon–taxon	0.047050111722765554	0.5
+Limivicinus	Butyricimonas faecihominis	taxon–taxon	0.029998815834471323	0.64
+Limivicinus	Clostridium_T disporicum_203972	taxon–taxon	0.08774565850977512	0.74
+Limivicinus	Leptin	taxon–clinical	0.014705218865412335	0.56
+Limivivens	Ruminococcus_B	taxon–taxon	-0.020299294379432817	0.48
+Limivivens	Blautia_A_141781 caecimuris	taxon–taxon	-0.01158661526057132	0.38
+Limivivens	Blautia_A_141781 faecis	taxon–taxon	0.07585091261951474	0.86
+Limivivens	Butyricimonas faecihominis	taxon–taxon	0.007648342185151888	0.46
+Limivivens	Parabacteroides_B_862066 merdae	taxon–taxon	-0.0036774749853600848	0.42
+Limivivens	Roseburia hominis	taxon–taxon	0.1497599633779692	0.84
+Mediterraneibacter_A_155507	Parasutterella	taxon–taxon	-0.027416255980029537	0.42
+Mediterraneibacter_A_155507	Phocea	taxon–taxon	0.014941699727293038	0.68
+Mediterraneibacter_A_155507	Porcincola	taxon–taxon	-0.03317534785181725	0.54
+Mediterraneibacter_A_155507	Ruthenibacterium	taxon–taxon	0.09357502907803066	0.86
+Mediterraneibacter_A_155507	Bacteroides_H thetaiotaomicron	taxon–taxon	0.12364332828652186	0.74
+Mediterraneibacter_A_155507	Barnesiella intestinihominis	taxon–taxon	-0.026691048765092564	0.78
+Mediterraneibacter_A_155507	Dysosmobacter welbionis	taxon–taxon	0.021966247098784114	0.54
+Mediterraneibacter_A_155507	Mediterraneibacter_A_155507 faecis	taxon–taxon	0.166283129674833	1.0
+Mediterraneibacter_A_155507	Mediterraneibacter_A_155507 torques	taxon–taxon	0.03200707189781155	0.54
+Mediterraneibacter_A_155507	HbA1c	taxon–clinical	0.006306507022053598	0.48
+Mediterraneibacter_A_155507	TG	taxon–clinical	0.005736936255403147	0.46
+Negativibacillus	Oliverpabstia	taxon–taxon	-0.038519598377478426	0.6
+Negativibacillus	Vescimonas	taxon–taxon	0.017361278028847	0.42
+Negativibacillus	Negativibacillus massiliensis	taxon–taxon	0.7525179957633219	1.0
+Odoribacter_865974	Odoribacter splanchnicus	taxon–taxon	0.7520031973135348	1.0
+Odoribacter_865974	Parabacteroides_B_862066 merdae	taxon–taxon	0.026519836127894863	0.58
+Odoribacter_865974	VO2peak	taxon–clinical	-0.035123815906194726	0.46
+Oliverpabstia	Pseudobutyricicoccus	taxon–taxon	-0.12357124785743337	0.9
+Oliverpabstia	Bacteroides_H ovatus	taxon–taxon	-0.20661529235463194	0.92
+Oliverpabstia	Lymphocyte	taxon–clinical	-0.015370907084454353	0.64
+Onthenecus	Parasutterella	taxon–taxon	-0.050979978863253346	0.66
+Onthenecus	Turicibacter	taxon–taxon	0.010267934473483434	0.42
+Onthenecus	Vescimonas	taxon–taxon	0.016225289862918744	0.48
+Onthenecus	Bacteroides_H cellulosilyticus	taxon–taxon	0.09241457807456338	0.76
+Onthenecus	Butyricimonas virosa	taxon–taxon	-0.023243460838359778	0.36
+Onthenecus	Coprococcus_A_187866 catus	taxon–taxon	0.039669604524685424	0.54
+Onthenecus	Dorea_A longicatena	taxon–taxon	-0.014566631189204104	0.38
+Onthenecus	Negativibacillus massiliensis	taxon–taxon	0.06463410768266803	0.68
+Onthenecus	Roseburia hominis	taxon–taxon	0.011799278526874134	0.28
+Onthenecus	HbA1c	taxon–clinical	0.041607738255510215	0.48
+Onthenecus	DBP	taxon–clinical	-0.06212267319484978	0.68
+Onthenecus	MICT	taxon–arm	0.015075862311356531	0.44
+Parabacteroides_B_862066	Turicibacter	taxon–taxon	-0.008720179703830428	0.22
+Parabacteroides_B_862066	Bacteroides_H stercoris	taxon–taxon	0.008078756115207078	0.46
+Parabacteroides_B_862066	Parabacteroides_B_862066 distasonis	taxon–taxon	0.4715399532173702	1.0
+Parabacteroides_B_862066	Parabacteroides_B_862066 merdae	taxon–taxon	0.18567383731317377	0.98
+Paraprevotella	Paraprevotella clara	taxon–taxon	0.7475634334556654	1.0
+Parasutterella	Roseburia	taxon–taxon	0.02844426592536231	0.42
+Parasutterella	Sutterella	taxon–taxon	-0.02516506982384578	0.54
+Parasutterella	Anaerostipes hadrus	taxon–taxon	-0.017872416461440322	0.42
+Parasutterella	Bifidobacterium pseudocatenulatum	taxon–taxon	-0.01814932152225811	0.54
+Parasutterella	Dorea_A formicigenerans	taxon–taxon	0.007781022010159743	0.38
+Parasutterella	HDL	taxon–clinical	0.03116236552113487	0.36
+Parasutterella	CRP	taxon–clinical	-0.04555413882222984	0.5
+Parasutterella	Fibrinogen	taxon–clinical	-0.0410476706945096	0.52
+Phascolarctobacterium_A	Clostridium_T disporicum_203972	taxon–taxon	-0.007864091855811238	0.4
+Phascolarctobacterium_A	Phascolarctobacterium_A faecium	taxon–taxon	0.48698773645024174	1.0
+Phascolarctobacterium_A	Prevotella copri	taxon–taxon	0.0061130474041145525	0.5
+Phascolarctobacterium_A	Streptococcus vestibularis	taxon–taxon	0.03952406887358993	0.7
+Phascolarctobacterium_A	TNF_alpha	taxon–clinical	0.022883647193784377	0.76
+Phascolarctobacterium_A	Muscle_mass	taxon–clinical	-0.02024943135862997	0.58
+Phocaeicola_A_858004	Alistipes_A_871400 finegoldii	taxon–taxon	-0.012683563143542523	0.26
+Phocaeicola_A_858004	Bacteroides_H thetaiotaomicron	taxon–taxon	0.07733606902760984	0.82
+Phocaeicola_A_858004	Bacteroides_H uniformis	taxon–taxon	0.0055511542181736805	0.46
+Phocaeicola_A_858004	Faecalimonas phoceensis	taxon–taxon	-0.007730085095020103	0.54
+Phocaeicola_A_858004	Parabacteroides_B_862066 merdae	taxon–taxon	0.0054397755995354655	0.48
+Phocaeicola_A_858004	Phocaeicola_A_858004 coprocola	taxon–taxon	0.0020692013189705866	0.26
+Phocaeicola_A_858004	Phocaeicola_A_858004 dorei	taxon–taxon	0.11789948197511843	0.78
+Phocaeicola_A_858004	Phocaeicola_A_858004 plebeius	taxon–taxon	0.2807359838734927	1.0
+Phocaeicola_A_858004	Phocaeicola_A_858004 vulgatus	taxon–taxon	0.18679357383584194	0.96
+Phocaeicola_A_858004	Grip_strength_R	taxon–clinical	0.025109960985823656	0.58
+Phocaeicola_A_858004	HIIT	taxon–arm	0.04600649810043786	0.72
+Phocea	Bacteroides_H caccae	taxon–taxon	0.005677883268743305	0.38
+Phocea	Bacteroides_H thetaiotaomicron	taxon–taxon	0.07806507284327381	0.8
+Phocea	Bacteroides_H uniformis	taxon–taxon	0.0016574362163804654	0.36
+Phocea	Butyricimonas faecihominis	taxon–taxon	0.02715732349196762	0.58
+Phocea	Dysosmobacter welbionis	taxon–taxon	0.0929541738187683	0.9
+Phocea	Mediterraneibacter_A_155507 torques	taxon–taxon	0.11448854769161748	0.84
+Phocea	Phascolarctobacterium_A faecium	taxon–taxon	0.03203253413975017	0.58
+Phocea	Phocaeicola_A_858004 dorei	taxon–taxon	0.07975884394761307	0.66
+Porcincola	Ruminococcus_E	taxon–taxon	-0.000578140805492672	0.4
+Porcincola	Agathobaculum butyriciproducens	taxon–taxon	0.02059463992497993	0.62
+Porcincola	Alistipes_A_871400 finegoldii	taxon–taxon	0.012989901844509006	0.62
+Porcincola	Bacteroides_H cellulosilyticus	taxon–taxon	-0.011690543292698268	0.6
+Porcincola	Romboutsia_B ilealis	taxon–taxon	-0.0940611081093065	0.52
+Porcincola	Ruminococcus_C_58660 callidus	taxon–taxon	0.04127655600077429	0.64
+Porcincola	Waist_circumference	taxon–clinical	3.8943717507043474e-05	0.26
+Porcincola	FMD	taxon–clinical	-0.01093950328320103	0.44
+Porcincola	WBC	taxon–clinical	0.02337303018787226	0.46
+Prevotella	Dorea_A formicigenerans	taxon–taxon	0.018157530777914474	0.46
+Prevotella	Mediterraneibacter_A_155507 torques	taxon–taxon	-0.01433281421141291	0.42
+Prevotella	Phocaeicola_A_858004 coprocola	taxon–taxon	0.03657060770199115	0.52
+Prevotella	Prevotella copri	taxon–taxon	0.5325596062010046	1.0
+Prevotella	Prevotella stercorea	taxon–taxon	0.12179840291107166	0.96
+Prevotella	Roseburia hominis	taxon–taxon	-0.0034487965516898696	0.4
+Prevotella	Insulin	taxon–clinical	-0.008183516507880996	0.16
+Prevotella	HDL	taxon–clinical	0.003615128604616236	0.4
+Pseudobutyricicoccus	Mediterraneibacter_A_155507 torques	taxon–taxon	0.029388827146155167	0.46
+Pseudobutyricicoccus	Negativibacillus massiliensis	taxon–taxon	0.027675305670589838	0.6
+Pseudobutyricicoccus	Roseburia inulinivorans	taxon–taxon	0.07456208038931553	0.82
+Pseudobutyricicoccus	Lymphocyte	taxon–clinical	0.01957769276636514	0.68
+Pseudobutyricicoccus	Basophil	taxon–clinical	-0.004611828443998053	0.52
+Romboutsia_B	Bifidobacterium longum	taxon–taxon	0.08022335350651351	0.94
+Romboutsia_B	Romboutsia_B ilealis	taxon–taxon	0.7550014428939164	1.0
+Romboutsia_B	Waist_circumference	taxon–clinical	-0.007603817535782696	0.36
+Romboutsia_B	Lymphocyte	taxon–clinical	-0.04116124535301419	0.6
+Roseburia	Turicibacter	taxon–taxon	0.003573630748975394	0.28
+Roseburia	Alistipes_A_871400 onderdonkii	taxon–taxon	0.0015704684868327007	0.38
+Roseburia	Bifidobacterium bifidum	taxon–taxon	0.002621692426602347	0.28
+Roseburia	Romboutsia_B ilealis	taxon–taxon	0.0048684353098635514	0.4
+Roseburia	Roseburia inulinivorans	taxon–taxon	0.30956323308333	1.0
+Roseburia	Glucose	taxon–clinical	-0.062419184896437094	0.5
+Roseburia	Insulin	taxon–clinical	-0.06395077336156893	0.66
+Ruminiclostridium_E	Parabacteroides_B_862066 merdae	taxon–taxon	0.0160369878092561	0.46
+Ruminiclostridium_E	Ruminiclostridium_E siraeum	taxon–taxon	0.7545712756826999	1.0
+Ruminiclostridium_E	Resistin	taxon–clinical	-0.1393965588177121	0.88
+Ruminococcus_B	Sutterella	taxon–taxon	0.016696184887829153	0.48
+Ruminococcus_B	Alistipes_A_871400 shahii	taxon–taxon	-0.006835761887923543	0.42
+Ruminococcus_B	Bacteroides_H ovatus	taxon–taxon	0.036618555554567875	0.66
+Ruminococcus_B	Blautia_A_141781 massiliensis	taxon–taxon	0.004537487270992013	0.46
+Ruminococcus_B	Evtepia gabavorous	taxon–taxon	-0.05339003461629812	0.5
+Ruminococcus_B	Grip_strength_R	taxon–clinical	0.004123747270780264	0.4
+Ruminococcus_C_58660	Alistipes_A_871404 indistinctus	taxon–taxon	-0.004802957803450736	0.18
+Ruminococcus_C_58660	Bacteroides_H stercoris	taxon–taxon	-0.012276541716207694	0.6
+Ruminococcus_C_58660	Ruminococcus_C_58660 callidus	taxon–taxon	0.2571860315818064	0.96
+Ruminococcus_C_58660	Ruminococcus_D bicirculans	taxon–taxon	0.10385483500527751	0.88
+Ruminococcus_C_58660	IL_6	taxon–clinical	0.0015769906575146672	0.58
+Ruminococcus_C_58660	Grip_strength_R	taxon–clinical	-0.0003044674589616848	0.48
+Ruminococcus_D	Phascolarctobacterium_A faecium	taxon–taxon	-0.01116632047872576	0.34
+Ruminococcus_D	Roseburia hominis	taxon–taxon	0.011631242441666545	0.44
+Ruminococcus_D	Ruminococcus_D bicirculans	taxon–taxon	0.7536709092138825	1.0
+Ruminococcus_E	Turicibacter	taxon–taxon	0.01099244769199382	0.4
+Ruminococcus_E	Alistipes_A_871404 ihumii	taxon–taxon	0.007799060938458824	0.5
+Ruminococcus_E	Bacteroides_H cellulosilyticus	taxon–taxon	0.03962083897925896	0.72
+Ruminococcus_E	Bacteroides_H fragilis	taxon–taxon	-0.06199322356330579	0.76
+Ruminococcus_E	Sutterella wadsworthensis_A_565869	taxon–taxon	0.007289523241746242	0.58
+Ruminococcus_E	IL_6	taxon–clinical	-0.06909094738467145	0.72
+Ruminococcus_E	Fibrinogen	taxon–clinical	-0.068315520354017	0.74
+Ruthenibacterium	Alistipes_A_871404 indistinctus	taxon–taxon	0.0009059739224248842	0.3
+Ruthenibacterium	Dysosmobacter welbionis	taxon–taxon	0.003851708469557397	0.38
+Ruthenibacterium	Ruthenibacterium lactatiformans	taxon–taxon	0.7219233652870347	1.0
+Ruthenibacterium	Lymphocyte	taxon–clinical	0.03994179023510693	0.6
+Schaedlerella	Phocaeicola_A_858004 dorei	taxon–taxon	-0.018549645816481983	0.54
+Schaedlerella	Schaedlerella glycyrrhizinilytica_A	taxon–taxon	0.6236633921166175	1.0
+Schaedlerella	Streptococcus vestibularis	taxon–taxon	-0.010478930415961277	0.54
+Sellimonas	Veillonella_A	taxon–taxon	-0.05549411905235942	0.88
+Sellimonas	Bacteroides_H fragilis	taxon–taxon	-0.021094469518215257	0.4
+Sellimonas	Blautia_A_141781 caecimuris	taxon–taxon	0.10127956840645223	0.9
+Sellimonas	Lachnospira rogosae_A	taxon–taxon	0.027977018861729038	0.56
+Sellimonas	Phocaeicola_A_858004 vulgatus	taxon–taxon	-0.0033411783750205187	0.44
+Sellimonas	Sellimonas intestinalis	taxon–taxon	0.7552271414021503	1.0
+Sellimonas	Waist_circumference	taxon–clinical	-0.017611538441001613	0.66
+Streptococcus	Alistipes_A_871400 onderdonkii	taxon–taxon	-0.05809432801690047	0.64
+Streptococcus	Blautia_A_141781 obeum	taxon–taxon	0.011719230156633394	0.54
+Streptococcus	Gemmiger_A_73129 qucibialis	taxon–taxon	0.025945948049247162	0.54
+Streptococcus	Phascolarctobacterium_A faecium	taxon–taxon	-0.009016705467617504	0.34
+Streptococcus	Streptococcus parasanguinis	taxon–taxon	0.05579722720750125	0.9
+Streptococcus	Streptococcus vestibularis	taxon–taxon	0.4520405567085087	1.0
+Streptococcus	FFA	taxon–clinical	0.02049851125429258	0.7
+Streptococcus	Resistin	taxon–clinical	0.043985022787212766	0.74
+Sutterella	Turicibacter	taxon–taxon	-0.008830691196028336	0.34
+Sutterella	Weissella_A_338544	taxon–taxon	0.05918647746673882	0.72
+Sutterella	Alistipes_A_871404 ihumii	taxon–taxon	-0.01139154025209263	0.54
+Sutterella	Blautia_A_141781 obeum	taxon–taxon	-0.005165533248453173	0.3
+Sutterella	Lachnospira eligens	taxon–taxon	0.04151113422292598	0.72
+Sutterella	Sutterella wadsworthensis_A_565869	taxon–taxon	0.39137288600297787	1.0
+Sutterella	DBP	taxon–clinical	-0.004255761334605109	0.32
+Sutterella	PWV_R	taxon–clinical	-0.01991536755521101	0.52
+Sutterella	Monocyte	taxon–clinical	0.0035134979413104744	0.42
+Turicibacter	Alistipes_A_871404 indistinctus	taxon–taxon	0.006400201690574519	0.26
+Turicibacter	Butyricimonas faecihominis	taxon–taxon	0.003705492726372428	0.38
+Turicibacter	Faecalimonas phoceensis	taxon–taxon	0.03338321146275799	0.62
+Turicibacter	Mediterraneibacter_A_155507 torques	taxon–taxon	0.0339906684146705	0.68
+Turicibacter	Parabacteroides_B_862066 distasonis	taxon–taxon	-0.028715938487895897	0.46
+Turicibacter	Romboutsia_B ilealis	taxon–taxon	0.012046805025128136	0.44
+Turicibacter	Sellimonas intestinalis	taxon–taxon	0.09315961055532887	0.76
+Turicibacter	TC	taxon–clinical	-0.0023146800563829746	0.32
+Turicibacter	Skeletal_muscle_mass	taxon–clinical	0.05340725067226146	0.78
+Veillonella_A	Adlercreutzia equolifaciens	taxon–taxon	-0.0221627378825315	0.48
+Veillonella_A	Angelakisella massiliensis	taxon–taxon	-0.007096652288224135	0.44
+Veillonella_A	Dysosmobacter welbionis	taxon–taxon	-0.037821256017606775	0.62
+Veillonella_A	Paraprevotella clara	taxon–taxon	0.009296973436473281	0.42
+Veillonella_A	Streptococcus vestibularis	taxon–taxon	0.027027330621559376	0.58
+Veillonella_A	Leptin	taxon–clinical	-0.09650713167150667	0.86
+Veillonella_A	Grip_strength_R	taxon–clinical	0.026587501822005803	0.72
+Veillonella_A	MICT	taxon–arm	0.03189208484887851	0.72
+Ventrimonas	Weissella_A_338544	taxon–taxon	-2.82038614644941e-05	0.32
+Ventrimonas	Agathobacter faecis	taxon–taxon	0.033681473207125674	0.52
+Ventrimonas	Blautia_A_141781 caecimuris	taxon–taxon	0.02050978270828084	0.4
+Ventrimonas	Mediterraneibacter_A_155507 faecis	taxon–taxon	0.013934762264067816	0.42
+Ventrimonas	Grip_strength_R	taxon–clinical	-0.007232231987478812	0.44
+Vescimonas	Faecalimonas phoceensis	taxon–taxon	0.007428102074036959	0.54
+Vescimonas	Prevotella copri	taxon–taxon	-0.008029858205368738	0.44
+Vescimonas	Vescimonas coprocola	taxon–taxon	0.256237045413934	1.0
+Victivallis	Agathobaculum butyriciproducens	taxon–taxon	-0.0010103563117757224	0.36
+Victivallis	Bifidobacterium adolescentis	taxon–taxon	-0.009259669275507289	0.52
+Victivallis	Clostridium_Q_135822 fessum	taxon–taxon	-0.055711702168349204	0.66
+Weissella_A_338544	Anaerobutyricum soehngenii	taxon–taxon	-0.002672721033570275	0.24
+Weissella_A_338544	Bifidobacterium adolescentis	taxon–taxon	0.07157892683090225	0.72
+Weissella_A_338544	Fusicatenibacter saccharivorans	taxon–taxon	-0.00275298278548838	0.24
+Weissella_A_338544	Ruminococcus_D bicirculans	taxon–taxon	-0.07786659573893569	0.62
+Weissella_A_338544	Grip_strength_R	taxon–clinical	0.03150749478806951	0.6
+Weissella_A_338544	Erythropoietin	taxon–clinical	0.028962356815237254	0.72
+Adlercreutzia equolifaciens	Roseburia hominis	taxon–taxon	-0.004001274186306606	0.4
+Adlercreutzia equolifaciens	Adiponectin	taxon–clinical	0.006415777781851892	0.52
+Agathobacter faecis	Fusicatenibacter saccharivorans	taxon–taxon	0.003205358311598178	0.26
+Agathobacter faecis	Lachnospira rogosae_A	taxon–taxon	0.011244896411884859	0.54
+Agathobacter faecis	FFA	taxon–clinical	0.026248313149380115	0.5
+Agathobacter faecis	Erythropoietin	taxon–clinical	0.016803681932619143	0.52
+Agathobacter rectalis	Alistipes_A_871400 shahii	taxon–taxon	-0.003627027412391314	0.38
+Agathobacter rectalis	Mediterraneibacter_A_155507 torques	taxon–taxon	-0.004166600901826464	0.26
+Agathobacter rectalis	Glucose	taxon–clinical	-0.0042287466359161455	0.5
+Agathobacter rectalis	HbA1c	taxon–clinical	-0.0034061542863657985	0.4
+Agathobacter rectalis	CRP	taxon–clinical	-0.06181874965893013	0.74
+Agathobaculum butyriciproducens	Bacteroides_H cellulosilyticus	taxon–taxon	-0.007774516060960707	0.3
+Agathobaculum butyriciproducens	Bacteroides_H thetaiotaomicron	taxon–taxon	-0.004115571382350096	0.52
+Agathobaculum butyriciproducens	Lawsonibacter asaccharolyticus	taxon–taxon	-0.03642847210207749	0.72
+Agathobaculum butyriciproducens	Phocaeicola_A_858004 coprocola	taxon–taxon	-0.048836696161882916	0.7
+Agathobaculum butyriciproducens	HDL	taxon–clinical	0.022298086360387843	0.44
+Akkermansia muciniphila_D_776786	Insulin	taxon–clinical	-0.08116470739020722	0.64
+Alistipes_A_871400 communis	Alistipes_A_871400 onderdonkii	taxon–taxon	0.2775182898156125	1.0
+Alistipes_A_871400 communis	Eubacterium_J plexicaudatum	taxon–taxon	-0.07135608427074548	0.64
+Alistipes_A_871400 communis	Lawsonibacter asaccharolyticus	taxon–taxon	0.09961401519786436	0.72
+Alistipes_A_871400 communis	Adiponectin	taxon–clinical	-0.027335352249965424	0.52
+Alistipes_A_871400 communis	Hct	taxon–clinical	-0.015485588591022961	0.56
+Alistipes_A_871400 finegoldii	Blautia_A_141781 caecimuris	taxon–taxon	0.016981568511375913	0.42
+Alistipes_A_871400 finegoldii	Evtepia gabavorous	taxon–taxon	0.05638022830637201	0.6
+Alistipes_A_871400 finegoldii	Faecalimonas phoceensis	taxon–taxon	0.019786437946165032	0.52
+Alistipes_A_871400 finegoldii	Odoribacter splanchnicus	taxon–taxon	0.033539305583983735	0.6
+Alistipes_A_871400 finegoldii	Phocaeicola_A_858004 dorei	taxon–taxon	-0.03323111966486303	0.6
+Alistipes_A_871400 finegoldii	Phocaeicola_A_858004 plebeius	taxon–taxon	-1.5113851164774045e-05	0.34
+Alistipes_A_871400 finegoldii	Resistin	taxon–clinical	0.02573035951204684	0.34
+Alistipes_A_871400 finegoldii	FMD	taxon–clinical	-0.014585119402065961	0.32
+Alistipes_A_871400 onderdonkii	Blautia_A_141781 obeum	taxon–taxon	-0.016145077950667382	0.46
+Alistipes_A_871400 onderdonkii	Dorea_A formicigenerans	taxon–taxon	-0.010695504895085396	0.5
+Alistipes_A_871400 onderdonkii	Body_fat_pct	taxon–clinical	-0.05010672127270015	0.92
+Alistipes_A_871400 putredinis	Anaerostipes hadrus	taxon–taxon	-0.042669641647757175	0.54
+Alistipes_A_871400 putredinis	Vescimonas coprocola	taxon–taxon	0.15290845109851434	0.98
+Alistipes_A_871400 putredinis	MICT	taxon–arm	-0.020259437049689938	0.68
+Alistipes_A_871400 shahii	Alistipes_A_871404 ihumii	taxon–taxon	0.12122852485039866	0.7
+Alistipes_A_871400 shahii	Alistipes_A_871404 indistinctus	taxon–taxon	0.1406003510578164	0.74
+Alistipes_A_871400 shahii	Bifidobacterium longum	taxon–taxon	-0.04655986023852163	0.66
+Alistipes_A_871400 shahii	Blautia_A_141781 obeum	taxon–taxon	0.017968425910150382	0.38
+Alistipes_A_871400 shahii	Faecalibacterium prausnitzii_C_71358	taxon–taxon	-0.004279225750702097	0.3
+Alistipes_A_871400 shahii	Odoribacter splanchnicus	taxon–taxon	0.004206747679015563	0.48
+Alistipes_A_871404 ihumii	Angelakisella massiliensis	taxon–taxon	0.03669482954382053	0.62
+Alistipes_A_871404 ihumii	Eubacterium_J plexicaudatum	taxon–taxon	0.04105088523995744	0.64
+Alistipes_A_871404 ihumii	Ruminiclostridium_E siraeum	taxon–taxon	0.036190657032640794	0.72
+Alistipes_A_871404 ihumii	Ruminococcus_C_58660 callidus	taxon–taxon	-0.13033244330185192	0.8
+Alistipes_A_871404 ihumii	IL_6	taxon–clinical	-0.015297799492617104	0.42
+Alistipes_A_871404 ihumii	TNF_alpha	taxon–clinical	-0.04241489381484017	0.64
+Alistipes_A_871404 ihumii	Eosinophil	taxon–clinical	0.0046462980781405636	0.5
+Alistipes_A_871404 indistinctus	Butyricimonas faecihominis	taxon–taxon	0.009020817618313758	0.44
+Anaerobutyricum soehngenii	Bifidobacterium bifidum	taxon–taxon	-0.0063684561221460856	0.4
+Anaerobutyricum soehngenii	Sutterella wadsworthensis_A_565869	taxon–taxon	0.016512937624778307	0.46
+Anaerobutyricum soehngenii	TG	taxon–clinical	0.06551176202129641	0.74
+Anaerostipes hadrus	Phocaeicola_A_858004 plebeius	taxon–taxon	0.010065443477498588	0.36
+Anaerotignum faecicola	Bifidobacterium pseudocatenulatum	taxon–taxon	-0.019055651261601587	0.44
+Anaerotignum faecicola	Roseburia inulinivorans	taxon–taxon	0.02162470720376129	0.48
+Anaerotignum faecicola	HbA1c	taxon–clinical	-0.04236499161468171	0.78
+Anaerotignum faecicola	VO2peak	taxon–clinical	-0.03391367474963756	0.72
+Angelakisella massiliensis	Bacteroides_H caccae	taxon–taxon	0.05939310234512565	0.6
+Angelakisella massiliensis	Blautia_A_141781 massiliensis	taxon–taxon	-0.023713396293668906	0.42
+Bacteroides_H caccae	Bacteroides_H stercoris	taxon–taxon	0.027760632318546214	0.48
+Bacteroides_H caccae	Romboutsia_B ilealis	taxon–taxon	-0.03185708178940968	0.5
+Bacteroides_H cellulosilyticus	Evtepia gabavorous	taxon–taxon	-0.0044771662823253275	0.44
+Bacteroides_H cellulosilyticus	Lymphocyte	taxon–clinical	-0.03970731673288316	0.6
+Bacteroides_H fragilis	Blautia_A_141781 caecimuris	taxon–taxon	-0.07335569323232799	0.72
+Bacteroides_H fragilis	Gemmiger_A_73129 qucibialis	taxon–taxon	-0.061092342397807003	0.78
+Bacteroides_H fragilis	Mediterraneibacter_A_155507 faecis	taxon–taxon	-0.134830383222136	0.94
+Bacteroides_H fragilis	Roseburia hominis	taxon–taxon	0.025290297331659845	0.52
+Bacteroides_H fragilis	Roseburia inulinivorans	taxon–taxon	0.012033003328038472	0.46
+Bacteroides_H ovatus	Bacteroides_H stercoris	taxon–taxon	0.14053506225636336	0.88
+Bacteroides_H ovatus	Parabacteroides_B_862066 distasonis	taxon–taxon	0.05674250249767501	0.62
+Bacteroides_H ovatus	Phocaeicola_A_858004 vulgatus	taxon–taxon	0.03853111567138594	0.76
+Bacteroides_H ovatus	CRP	taxon–clinical	-0.03351190679797369	0.72
+Bacteroides_H stercoris	Phascolarctobacterium_A faecium	taxon–taxon	0.02225916756826579	0.56
+Bacteroides_H stercoris	Roseburia hominis	taxon–taxon	-0.0683478526495513	0.68
+Bacteroides_H stercoris	HbA1c	taxon–clinical	-0.03921719872143829	0.78
+Bacteroides_H stercoris	Basophil	taxon–clinical	0.06375831946189967	0.72
+Bacteroides_H stercoris	Erythropoietin	taxon–clinical	0.005749859869199984	0.52
+Bacteroides_H thetaiotaomicron	Bacteroides_H uniformis	taxon–taxon	0.047952256806243314	0.8
+Bacteroides_H thetaiotaomicron	Dysosmobacter welbionis	taxon–taxon	0.016463756177714665	0.4
+Bacteroides_H thetaiotaomicron	Lachnospira rogosae_A	taxon–taxon	-0.017020954540994407	0.52
+Bacteroides_H thetaiotaomicron	Parabacteroides_B_862066 merdae	taxon–taxon	0.006988236574195751	0.4
+Bacteroides_H uniformis	Bilophila wadsworthia	taxon–taxon	0.008994176234514907	0.34
+Bacteroides_H uniformis	Gemmiger_A_73129 qucibialis	taxon–taxon	-0.010976745192718641	0.52
+Bacteroides_H uniformis	Mediterraneibacter_A_155507 torques	taxon–taxon	0.04758175255612517	0.7
+Bacteroides_H uniformis	Ruthenibacterium lactatiformans	taxon–taxon	0.005932323699826759	0.26
+Bacteroides_H uniformis	Adiponectin	taxon–clinical	0.02232043211786973	0.54
+Bacteroides_H uniformis	Eosinophil	taxon–clinical	-0.012029435842671502	0.38
+Bacteroides_H uniformis	Platelet	taxon–clinical	0.0017854225700636498	0.46
+Barnesiella intestinihominis	CRP	taxon–clinical	0.06135797220260051	0.82
+Barnesiella intestinihominis	Resistin	taxon–clinical	0.019490123564897602	0.56
+Barnesiella intestinihominis	Grip_strength_R	taxon–clinical	-0.0059803087607736135	0.58
+Bifidobacterium adolescentis	Clostridium_T disporicum_203972	taxon–taxon	0.00887547991582276	0.62
+Bifidobacterium adolescentis	Eggerthella lenta	taxon–taxon	-0.0007481635912503268	0.26
+Bifidobacterium adolescentis	Insulin	taxon–clinical	0.009706044047877864	0.4
+Bifidobacterium adolescentis	TC	taxon–clinical	-0.009872457618138023	0.6
+Bifidobacterium adolescentis	Skeletal_muscle_mass	taxon–clinical	0.037783545508861795	0.48
+Bifidobacterium adolescentis	FMD	taxon–clinical	-0.12160756331459549	0.8
+Bifidobacterium bifidum	Bifidobacterium longum	taxon–taxon	0.02962474680945896	0.66
+Bifidobacterium bifidum	Faecalibacillus intestinalis	taxon–taxon	-0.03834280112593715	0.6
+Bifidobacterium bifidum	HbA1c	taxon–clinical	-0.02897992575047298	0.54
+Bifidobacterium bifidum	Fibrinogen	taxon–clinical	-0.002526544457743954	0.6
+Bifidobacterium bifidum	Basophil	taxon–clinical	0.007759190827678281	0.48
+Bifidobacterium longum	Lawsonibacter asaccharolyticus	taxon–taxon	0.035188704916600214	0.64
+Bifidobacterium longum	Mediterraneibacter_A_155507 faecis	taxon–taxon	-0.0017441463696879357	0.36
+Bifidobacterium longum	Parabacteroides_B_862066 distasonis	taxon–taxon	0.02027568716631524	0.58
+Bifidobacterium longum	Grip_strength_R	taxon–clinical	0.002804633125653002	0.3
+Bifidobacterium pseudocatenulatum	Lawsonibacter asaccharolyticus	taxon–taxon	8.094726750337444e-05	0.26
+Bifidobacterium pseudocatenulatum	Sutterella wadsworthensis_A_565869	taxon–taxon	0.12561880594850067	0.94
+Bilophila wadsworthia	Lachnospira eligens	taxon–taxon	-0.006884870209514835	0.52
+Blautia_A_141781 caecimuris	Butyricimonas virosa	taxon–taxon	0.02706423934901268	0.42
+Blautia_A_141781 caecimuris	Clostridium_Q_135822 fessum	taxon–taxon	-0.01566680717746313	0.48
+Blautia_A_141781 caecimuris	Streptococcus parasanguinis	taxon–taxon	0.011149366265584035	0.34
+Blautia_A_141781 caecimuris	Glucose	taxon–clinical	0.030019590861954867	0.54
+Blautia_A_141781 faecis	Prevotella stercorea	taxon–taxon	0.10677191686037407	0.74
+Blautia_A_141781 faecis	Streptococcus vestibularis	taxon–taxon	0.051849009183302694	0.68
+Blautia_A_141781 faecis	Vescimonas coprocola	taxon–taxon	-0.008993080606255085	0.4
+Blautia_A_141781 faecis	HDL	taxon–clinical	-0.12154918246753507	0.88
+Blautia_A_141781 faecis	FFA	taxon–clinical	0.021470103769997004	0.46
+Blautia_A_141781 massiliensis	Eubacterium_G ventriosum	taxon–taxon	0.022073245446892816	0.64
+Blautia_A_141781 massiliensis	Lachnospira rogosae_A	taxon–taxon	-0.12188296533785653	0.9
+Blautia_A_141781 massiliensis	Schaedlerella glycyrrhizinilytica_A	taxon–taxon	0.058864361757223704	0.76
+Blautia_A_141781 obeum	Eubacterium_G ventriosum	taxon–taxon	-0.0003034535123561507	0.28
+Blautia_A_141781 obeum	Gemmiger_A_73129 qucibialis	taxon–taxon	0.10266857383035666	0.76
+Blautia_A_141781 obeum	Glucose	taxon–clinical	-0.09108789029046044	0.72
+Blautia_A_141781 obeum	TC	taxon–clinical	-0.11648935630407423	0.72
+Blautia_A_141781 obeum	LDL	taxon–clinical	-0.0051750388677038	0.38
+Blautia_A_141781 obeum	Hct	taxon–clinical	0.0963239265587877	0.84
+Blautia_A_141781 obeum	Platelet	taxon–clinical	-5.663037008218907e-07	0.36
+Blautia_A_141781 obeum	HIIT	taxon–arm	0.017269318982768712	0.48
+Butyricimonas faecihominis	Clostridium_A leptum	taxon–taxon	0.036927192146263235	0.52
+Butyricimonas faecihominis	Dorea_A longicatena	taxon–taxon	-0.004193031588197494	0.46
+Butyricimonas faecihominis	Faecalimonas phoceensis	taxon–taxon	0.03043036750324777	0.66
+Butyricimonas faecihominis	Mediterraneibacter_A_155507 torques	taxon–taxon	0.006966459231962551	0.58
+Butyricimonas faecihominis	Platelet	taxon–clinical	-0.045606646560847966	0.76
+Butyricimonas virosa	Eubacterium_J plexicaudatum	taxon–taxon	-0.017444055721281927	0.6
+Butyricimonas virosa	Lawsonibacter asaccharolyticus	taxon–taxon	0.007994743521739133	0.4
+Butyricimonas virosa	HDL	taxon–clinical	-0.06903265809679537	0.56
+Butyricimonas virosa	LDL	taxon–clinical	0.008153523535438231	0.22
+Clostridium ramosum	Leptin	taxon–clinical	-0.01624841465223223	0.36
+Clostridium_A leptum	Mediterraneibacter_A_155507 torques	taxon–taxon	0.044532418843323186	0.64
+Clostridium_A leptum	Waist_circumference	taxon–clinical	0.002057614555068175	0.48
+Clostridium_Q_135822 fessum	Roseburia inulinivorans	taxon–taxon	0.031802910782031214	0.62
+Clostridium_T disporicum_203972	RBC	taxon–clinical	-0.029746026275571144	0.72
+Coprococcus_A_187866 catus	Insulin	taxon–clinical	-0.07374791215692612	0.8
+Dorea_A formicigenerans	Ruminococcus_C_58660 callidus	taxon–taxon	-0.021722578005133913	0.44
+Dorea_A formicigenerans	Streptococcus parasanguinis	taxon–taxon	0.0027083885465986482	0.34
+Dorea_A longicatena	Mediterraneibacter_A_155507 faecis	taxon–taxon	0.0032374226884988033	0.34
+Dorea_A longicatena	Phocaeicola_A_858004 coprocola	taxon–taxon	0.09780357532158433	0.82
+Dorea_A longicatena	Phocaeicola_A_858004 plebeius	taxon–taxon	0.035023545726682995	0.74
+Dorea_A longicatena	FFA	taxon–clinical	0.03516150190090473	0.54
+Dysosmobacter welbionis	Faecalimonas phoceensis	taxon–taxon	0.03987651157493232	0.8
+Dysosmobacter welbionis	Lawsonibacter asaccharolyticus	taxon–taxon	0.08537242030056491	0.92
+Dysosmobacter welbionis	Phocaeicola_A_858004 vulgatus	taxon–taxon	-0.007014527311322016	0.56
+Dysosmobacter welbionis	Vescimonas coprocola	taxon–taxon	0.03738793468212529	0.66
+Eggerthella lenta	Phocaeicola_A_858004 dorei	taxon–taxon	6.728588891165224e-05	0.28
+Eubacterium_G ventriosum	Ruminococcus_C_58660 callidus	taxon–taxon	0.009767221280092322	0.62
+Eubacterium_G ventriosum	LDL	taxon–clinical	0.003102540958976166	0.12
+Eubacterium_G ventriosum	HIIT	taxon–arm	-0.012426708657178	0.58
+Fusicatenibacter saccharivorans	Eosinophil	taxon–clinical	0.04805176834723748	0.7
+Gemmiger_A_73129 qucibialis	Streptococcus vestibularis	taxon–taxon	0.043878821808915995	0.72
+Lachnospira eligens	Phascolarctobacterium_A faecium	taxon–taxon	-0.009041057423872942	0.52
+Lachnospira eligens	Vescimonas coprocola	taxon–taxon	-0.0025427921262131748	0.48
+Lachnospira eligens	WBC	taxon–clinical	0.022153944932235055	0.38
+Lachnospira eligens	Monocyte	taxon–clinical	0.02290566280672418	0.62
+Lachnospira rogosae_A	Parabacteroides_B_862066 distasonis	taxon–taxon	-0.05518774677853782	0.68
+Lachnospira rogosae_A	CRP	taxon–clinical	-0.04016220881519409	0.74
+Lawsonibacter asaccharolyticus	Vescimonas coprocola	taxon–taxon	0.02626707737651042	0.64
+Lawsonibacter asaccharolyticus	LDL	taxon–clinical	0.06829903286688849	0.8
+Lawsonibacter asaccharolyticus	Muscle_mass	taxon–clinical	-0.007326604882767903	0.48
+Mediterraneibacter_A_155507 faecis	Adiponectin	taxon–clinical	0.004821585119710077	0.22
+Mediterraneibacter_A_155507 faecis	Resistin	taxon–clinical	0.05181005879577907	0.62
+Mediterraneibacter_A_155507 torques	TNF_alpha	taxon–clinical	-0.024563552182619682	0.6
+Parabacteroides_B_862066 distasonis	Basophil	taxon–clinical	0.010435848263200232	0.38
+Parabacteroides_B_862066 merdae	TG	taxon–clinical	0.024006967226998487	0.54
+Paraprevotella clara	Ruminococcus_C_58660 callidus	taxon–taxon	0.03712609627636472	0.7
+Phocaeicola_A_858004 coprocola	Phocaeicola_A_858004 plebeius	taxon–taxon	0.02664191146582217	0.74
+Phocaeicola_A_858004 coprocola	Phocaeicola_A_858004 vulgatus	taxon–taxon	0.0046103096676428324	0.26
+Phocaeicola_A_858004 coprocola	Vescimonas coprocola	taxon–taxon	-0.0009806739670826633	0.22
+Phocaeicola_A_858004 dorei	Romboutsia_B ilealis	taxon–taxon	-0.009393848647241894	0.58
+Phocaeicola_A_858004 dorei	TC	taxon–clinical	0.012689343924151096	0.54
+Phocaeicola_A_858004 dorei	TG	taxon–clinical	0.05643068974080479	0.78
+Phocaeicola_A_858004 dorei	PWV_R	taxon–clinical	0.18465172996658702	0.88
+Phocaeicola_A_858004 plebeius	Schaedlerella glycyrrhizinilytica_A	taxon–taxon	-0.009114617601594243	0.58
+Phocaeicola_A_858004 plebeius	Streptococcus vestibularis	taxon–taxon	0.00867970746219288	0.28
+Phocaeicola_A_858004 plebeius	Weight	taxon–clinical	0.016657812749059683	0.56
+Phocaeicola_A_858004 plebeius	Monocyte	taxon–clinical	0.03635700401271948	0.7
+Phocaeicola_A_858004 vulgatus	TC	taxon–clinical	-0.09394531521114366	0.82
+Phocaeicola_A_858004 vulgatus	TG	taxon–clinical	-0.039681750881441824	0.6
+Phocaeicola_A_858004 vulgatus	TNF_alpha	taxon–clinical	-0.015427037081277649	0.42
+Phocaeicola_A_858004 vulgatus	Weight	taxon–clinical	-0.00970253496416546	0.24
+Phocaeicola_A_858004 vulgatus	SBP	taxon–clinical	-0.010846295233487156	0.48
+Phocaeicola_A_858004 vulgatus	PWV_R	taxon–clinical	-0.015255583208232594	0.28
+Prevotella stercorea	TNF_alpha	taxon–clinical	0.014944859416564043	0.48
+Prevotella stercorea	Fibrinogen	taxon–clinical	0.015762223767485883	0.54
+Prevotella stercorea	Erythropoietin	taxon–clinical	-0.1196422250285446	0.8
+Romboutsia_B ilealis	MICT	taxon–arm	0.003568413152359895	0.34
+Roseburia hominis	Streptococcus vestibularis	taxon–taxon	0.03463074025869365	0.76
+Roseburia inulinivorans	TC	taxon–clinical	-0.051800250830801024	0.7
+Roseburia inulinivorans	TG	taxon–clinical	-0.008759058312840804	0.6
+Roseburia inulinivorans	Basophil	taxon–clinical	-0.02833195048877996	0.52
+Ruminiclostridium_E siraeum	IL_6	taxon–clinical	-0.029667261162057756	0.52
+Ruminococcus_C_58660 callidus	Sellimonas intestinalis	taxon–taxon	-0.01843311423933299	0.64
+Ruminococcus_C_58660 callidus	TC	taxon–clinical	4.1595523136983566e-05	0.22
+Ruminococcus_C_58660 callidus	IL_6	taxon–clinical	0.019523045281258786	0.32
+Ruminococcus_C_58660 callidus	Resistin	taxon–clinical	0.03587757121309223	0.66
+Streptococcus parasanguinis	Streptococcus vestibularis	taxon–taxon	0.05743137020161607	0.84
+Streptococcus parasanguinis	TNF_alpha	taxon–clinical	0.07338108678890956	0.8
+Streptococcus parasanguinis	Leptin	taxon–clinical	-0.006685353791658265	0.42
+Streptococcus parasanguinis	DBP	taxon–clinical	-0.006619866399985896	0.54
+Sutterella wadsworthensis_A_565869	Lymphocyte	taxon–clinical	-0.039788115357742064	0.64
+Glucose	TC	clinical–clinical	0.01379527671626973	0.58
+Glucose	TG	clinical–clinical	0.046497996304551314	0.54
+Glucose	Resistin	clinical–clinical	0.04983889242827183	0.58
+Glucose	Muscle_mass	clinical–clinical	-0.030169328577161158	0.28
+Glucose	Skeletal_muscle_mass	clinical–clinical	-0.006754623311758006	0.36
+Glucose	FMD	clinical–clinical	-0.10540553210206313	0.7
+Glucose	Monocyte	clinical–clinical	-0.009333688948137022	0.48
+HbA1c	Hct	clinical–clinical	-0.032424774982273905	0.52
+HbA1c	HIIT	clinical–arm	-0.008411363929429002	0.48
+Insulin	DBP	clinical–clinical	0.01985435996898755	0.42
+Insulin	Hb	clinical–clinical	0.00404868586279169	0.36
+Insulin	Erythropoietin	clinical–clinical	-0.0048177419516217375	0.44
+TC	LDL	clinical–clinical	0.08568720440722971	0.74
+TC	Basophil	clinical–clinical	0.008649534148575213	0.38
+TC	Platelet	clinical–clinical	0.046892080528203026	0.66
+TG	Weight	clinical–clinical	0.026828352553889934	0.46
+TG	RBC	clinical–clinical	-0.07771016488932234	0.86
+HDL	LDL	clinical–clinical	-0.01596555622290205	0.44
+HDL	Platelet	clinical–clinical	0.047729364743128236	0.58
+HDL	Erythropoietin	clinical–clinical	0.05757624032297866	0.56
+LDL	Muscle_mass	clinical–clinical	-0.08119112973874064	0.72
+LDL	Basophil	clinical–clinical	0.0081931784351681	0.58
+FFA	Body_fat_pct	clinical–clinical	0.02429394518968428	0.22
+FFA	Skeletal_muscle_mass	clinical–clinical	-0.14166751322554028	0.9
+CRP	Fibrinogen	clinical–clinical	0.16416982961096357	0.9
+CRP	Leptin	clinical–clinical	0.1076672350373371	0.7
+IL_6	TNF_alpha	clinical–clinical	0.0046854252838344525	0.44
+IL_6	Resistin	clinical–clinical	0.012274593203323829	0.56
+IL_6	VO2peak	clinical–clinical	-0.014351490717428916	0.54
+IL_6	Grip_strength_R	clinical–clinical	-0.14307581593598817	0.9
+IL_6	WBC	clinical–clinical	0.023894221350012866	0.56
+TNF_alpha	Muscle_mass	clinical–clinical	-0.15231306361659766	0.94
+Fibrinogen	Leptin	clinical–clinical	0.02684649409171595	0.6
+Fibrinogen	Muscle_mass	clinical–clinical	-0.15052968176445594	0.94
+Fibrinogen	FMD	clinical–clinical	-0.014235381833750655	0.5
+Fibrinogen	Hb	clinical–clinical	-0.041259851119697696	0.58
+Fibrinogen	Hct	clinical–clinical	-0.03989658731169569	0.76
+Fibrinogen	MICT	clinical–arm	-0.022636788759673534	0.66
+Leptin	Muscle_mass	clinical–clinical	-0.08077585927536694	0.8
+Leptin	Skeletal_muscle_mass	clinical–clinical	-0.00016864701431517132	0.4
+Leptin	SBP	clinical–clinical	0.0849182058753456	0.74
+Leptin	Hct	clinical–clinical	-0.002393759540805853	0.4
+Leptin	Lymphocyte	clinical–clinical	-0.0015973236625280982	0.54
+Leptin	MICT	clinical–arm	-0.019040915399960206	0.52
+Adiponectin	Weight	clinical–clinical	-0.0954526378402709	0.62
+Adiponectin	Hct	clinical–clinical	0.08357770174740284	0.88
+Resistin	WBC	clinical–clinical	0.009866548183396606	0.42
+Weight	BMI	clinical–clinical	0.7541443684668027	1.0
+BMI	Body_fat_mass	clinical–clinical	0.049313605638220834	0.88
+Body_fat_mass	Body_fat_pct	clinical–clinical	0.6949421374481732	1.0
+Body_fat_mass	Waist_circumference	clinical–clinical	0.07479323059506558	0.8
+Body_fat_mass	FMD	clinical–clinical	-0.01814736653854058	0.4
+Muscle_mass	Skeletal_muscle_mass	clinical–clinical	0.5510389082891545	1.0
+Muscle_mass	Waist_circumference	clinical–clinical	-0.007646347714635317	0.32
+Muscle_mass	SBP	clinical–clinical	-0.013966034905334102	0.52
+Muscle_mass	Grip_strength_R	clinical–clinical	0.06437477452181546	0.92
+Muscle_mass	Hct	clinical–clinical	0.06179824810446337	0.86
+Muscle_mass	MICT	clinical–arm	0.05521825639129584	0.7
+Muscle_mass	HIIT	clinical–arm	0.09091775090677226	0.8
+Skeletal_muscle_mass	VO2peak	clinical–clinical	0.010720507649701004	0.34
+Skeletal_muscle_mass	Lymphocyte	clinical–clinical	0.025871210778112354	0.62
+Skeletal_muscle_mass	Monocyte	clinical–clinical	0.04978053096900474	0.82
+Skeletal_muscle_mass	HIIT	clinical–arm	0.037873802919390326	0.8
+Waist_circumference	VO2peak	clinical–clinical	-0.10813833067237381	0.94
+Waist_circumference	Grip_strength_R	clinical–clinical	-0.047860466884228965	0.64
+SBP	DBP	clinical–clinical	0.2797271614534768	1.0
+SBP	PWV_R	clinical–clinical	0.2783159193531712	1.0
+SBP	PWV_L	clinical–clinical	0.015645607377170086	0.62
+SBP	MICT	clinical–arm	-0.012031498045461346	0.42
+DBP	FMD	clinical–clinical	-0.06719999528796455	0.74
+FMD	PWV_R	clinical–clinical	-0.12798352054675866	0.92
+FMD	HIIT	clinical–arm	0.009491261616164128	0.6
+PWV_R	PWV_L	clinical–clinical	0.4131838595925079	1.0
+PWV_L	VO2peak	clinical–clinical	-0.04320380361184283	0.62
+VO2peak	Grip_strength_R	clinical–clinical	0.0037718680377472587	0.38
+VO2peak	Lymphocyte	clinical–clinical	0.14026971348241535	1.0
+Grip_strength_R	RBC	clinical–clinical	0.017650402803052474	0.54
+Grip_strength_R	Hct	clinical–clinical	0.0417260171898133	0.56
+WBC	Lymphocyte	clinical–clinical	-0.010944130812497545	0.46
+WBC	Platelet	clinical–clinical	0.2974026454553871	1.0
+RBC	Hb	clinical–clinical	0.1765496763296061	1.0
+RBC	Hct	clinical–clinical	0.08779790729574438	0.82
+RBC	Eosinophil	clinical–clinical	0.04143610072492405	0.78
+RBC	Erythropoietin	clinical–clinical	0.05350692837235827	0.72
+Hb	Hct	clinical–clinical	0.5443470821345153	1.0
+Hct	Monocyte	clinical–clinical	0.03059575425180824	0.62
+Hct	MICT	clinical–arm	0.08473913131245915	0.9
+Hct	HIIT	clinical–arm	0.07137194287890727	0.76
+Lymphocyte	Monocyte	clinical–clinical	0.03619220684516311	0.66
+Lymphocyte	Eosinophil	clinical–clinical	0.2287846756413132	1.0
+Monocyte	Eosinophil	clinical–clinical	0.11898407319361781	0.94
+Eosinophil	Basophil	clinical–clinical	0.03487562165436852	0.58
+MICT	HIIT	arm–arm	-0.38914365235123904	1.0

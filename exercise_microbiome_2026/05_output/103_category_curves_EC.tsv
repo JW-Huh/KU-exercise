@@ -1,0 +1,1021 @@
+contrast	category	n	threshold	share
+Ex_vs_C	all annotated	853	0.001	0.0
+Ex_vs_C	Amino acid	191	0.001	0.0
+Ex_vs_C	Xenobiotic metabolism/AMR	24	0.001	0.0
+Ex_vs_C	Lipid	54	0.001	0.0
+Ex_vs_C	Carbohydrate/glycan	148	0.001	0.0
+Ex_vs_C	Energy	79	0.001	0.0
+Ex_vs_C	Signal transduction/regulation	22	0.001	0.0
+Ex_vs_C	Fiber fermentation and SCFA	35	0.001	0.0
+Ex_vs_C	Nucleotide	85	0.001	0.0
+Ex_vs_C	Cell envelope/structure/stress response	29	0.001	0.0
+Ex_vs_C	Cofactor/vitamin	105	0.001	0.0
+Ex_vs_C	Transcription/Translation/RNA processing	96	0.001	0.0
+Ex_vs_C	Motility/adhesion	3	0.001	0.0
+Ex_vs_C	DNA replication/repair	26	0.001	0.0
+Ex_vs_C	Quorum sensing/biofilm/colonization	8	0.001	0.0
+Ex_vs_C	Energy-coupled ion transport	1	0.001	0.0
+Ex_vs_C	General transport	2	0.001	0.0
+Ex_vs_C	all annotated	853	0.002	0.0011723329425556857
+Ex_vs_C	Amino acid	191	0.002	0.005235602094240838
+Ex_vs_C	Xenobiotic metabolism/AMR	24	0.002	0.0
+Ex_vs_C	Lipid	54	0.002	0.0
+Ex_vs_C	Carbohydrate/glycan	148	0.002	0.0
+Ex_vs_C	Energy	79	0.002	0.0
+Ex_vs_C	Signal transduction/regulation	22	0.002	0.0
+Ex_vs_C	Fiber fermentation and SCFA	35	0.002	0.0
+Ex_vs_C	Nucleotide	85	0.002	0.0
+Ex_vs_C	Cell envelope/structure/stress response	29	0.002	0.0
+Ex_vs_C	Cofactor/vitamin	105	0.002	0.0
+Ex_vs_C	Transcription/Translation/RNA processing	96	0.002	0.0
+Ex_vs_C	Motility/adhesion	3	0.002	0.0
+Ex_vs_C	DNA replication/repair	26	0.002	0.0
+Ex_vs_C	Quorum sensing/biofilm/colonization	8	0.002	0.0
+Ex_vs_C	Energy-coupled ion transport	1	0.002	0.0
+Ex_vs_C	General transport	2	0.002	0.0
+Ex_vs_C	all annotated	853	0.005	0.0035169988276670576
+Ex_vs_C	Amino acid	191	0.005	0.005235602094240838
+Ex_vs_C	Xenobiotic metabolism/AMR	24	0.005	0.0
+Ex_vs_C	Lipid	54	0.005	0.018518518518518517
+Ex_vs_C	Carbohydrate/glycan	148	0.005	0.0
+Ex_vs_C	Energy	79	0.005	0.0
+Ex_vs_C	Signal transduction/regulation	22	0.005	0.0
+Ex_vs_C	Fiber fermentation and SCFA	35	0.005	0.0
+Ex_vs_C	Nucleotide	85	0.005	0.0
+Ex_vs_C	Cell envelope/structure/stress response	29	0.005	0.0
+Ex_vs_C	Cofactor/vitamin	105	0.005	0.009523809523809525
+Ex_vs_C	Transcription/Translation/RNA processing	96	0.005	0.0
+Ex_vs_C	Motility/adhesion	3	0.005	0.0
+Ex_vs_C	DNA replication/repair	26	0.005	0.0
+Ex_vs_C	Quorum sensing/biofilm/colonization	8	0.005	0.0
+Ex_vs_C	Energy-coupled ion transport	1	0.005	0.0
+Ex_vs_C	General transport	2	0.005	0.0
+Ex_vs_C	all annotated	853	0.01	0.007033997655334115
+Ex_vs_C	Amino acid	191	0.01	0.005235602094240838
+Ex_vs_C	Xenobiotic metabolism/AMR	24	0.01	0.0
+Ex_vs_C	Lipid	54	0.01	0.018518518518518517
+Ex_vs_C	Carbohydrate/glycan	148	0.01	0.02027027027027027
+Ex_vs_C	Energy	79	0.01	0.012658227848101266
+Ex_vs_C	Signal transduction/regulation	22	0.01	0.0
+Ex_vs_C	Fiber fermentation and SCFA	35	0.01	0.0
+Ex_vs_C	Nucleotide	85	0.01	0.0
+Ex_vs_C	Cell envelope/structure/stress response	29	0.01	0.0
+Ex_vs_C	Cofactor/vitamin	105	0.01	0.009523809523809525
+Ex_vs_C	Transcription/Translation/RNA processing	96	0.01	0.0
+Ex_vs_C	Motility/adhesion	3	0.01	0.0
+Ex_vs_C	DNA replication/repair	26	0.01	0.0
+Ex_vs_C	Quorum sensing/biofilm/colonization	8	0.01	0.0
+Ex_vs_C	Energy-coupled ion transport	1	0.01	0.0
+Ex_vs_C	General transport	2	0.01	0.0
+Ex_vs_C	all annotated	853	0.02	0.010550996483001172
+Ex_vs_C	Amino acid	191	0.02	0.010471204188481676
+Ex_vs_C	Xenobiotic metabolism/AMR	24	0.02	0.0
+Ex_vs_C	Lipid	54	0.02	0.037037037037037035
+Ex_vs_C	Carbohydrate/glycan	148	0.02	0.02702702702702703
+Ex_vs_C	Energy	79	0.02	0.012658227848101266
+Ex_vs_C	Signal transduction/regulation	22	0.02	0.0
+Ex_vs_C	Fiber fermentation and SCFA	35	0.02	0.0
+Ex_vs_C	Nucleotide	85	0.02	0.0
+Ex_vs_C	Cell envelope/structure/stress response	29	0.02	0.0
+Ex_vs_C	Cofactor/vitamin	105	0.02	0.01904761904761905
+Ex_vs_C	Transcription/Translation/RNA processing	96	0.02	0.0
+Ex_vs_C	Motility/adhesion	3	0.02	0.0
+Ex_vs_C	DNA replication/repair	26	0.02	0.0
+Ex_vs_C	Quorum sensing/biofilm/colonization	8	0.02	0.0
+Ex_vs_C	Energy-coupled ion transport	1	0.02	0.0
+Ex_vs_C	General transport	2	0.02	0.0
+Ex_vs_C	all annotated	853	0.05	0.041031652989449004
+Ex_vs_C	Amino acid	191	0.05	0.031413612565445025
+Ex_vs_C	Xenobiotic metabolism/AMR	24	0.05	0.0
+Ex_vs_C	Lipid	54	0.05	0.07407407407407407
+Ex_vs_C	Carbohydrate/glycan	148	0.05	0.08108108108108109
+Ex_vs_C	Energy	79	0.05	0.0379746835443038
+Ex_vs_C	Signal transduction/regulation	22	0.05	0.0
+Ex_vs_C	Fiber fermentation and SCFA	35	0.05	0.02857142857142857
+Ex_vs_C	Nucleotide	85	0.05	0.011764705882352941
+Ex_vs_C	Cell envelope/structure/stress response	29	0.05	0.034482758620689655
+Ex_vs_C	Cofactor/vitamin	105	0.05	0.0380952380952381
+Ex_vs_C	Transcription/Translation/RNA processing	96	0.05	0.0625
+Ex_vs_C	Motility/adhesion	3	0.05	0.0
+Ex_vs_C	DNA replication/repair	26	0.05	0.038461538461538464
+Ex_vs_C	Quorum sensing/biofilm/colonization	8	0.05	0.0
+Ex_vs_C	Energy-coupled ion transport	1	0.05	0.0
+Ex_vs_C	General transport	2	0.05	0.0
+Ex_vs_C	all annotated	853	0.1	0.08206330597889801
+Ex_vs_C	Amino acid	191	0.1	0.07329842931937172
+Ex_vs_C	Xenobiotic metabolism/AMR	24	0.1	0.0
+Ex_vs_C	Lipid	54	0.1	0.12962962962962962
+Ex_vs_C	Carbohydrate/glycan	148	0.1	0.11486486486486487
+Ex_vs_C	Energy	79	0.1	0.11392405063291139
+Ex_vs_C	Signal transduction/regulation	22	0.1	0.09090909090909091
+Ex_vs_C	Fiber fermentation and SCFA	35	0.1	0.08571428571428572
+Ex_vs_C	Nucleotide	85	0.1	0.047058823529411764
+Ex_vs_C	Cell envelope/structure/stress response	29	0.1	0.06896551724137931
+Ex_vs_C	Cofactor/vitamin	105	0.1	0.0761904761904762
+Ex_vs_C	Transcription/Translation/RNA processing	96	0.1	0.07291666666666667
+Ex_vs_C	Motility/adhesion	3	0.1	0.0
+Ex_vs_C	DNA replication/repair	26	0.1	0.07692307692307693
+Ex_vs_C	Quorum sensing/biofilm/colonization	8	0.1	0.125
+Ex_vs_C	Energy-coupled ion transport	1	0.1	0.0
+Ex_vs_C	General transport	2	0.1	0.0
+Ex_vs_C	all annotated	853	0.2	0.21805392731535755
+Ex_vs_C	Amino acid	191	0.2	0.2198952879581152
+Ex_vs_C	Xenobiotic metabolism/AMR	24	0.2	0.20833333333333334
+Ex_vs_C	Lipid	54	0.2	0.24074074074074073
+Ex_vs_C	Carbohydrate/glycan	148	0.2	0.22972972972972974
+Ex_vs_C	Energy	79	0.2	0.22784810126582278
+Ex_vs_C	Signal transduction/regulation	22	0.2	0.2727272727272727
+Ex_vs_C	Fiber fermentation and SCFA	35	0.2	0.22857142857142856
+Ex_vs_C	Nucleotide	85	0.2	0.16470588235294117
+Ex_vs_C	Cell envelope/structure/stress response	29	0.2	0.20689655172413793
+Ex_vs_C	Cofactor/vitamin	105	0.2	0.2
+Ex_vs_C	Transcription/Translation/RNA processing	96	0.2	0.22916666666666666
+Ex_vs_C	Motility/adhesion	3	0.2	0.0
+Ex_vs_C	DNA replication/repair	26	0.2	0.23076923076923078
+Ex_vs_C	Quorum sensing/biofilm/colonization	8	0.2	0.25
+Ex_vs_C	Energy-coupled ion transport	1	0.2	0.0
+Ex_vs_C	General transport	2	0.2	0.5
+Ex_vs_C	all annotated	853	0.3	0.32590855803048063
+Ex_vs_C	Amino acid	191	0.3	0.35602094240837695
+Ex_vs_C	Xenobiotic metabolism/AMR	24	0.3	0.25
+Ex_vs_C	Lipid	54	0.3	0.3148148148148148
+Ex_vs_C	Carbohydrate/glycan	148	0.3	0.3108108108108108
+Ex_vs_C	Energy	79	0.3	0.379746835443038
+Ex_vs_C	Signal transduction/regulation	22	0.3	0.3181818181818182
+Ex_vs_C	Fiber fermentation and SCFA	35	0.3	0.34285714285714286
+Ex_vs_C	Nucleotide	85	0.3	0.23529411764705882
+Ex_vs_C	Cell envelope/structure/stress response	29	0.3	0.3448275862068966
+Ex_vs_C	Cofactor/vitamin	105	0.3	0.24761904761904763
+Ex_vs_C	Transcription/Translation/RNA processing	96	0.3	0.3854166666666667
+Ex_vs_C	Motility/adhesion	3	0.3	0.3333333333333333
+Ex_vs_C	DNA replication/repair	26	0.3	0.3076923076923077
+Ex_vs_C	Quorum sensing/biofilm/colonization	8	0.3	0.375
+Ex_vs_C	Energy-coupled ion transport	1	0.3	0.0
+Ex_vs_C	General transport	2	0.3	0.5
+Ex_vs_C	all annotated	853	0.5	0.5638921453692849
+Ex_vs_C	Amino acid	191	0.5	0.5235602094240838
+Ex_vs_C	Xenobiotic metabolism/AMR	24	0.5	0.625
+Ex_vs_C	Lipid	54	0.5	0.5370370370370371
+Ex_vs_C	Carbohydrate/glycan	148	0.5	0.5743243243243243
+Ex_vs_C	Energy	79	0.5	0.6329113924050633
+Ex_vs_C	Signal transduction/regulation	22	0.5	0.5909090909090909
+Ex_vs_C	Fiber fermentation and SCFA	35	0.5	0.5714285714285714
+Ex_vs_C	Nucleotide	85	0.5	0.4823529411764706
+Ex_vs_C	Cell envelope/structure/stress response	29	0.5	0.7241379310344828
+Ex_vs_C	Cofactor/vitamin	105	0.5	0.5333333333333333
+Ex_vs_C	Transcription/Translation/RNA processing	96	0.5	0.65625
+Ex_vs_C	Motility/adhesion	3	0.5	1.0
+Ex_vs_C	DNA replication/repair	26	0.5	0.5769230769230769
+Ex_vs_C	Quorum sensing/biofilm/colonization	8	0.5	0.625
+Ex_vs_C	Energy-coupled ion transport	1	0.5	1.0
+Ex_vs_C	General transport	2	0.5	0.5
+Ex_vs_C	all annotated	853	0.75	0.7901524032825322
+Ex_vs_C	Amino acid	191	0.75	0.7958115183246073
+Ex_vs_C	Xenobiotic metabolism/AMR	24	0.75	0.75
+Ex_vs_C	Lipid	54	0.75	0.7777777777777778
+Ex_vs_C	Carbohydrate/glycan	148	0.75	0.8040540540540541
+Ex_vs_C	Energy	79	0.75	0.7848101265822784
+Ex_vs_C	Signal transduction/regulation	22	0.75	0.8181818181818182
+Ex_vs_C	Fiber fermentation and SCFA	35	0.75	0.7714285714285715
+Ex_vs_C	Nucleotide	85	0.75	0.7647058823529411
+Ex_vs_C	Cell envelope/structure/stress response	29	0.75	0.9310344827586207
+Ex_vs_C	Cofactor/vitamin	105	0.75	0.7333333333333333
+Ex_vs_C	Transcription/Translation/RNA processing	96	0.75	0.8333333333333334
+Ex_vs_C	Motility/adhesion	3	0.75	1.0
+Ex_vs_C	DNA replication/repair	26	0.75	0.7692307692307693
+Ex_vs_C	Quorum sensing/biofilm/colonization	8	0.75	0.875
+Ex_vs_C	Energy-coupled ion transport	1	0.75	1.0
+Ex_vs_C	General transport	2	0.75	0.5
+Ex_vs_C	all annotated	853	1.0	1.0
+Ex_vs_C	Amino acid	191	1.0	1.0
+Ex_vs_C	Xenobiotic metabolism/AMR	24	1.0	1.0
+Ex_vs_C	Lipid	54	1.0	1.0
+Ex_vs_C	Carbohydrate/glycan	148	1.0	1.0
+Ex_vs_C	Energy	79	1.0	1.0
+Ex_vs_C	Signal transduction/regulation	22	1.0	1.0
+Ex_vs_C	Fiber fermentation and SCFA	35	1.0	1.0
+Ex_vs_C	Nucleotide	85	1.0	1.0
+Ex_vs_C	Cell envelope/structure/stress response	29	1.0	1.0
+Ex_vs_C	Cofactor/vitamin	105	1.0	1.0
+Ex_vs_C	Transcription/Translation/RNA processing	96	1.0	1.0
+Ex_vs_C	Motility/adhesion	3	1.0	1.0
+Ex_vs_C	DNA replication/repair	26	1.0	1.0
+Ex_vs_C	Quorum sensing/biofilm/colonization	8	1.0	1.0
+Ex_vs_C	Energy-coupled ion transport	1	1.0	1.0
+Ex_vs_C	General transport	2	1.0	1.0
+MICT_vs_C	all annotated	853	0.001	0.0035169988276670576
+MICT_vs_C	Amino acid	191	0.001	0.005235602094240838
+MICT_vs_C	Xenobiotic metabolism/AMR	24	0.001	0.0
+MICT_vs_C	Lipid	54	0.001	0.018518518518518517
+MICT_vs_C	Carbohydrate/glycan	148	0.001	0.0
+MICT_vs_C	Energy	79	0.001	0.012658227848101266
+MICT_vs_C	Signal transduction/regulation	22	0.001	0.0
+MICT_vs_C	Fiber fermentation and SCFA	35	0.001	0.02857142857142857
+MICT_vs_C	Nucleotide	85	0.001	0.0
+MICT_vs_C	Cell envelope/structure/stress response	29	0.001	0.0
+MICT_vs_C	Cofactor/vitamin	105	0.001	0.0
+MICT_vs_C	Transcription/Translation/RNA processing	96	0.001	0.0
+MICT_vs_C	Motility/adhesion	3	0.001	0.0
+MICT_vs_C	DNA replication/repair	26	0.001	0.0
+MICT_vs_C	Quorum sensing/biofilm/colonization	8	0.001	0.0
+MICT_vs_C	Energy-coupled ion transport	1	0.001	0.0
+MICT_vs_C	General transport	2	0.001	0.0
+MICT_vs_C	all annotated	853	0.002	0.008206330597889801
+MICT_vs_C	Amino acid	191	0.002	0.015706806282722512
+MICT_vs_C	Xenobiotic metabolism/AMR	24	0.002	0.0
+MICT_vs_C	Lipid	54	0.002	0.018518518518518517
+MICT_vs_C	Carbohydrate/glycan	148	0.002	0.006756756756756757
+MICT_vs_C	Energy	79	0.002	0.012658227848101266
+MICT_vs_C	Signal transduction/regulation	22	0.002	0.0
+MICT_vs_C	Fiber fermentation and SCFA	35	0.002	0.02857142857142857
+MICT_vs_C	Nucleotide	85	0.002	0.0
+MICT_vs_C	Cell envelope/structure/stress response	29	0.002	0.0
+MICT_vs_C	Cofactor/vitamin	105	0.002	0.009523809523809525
+MICT_vs_C	Transcription/Translation/RNA processing	96	0.002	0.0
+MICT_vs_C	Motility/adhesion	3	0.002	0.0
+MICT_vs_C	DNA replication/repair	26	0.002	0.0
+MICT_vs_C	Quorum sensing/biofilm/colonization	8	0.002	0.0
+MICT_vs_C	Energy-coupled ion transport	1	0.002	0.0
+MICT_vs_C	General transport	2	0.002	0.0
+MICT_vs_C	all annotated	853	0.005	0.01875732708089097
+MICT_vs_C	Amino acid	191	0.005	0.015706806282722512
+MICT_vs_C	Xenobiotic metabolism/AMR	24	0.005	0.0
+MICT_vs_C	Lipid	54	0.005	0.018518518518518517
+MICT_vs_C	Carbohydrate/glycan	148	0.005	0.02702702702702703
+MICT_vs_C	Energy	79	0.005	0.012658227848101266
+MICT_vs_C	Signal transduction/regulation	22	0.005	0.0
+MICT_vs_C	Fiber fermentation and SCFA	35	0.005	0.05714285714285714
+MICT_vs_C	Nucleotide	85	0.005	0.011764705882352941
+MICT_vs_C	Cell envelope/structure/stress response	29	0.005	0.0
+MICT_vs_C	Cofactor/vitamin	105	0.005	0.02857142857142857
+MICT_vs_C	Transcription/Translation/RNA processing	96	0.005	0.020833333333333332
+MICT_vs_C	Motility/adhesion	3	0.005	0.0
+MICT_vs_C	DNA replication/repair	26	0.005	0.0
+MICT_vs_C	Quorum sensing/biofilm/colonization	8	0.005	0.0
+MICT_vs_C	Energy-coupled ion transport	1	0.005	0.0
+MICT_vs_C	General transport	2	0.005	0.0
+MICT_vs_C	all annotated	853	0.01	0.031652989449003514
+MICT_vs_C	Amino acid	191	0.01	0.03664921465968586
+MICT_vs_C	Xenobiotic metabolism/AMR	24	0.01	0.0
+MICT_vs_C	Lipid	54	0.01	0.037037037037037035
+MICT_vs_C	Carbohydrate/glycan	148	0.01	0.0472972972972973
+MICT_vs_C	Energy	79	0.01	0.05063291139240506
+MICT_vs_C	Signal transduction/regulation	22	0.01	0.0
+MICT_vs_C	Fiber fermentation and SCFA	35	0.01	0.11428571428571428
+MICT_vs_C	Nucleotide	85	0.01	0.03529411764705882
+MICT_vs_C	Cell envelope/structure/stress response	29	0.01	0.0
+MICT_vs_C	Cofactor/vitamin	105	0.01	0.02857142857142857
+MICT_vs_C	Transcription/Translation/RNA processing	96	0.01	0.020833333333333332
+MICT_vs_C	Motility/adhesion	3	0.01	0.0
+MICT_vs_C	DNA replication/repair	26	0.01	0.0
+MICT_vs_C	Quorum sensing/biofilm/colonization	8	0.01	0.0
+MICT_vs_C	Energy-coupled ion transport	1	0.01	0.0
+MICT_vs_C	General transport	2	0.01	0.0
+MICT_vs_C	all annotated	853	0.02	0.07620164126611957
+MICT_vs_C	Amino acid	191	0.02	0.07853403141361257
+MICT_vs_C	Xenobiotic metabolism/AMR	24	0.02	0.0
+MICT_vs_C	Lipid	54	0.02	0.09259259259259259
+MICT_vs_C	Carbohydrate/glycan	148	0.02	0.08783783783783784
+MICT_vs_C	Energy	79	0.02	0.12658227848101267
+MICT_vs_C	Signal transduction/regulation	22	0.02	0.045454545454545456
+MICT_vs_C	Fiber fermentation and SCFA	35	0.02	0.14285714285714285
+MICT_vs_C	Nucleotide	85	0.02	0.058823529411764705
+MICT_vs_C	Cell envelope/structure/stress response	29	0.02	0.1724137931034483
+MICT_vs_C	Cofactor/vitamin	105	0.02	0.06666666666666667
+MICT_vs_C	Transcription/Translation/RNA processing	96	0.02	0.0625
+MICT_vs_C	Motility/adhesion	3	0.02	0.0
+MICT_vs_C	DNA replication/repair	26	0.02	0.07692307692307693
+MICT_vs_C	Quorum sensing/biofilm/colonization	8	0.02	0.0
+MICT_vs_C	Energy-coupled ion transport	1	0.02	0.0
+MICT_vs_C	General transport	2	0.02	0.0
+MICT_vs_C	all annotated	853	0.05	0.1395076201641266
+MICT_vs_C	Amino acid	191	0.05	0.13089005235602094
+MICT_vs_C	Xenobiotic metabolism/AMR	24	0.05	0.08333333333333333
+MICT_vs_C	Lipid	54	0.05	0.2222222222222222
+MICT_vs_C	Carbohydrate/glycan	148	0.05	0.12837837837837837
+MICT_vs_C	Energy	79	0.05	0.17721518987341772
+MICT_vs_C	Signal transduction/regulation	22	0.05	0.045454545454545456
+MICT_vs_C	Fiber fermentation and SCFA	35	0.05	0.2
+MICT_vs_C	Nucleotide	85	0.05	0.08235294117647059
+MICT_vs_C	Cell envelope/structure/stress response	29	0.05	0.3448275862068966
+MICT_vs_C	Cofactor/vitamin	105	0.05	0.1619047619047619
+MICT_vs_C	Transcription/Translation/RNA processing	96	0.05	0.10416666666666667
+MICT_vs_C	Motility/adhesion	3	0.05	0.0
+MICT_vs_C	DNA replication/repair	26	0.05	0.15384615384615385
+MICT_vs_C	Quorum sensing/biofilm/colonization	8	0.05	0.125
+MICT_vs_C	Energy-coupled ion transport	1	0.05	0.0
+MICT_vs_C	General transport	2	0.05	0.5
+MICT_vs_C	all annotated	853	0.1	0.2391559202813599
+MICT_vs_C	Amino acid	191	0.1	0.2094240837696335
+MICT_vs_C	Xenobiotic metabolism/AMR	24	0.1	0.125
+MICT_vs_C	Lipid	54	0.1	0.3333333333333333
+MICT_vs_C	Carbohydrate/glycan	148	0.1	0.2635135135135135
+MICT_vs_C	Energy	79	0.1	0.2911392405063291
+MICT_vs_C	Signal transduction/regulation	22	0.1	0.13636363636363635
+MICT_vs_C	Fiber fermentation and SCFA	35	0.1	0.4
+MICT_vs_C	Nucleotide	85	0.1	0.24705882352941178
+MICT_vs_C	Cell envelope/structure/stress response	29	0.1	0.4827586206896552
+MICT_vs_C	Cofactor/vitamin	105	0.1	0.19047619047619047
+MICT_vs_C	Transcription/Translation/RNA processing	96	0.1	0.17708333333333334
+MICT_vs_C	Motility/adhesion	3	0.1	0.0
+MICT_vs_C	DNA replication/repair	26	0.1	0.23076923076923078
+MICT_vs_C	Quorum sensing/biofilm/colonization	8	0.1	0.125
+MICT_vs_C	Energy-coupled ion transport	1	0.1	0.0
+MICT_vs_C	General transport	2	0.1	0.5
+MICT_vs_C	all annotated	853	0.2	0.3810082063305979
+MICT_vs_C	Amino acid	191	0.2	0.32460732984293195
+MICT_vs_C	Xenobiotic metabolism/AMR	24	0.2	0.375
+MICT_vs_C	Lipid	54	0.2	0.48148148148148145
+MICT_vs_C	Carbohydrate/glycan	148	0.2	0.3918918918918919
+MICT_vs_C	Energy	79	0.2	0.45569620253164556
+MICT_vs_C	Signal transduction/regulation	22	0.2	0.3181818181818182
+MICT_vs_C	Fiber fermentation and SCFA	35	0.2	0.5428571428571428
+MICT_vs_C	Nucleotide	85	0.2	0.36470588235294116
+MICT_vs_C	Cell envelope/structure/stress response	29	0.2	0.7241379310344828
+MICT_vs_C	Cofactor/vitamin	105	0.2	0.3238095238095238
+MICT_vs_C	Transcription/Translation/RNA processing	96	0.2	0.34375
+MICT_vs_C	Motility/adhesion	3	0.2	0.3333333333333333
+MICT_vs_C	DNA replication/repair	26	0.2	0.3076923076923077
+MICT_vs_C	Quorum sensing/biofilm/colonization	8	0.2	0.25
+MICT_vs_C	Energy-coupled ion transport	1	0.2	0.0
+MICT_vs_C	General transport	2	0.2	0.5
+MICT_vs_C	all annotated	853	0.3	0.48417350527549824
+MICT_vs_C	Amino acid	191	0.3	0.44502617801047123
+MICT_vs_C	Xenobiotic metabolism/AMR	24	0.3	0.4583333333333333
+MICT_vs_C	Lipid	54	0.3	0.5740740740740741
+MICT_vs_C	Carbohydrate/glycan	148	0.3	0.5
+MICT_vs_C	Energy	79	0.3	0.5569620253164557
+MICT_vs_C	Signal transduction/regulation	22	0.3	0.5454545454545454
+MICT_vs_C	Fiber fermentation and SCFA	35	0.3	0.6
+MICT_vs_C	Nucleotide	85	0.3	0.4588235294117647
+MICT_vs_C	Cell envelope/structure/stress response	29	0.3	0.7931034482758621
+MICT_vs_C	Cofactor/vitamin	105	0.3	0.34285714285714286
+MICT_vs_C	Transcription/Translation/RNA processing	96	0.3	0.4791666666666667
+MICT_vs_C	Motility/adhesion	3	0.3	0.6666666666666666
+MICT_vs_C	DNA replication/repair	26	0.3	0.46153846153846156
+MICT_vs_C	Quorum sensing/biofilm/colonization	8	0.3	0.5
+MICT_vs_C	Energy-coupled ion transport	1	0.3	0.0
+MICT_vs_C	General transport	2	0.3	0.5
+MICT_vs_C	all annotated	853	0.5	0.6799531066822978
+MICT_vs_C	Amino acid	191	0.5	0.6282722513089005
+MICT_vs_C	Xenobiotic metabolism/AMR	24	0.5	0.625
+MICT_vs_C	Lipid	54	0.5	0.7222222222222222
+MICT_vs_C	Carbohydrate/glycan	148	0.5	0.6621621621621622
+MICT_vs_C	Energy	79	0.5	0.7215189873417721
+MICT_vs_C	Signal transduction/regulation	22	0.5	0.7272727272727273
+MICT_vs_C	Fiber fermentation and SCFA	35	0.5	0.7142857142857143
+MICT_vs_C	Nucleotide	85	0.5	0.7058823529411765
+MICT_vs_C	Cell envelope/structure/stress response	29	0.5	0.9655172413793104
+MICT_vs_C	Cofactor/vitamin	105	0.5	0.5714285714285714
+MICT_vs_C	Transcription/Translation/RNA processing	96	0.5	0.7291666666666666
+MICT_vs_C	Motility/adhesion	3	0.5	1.0
+MICT_vs_C	DNA replication/repair	26	0.5	0.7307692307692307
+MICT_vs_C	Quorum sensing/biofilm/colonization	8	0.5	0.625
+MICT_vs_C	Energy-coupled ion transport	1	0.5	1.0
+MICT_vs_C	General transport	2	0.5	0.5
+MICT_vs_C	all annotated	853	0.75	0.8452520515826495
+MICT_vs_C	Amino acid	191	0.75	0.8324607329842932
+MICT_vs_C	Xenobiotic metabolism/AMR	24	0.75	0.875
+MICT_vs_C	Lipid	54	0.75	0.8703703703703703
+MICT_vs_C	Carbohydrate/glycan	148	0.75	0.7972972972972973
+MICT_vs_C	Energy	79	0.75	0.8987341772151899
+MICT_vs_C	Signal transduction/regulation	22	0.75	0.9090909090909091
+MICT_vs_C	Fiber fermentation and SCFA	35	0.75	0.8
+MICT_vs_C	Nucleotide	85	0.75	0.8470588235294118
+MICT_vs_C	Cell envelope/structure/stress response	29	0.75	0.9655172413793104
+MICT_vs_C	Cofactor/vitamin	105	0.75	0.8
+MICT_vs_C	Transcription/Translation/RNA processing	96	0.75	0.8958333333333334
+MICT_vs_C	Motility/adhesion	3	0.75	1.0
+MICT_vs_C	DNA replication/repair	26	0.75	0.8461538461538461
+MICT_vs_C	Quorum sensing/biofilm/colonization	8	0.75	0.75
+MICT_vs_C	Energy-coupled ion transport	1	0.75	1.0
+MICT_vs_C	General transport	2	0.75	1.0
+MICT_vs_C	all annotated	853	1.0	1.0
+MICT_vs_C	Amino acid	191	1.0	1.0
+MICT_vs_C	Xenobiotic metabolism/AMR	24	1.0	1.0
+MICT_vs_C	Lipid	54	1.0	1.0
+MICT_vs_C	Carbohydrate/glycan	148	1.0	1.0
+MICT_vs_C	Energy	79	1.0	1.0
+MICT_vs_C	Signal transduction/regulation	22	1.0	1.0
+MICT_vs_C	Fiber fermentation and SCFA	35	1.0	1.0
+MICT_vs_C	Nucleotide	85	1.0	1.0
+MICT_vs_C	Cell envelope/structure/stress response	29	1.0	1.0
+MICT_vs_C	Cofactor/vitamin	105	1.0	1.0
+MICT_vs_C	Transcription/Translation/RNA processing	96	1.0	1.0
+MICT_vs_C	Motility/adhesion	3	1.0	1.0
+MICT_vs_C	DNA replication/repair	26	1.0	1.0
+MICT_vs_C	Quorum sensing/biofilm/colonization	8	1.0	1.0
+MICT_vs_C	Energy-coupled ion transport	1	1.0	1.0
+MICT_vs_C	General transport	2	1.0	1.0
+HIIT_vs_C	all annotated	853	0.001	0.0
+HIIT_vs_C	Amino acid	191	0.001	0.0
+HIIT_vs_C	Xenobiotic metabolism/AMR	24	0.001	0.0
+HIIT_vs_C	Lipid	54	0.001	0.0
+HIIT_vs_C	Carbohydrate/glycan	148	0.001	0.0
+HIIT_vs_C	Energy	79	0.001	0.0
+HIIT_vs_C	Signal transduction/regulation	22	0.001	0.0
+HIIT_vs_C	Fiber fermentation and SCFA	35	0.001	0.0
+HIIT_vs_C	Nucleotide	85	0.001	0.0
+HIIT_vs_C	Cell envelope/structure/stress response	29	0.001	0.0
+HIIT_vs_C	Cofactor/vitamin	105	0.001	0.0
+HIIT_vs_C	Transcription/Translation/RNA processing	96	0.001	0.0
+HIIT_vs_C	Motility/adhesion	3	0.001	0.0
+HIIT_vs_C	DNA replication/repair	26	0.001	0.0
+HIIT_vs_C	Quorum sensing/biofilm/colonization	8	0.001	0.0
+HIIT_vs_C	Energy-coupled ion transport	1	0.001	0.0
+HIIT_vs_C	General transport	2	0.001	0.0
+HIIT_vs_C	all annotated	853	0.002	0.0
+HIIT_vs_C	Amino acid	191	0.002	0.0
+HIIT_vs_C	Xenobiotic metabolism/AMR	24	0.002	0.0
+HIIT_vs_C	Lipid	54	0.002	0.0
+HIIT_vs_C	Carbohydrate/glycan	148	0.002	0.0
+HIIT_vs_C	Energy	79	0.002	0.0
+HIIT_vs_C	Signal transduction/regulation	22	0.002	0.0
+HIIT_vs_C	Fiber fermentation and SCFA	35	0.002	0.0
+HIIT_vs_C	Nucleotide	85	0.002	0.0
+HIIT_vs_C	Cell envelope/structure/stress response	29	0.002	0.0
+HIIT_vs_C	Cofactor/vitamin	105	0.002	0.0
+HIIT_vs_C	Transcription/Translation/RNA processing	96	0.002	0.0
+HIIT_vs_C	Motility/adhesion	3	0.002	0.0
+HIIT_vs_C	DNA replication/repair	26	0.002	0.0
+HIIT_vs_C	Quorum sensing/biofilm/colonization	8	0.002	0.0
+HIIT_vs_C	Energy-coupled ion transport	1	0.002	0.0
+HIIT_vs_C	General transport	2	0.002	0.0
+HIIT_vs_C	all annotated	853	0.005	0.0035169988276670576
+HIIT_vs_C	Amino acid	191	0.005	0.005235602094240838
+HIIT_vs_C	Xenobiotic metabolism/AMR	24	0.005	0.0
+HIIT_vs_C	Lipid	54	0.005	0.0
+HIIT_vs_C	Carbohydrate/glycan	148	0.005	0.013513513513513514
+HIIT_vs_C	Energy	79	0.005	0.0
+HIIT_vs_C	Signal transduction/regulation	22	0.005	0.0
+HIIT_vs_C	Fiber fermentation and SCFA	35	0.005	0.0
+HIIT_vs_C	Nucleotide	85	0.005	0.0
+HIIT_vs_C	Cell envelope/structure/stress response	29	0.005	0.0
+HIIT_vs_C	Cofactor/vitamin	105	0.005	0.0
+HIIT_vs_C	Transcription/Translation/RNA processing	96	0.005	0.0
+HIIT_vs_C	Motility/adhesion	3	0.005	0.0
+HIIT_vs_C	DNA replication/repair	26	0.005	0.0
+HIIT_vs_C	Quorum sensing/biofilm/colonization	8	0.005	0.0
+HIIT_vs_C	Energy-coupled ion transport	1	0.005	0.0
+HIIT_vs_C	General transport	2	0.005	0.0
+HIIT_vs_C	all annotated	853	0.01	0.005861664712778429
+HIIT_vs_C	Amino acid	191	0.01	0.010471204188481676
+HIIT_vs_C	Xenobiotic metabolism/AMR	24	0.01	0.0
+HIIT_vs_C	Lipid	54	0.01	0.0
+HIIT_vs_C	Carbohydrate/glycan	148	0.01	0.013513513513513514
+HIIT_vs_C	Energy	79	0.01	0.012658227848101266
+HIIT_vs_C	Signal transduction/regulation	22	0.01	0.0
+HIIT_vs_C	Fiber fermentation and SCFA	35	0.01	0.0
+HIIT_vs_C	Nucleotide	85	0.01	0.0
+HIIT_vs_C	Cell envelope/structure/stress response	29	0.01	0.0
+HIIT_vs_C	Cofactor/vitamin	105	0.01	0.0
+HIIT_vs_C	Transcription/Translation/RNA processing	96	0.01	0.0
+HIIT_vs_C	Motility/adhesion	3	0.01	0.0
+HIIT_vs_C	DNA replication/repair	26	0.01	0.0
+HIIT_vs_C	Quorum sensing/biofilm/colonization	8	0.01	0.0
+HIIT_vs_C	Energy-coupled ion transport	1	0.01	0.0
+HIIT_vs_C	General transport	2	0.01	0.0
+HIIT_vs_C	all annotated	853	0.02	0.01406799531066823
+HIIT_vs_C	Amino acid	191	0.02	0.020942408376963352
+HIIT_vs_C	Xenobiotic metabolism/AMR	24	0.02	0.0
+HIIT_vs_C	Lipid	54	0.02	0.018518518518518517
+HIIT_vs_C	Carbohydrate/glycan	148	0.02	0.033783783783783786
+HIIT_vs_C	Energy	79	0.02	0.012658227848101266
+HIIT_vs_C	Signal transduction/regulation	22	0.02	0.0
+HIIT_vs_C	Fiber fermentation and SCFA	35	0.02	0.0
+HIIT_vs_C	Nucleotide	85	0.02	0.011764705882352941
+HIIT_vs_C	Cell envelope/structure/stress response	29	0.02	0.0
+HIIT_vs_C	Cofactor/vitamin	105	0.02	0.0
+HIIT_vs_C	Transcription/Translation/RNA processing	96	0.02	0.010416666666666666
+HIIT_vs_C	Motility/adhesion	3	0.02	0.0
+HIIT_vs_C	DNA replication/repair	26	0.02	0.0
+HIIT_vs_C	Quorum sensing/biofilm/colonization	8	0.02	0.0
+HIIT_vs_C	Energy-coupled ion transport	1	0.02	0.0
+HIIT_vs_C	General transport	2	0.02	0.0
+HIIT_vs_C	all annotated	853	0.05	0.05275498241500586
+HIIT_vs_C	Amino acid	191	0.05	0.05235602094240838
+HIIT_vs_C	Xenobiotic metabolism/AMR	24	0.05	0.041666666666666664
+HIIT_vs_C	Lipid	54	0.05	0.018518518518518517
+HIIT_vs_C	Carbohydrate/glycan	148	0.05	0.10810810810810811
+HIIT_vs_C	Energy	79	0.05	0.05063291139240506
+HIIT_vs_C	Signal transduction/regulation	22	0.05	0.09090909090909091
+HIIT_vs_C	Fiber fermentation and SCFA	35	0.05	0.0
+HIIT_vs_C	Nucleotide	85	0.05	0.047058823529411764
+HIIT_vs_C	Cell envelope/structure/stress response	29	0.05	0.0
+HIIT_vs_C	Cofactor/vitamin	105	0.05	0.0380952380952381
+HIIT_vs_C	Transcription/Translation/RNA processing	96	0.05	0.0625
+HIIT_vs_C	Motility/adhesion	3	0.05	0.0
+HIIT_vs_C	DNA replication/repair	26	0.05	0.0
+HIIT_vs_C	Quorum sensing/biofilm/colonization	8	0.05	0.0
+HIIT_vs_C	Energy-coupled ion transport	1	0.05	0.0
+HIIT_vs_C	General transport	2	0.05	0.0
+HIIT_vs_C	all annotated	853	0.1	0.11840562719812427
+HIIT_vs_C	Amino acid	191	0.1	0.12041884816753927
+HIIT_vs_C	Xenobiotic metabolism/AMR	24	0.1	0.125
+HIIT_vs_C	Lipid	54	0.1	0.1111111111111111
+HIIT_vs_C	Carbohydrate/glycan	148	0.1	0.22297297297297297
+HIIT_vs_C	Energy	79	0.1	0.12658227848101267
+HIIT_vs_C	Signal transduction/regulation	22	0.1	0.13636363636363635
+HIIT_vs_C	Fiber fermentation and SCFA	35	0.1	0.0
+HIIT_vs_C	Nucleotide	85	0.1	0.09411764705882353
+HIIT_vs_C	Cell envelope/structure/stress response	29	0.1	0.0
+HIIT_vs_C	Cofactor/vitamin	105	0.1	0.08571428571428572
+HIIT_vs_C	Transcription/Translation/RNA processing	96	0.1	0.09375
+HIIT_vs_C	Motility/adhesion	3	0.1	0.0
+HIIT_vs_C	DNA replication/repair	26	0.1	0.07692307692307693
+HIIT_vs_C	Quorum sensing/biofilm/colonization	8	0.1	0.0
+HIIT_vs_C	Energy-coupled ion transport	1	0.1	0.0
+HIIT_vs_C	General transport	2	0.1	0.0
+HIIT_vs_C	all annotated	853	0.2	0.205158264947245
+HIIT_vs_C	Amino acid	191	0.2	0.2094240837696335
+HIIT_vs_C	Xenobiotic metabolism/AMR	24	0.2	0.3333333333333333
+HIIT_vs_C	Lipid	54	0.2	0.2222222222222222
+HIIT_vs_C	Carbohydrate/glycan	148	0.2	0.34459459459459457
+HIIT_vs_C	Energy	79	0.2	0.189873417721519
+HIIT_vs_C	Signal transduction/regulation	22	0.2	0.18181818181818182
+HIIT_vs_C	Fiber fermentation and SCFA	35	0.2	0.05714285714285714
+HIIT_vs_C	Nucleotide	85	0.2	0.15294117647058825
+HIIT_vs_C	Cell envelope/structure/stress response	29	0.2	0.034482758620689655
+HIIT_vs_C	Cofactor/vitamin	105	0.2	0.19047619047619047
+HIIT_vs_C	Transcription/Translation/RNA processing	96	0.2	0.13541666666666666
+HIIT_vs_C	Motility/adhesion	3	0.2	0.0
+HIIT_vs_C	DNA replication/repair	26	0.2	0.19230769230769232
+HIIT_vs_C	Quorum sensing/biofilm/colonization	8	0.2	0.125
+HIIT_vs_C	Energy-coupled ion transport	1	0.2	0.0
+HIIT_vs_C	General transport	2	0.2	0.0
+HIIT_vs_C	all annotated	853	0.3	0.2790152403282532
+HIIT_vs_C	Amino acid	191	0.3	0.2513089005235602
+HIIT_vs_C	Xenobiotic metabolism/AMR	24	0.3	0.4166666666666667
+HIIT_vs_C	Lipid	54	0.3	0.3148148148148148
+HIIT_vs_C	Carbohydrate/glycan	148	0.3	0.39864864864864863
+HIIT_vs_C	Energy	79	0.3	0.24050632911392406
+HIIT_vs_C	Signal transduction/regulation	22	0.3	0.22727272727272727
+HIIT_vs_C	Fiber fermentation and SCFA	35	0.3	0.14285714285714285
+HIIT_vs_C	Nucleotide	85	0.3	0.25882352941176473
+HIIT_vs_C	Cell envelope/structure/stress response	29	0.3	0.10344827586206896
+HIIT_vs_C	Cofactor/vitamin	105	0.3	0.3238095238095238
+HIIT_vs_C	Transcription/Translation/RNA processing	96	0.3	0.21875
+HIIT_vs_C	Motility/adhesion	3	0.3	0.0
+HIIT_vs_C	DNA replication/repair	26	0.3	0.23076923076923078
+HIIT_vs_C	Quorum sensing/biofilm/colonization	8	0.3	0.125
+HIIT_vs_C	Energy-coupled ion transport	1	0.3	0.0
+HIIT_vs_C	General transport	2	0.3	0.0
+HIIT_vs_C	all annotated	853	0.5	0.5029308323563892
+HIIT_vs_C	Amino acid	191	0.5	0.450261780104712
+HIIT_vs_C	Xenobiotic metabolism/AMR	24	0.5	0.5833333333333334
+HIIT_vs_C	Lipid	54	0.5	0.5
+HIIT_vs_C	Carbohydrate/glycan	148	0.5	0.5608108108108109
+HIIT_vs_C	Energy	79	0.5	0.43037974683544306
+HIIT_vs_C	Signal transduction/regulation	22	0.5	0.45454545454545453
+HIIT_vs_C	Fiber fermentation and SCFA	35	0.5	0.2857142857142857
+HIIT_vs_C	Nucleotide	85	0.5	0.5294117647058824
+HIIT_vs_C	Cell envelope/structure/stress response	29	0.5	0.4827586206896552
+HIIT_vs_C	Cofactor/vitamin	105	0.5	0.5333333333333333
+HIIT_vs_C	Transcription/Translation/RNA processing	96	0.5	0.5208333333333334
+HIIT_vs_C	Motility/adhesion	3	0.5	0.0
+HIIT_vs_C	DNA replication/repair	26	0.5	0.6153846153846154
+HIIT_vs_C	Quorum sensing/biofilm/colonization	8	0.5	0.75
+HIIT_vs_C	Energy-coupled ion transport	1	0.5	0.0
+HIIT_vs_C	General transport	2	0.5	0.5
+HIIT_vs_C	all annotated	853	0.75	0.7338804220398594
+HIIT_vs_C	Amino acid	191	0.75	0.7172774869109948
+HIIT_vs_C	Xenobiotic metabolism/AMR	24	0.75	0.875
+HIIT_vs_C	Lipid	54	0.75	0.8518518518518519
+HIIT_vs_C	Carbohydrate/glycan	148	0.75	0.75
+HIIT_vs_C	Energy	79	0.75	0.6835443037974683
+HIIT_vs_C	Signal transduction/regulation	22	0.75	0.5909090909090909
+HIIT_vs_C	Fiber fermentation and SCFA	35	0.75	0.5428571428571428
+HIIT_vs_C	Nucleotide	85	0.75	0.6941176470588235
+HIIT_vs_C	Cell envelope/structure/stress response	29	0.75	0.8620689655172413
+HIIT_vs_C	Cofactor/vitamin	105	0.75	0.7238095238095238
+HIIT_vs_C	Transcription/Translation/RNA processing	96	0.75	0.7708333333333334
+HIIT_vs_C	Motility/adhesion	3	0.75	0.3333333333333333
+HIIT_vs_C	DNA replication/repair	26	0.75	0.7692307692307693
+HIIT_vs_C	Quorum sensing/biofilm/colonization	8	0.75	0.875
+HIIT_vs_C	Energy-coupled ion transport	1	0.75	0.0
+HIIT_vs_C	General transport	2	0.75	0.5
+HIIT_vs_C	all annotated	853	1.0	1.0
+HIIT_vs_C	Amino acid	191	1.0	1.0
+HIIT_vs_C	Xenobiotic metabolism/AMR	24	1.0	1.0
+HIIT_vs_C	Lipid	54	1.0	1.0
+HIIT_vs_C	Carbohydrate/glycan	148	1.0	1.0
+HIIT_vs_C	Energy	79	1.0	1.0
+HIIT_vs_C	Signal transduction/regulation	22	1.0	1.0
+HIIT_vs_C	Fiber fermentation and SCFA	35	1.0	1.0
+HIIT_vs_C	Nucleotide	85	1.0	1.0
+HIIT_vs_C	Cell envelope/structure/stress response	29	1.0	1.0
+HIIT_vs_C	Cofactor/vitamin	105	1.0	1.0
+HIIT_vs_C	Transcription/Translation/RNA processing	96	1.0	1.0
+HIIT_vs_C	Motility/adhesion	3	1.0	1.0
+HIIT_vs_C	DNA replication/repair	26	1.0	1.0
+HIIT_vs_C	Quorum sensing/biofilm/colonization	8	1.0	1.0
+HIIT_vs_C	Energy-coupled ion transport	1	1.0	1.0
+HIIT_vs_C	General transport	2	1.0	1.0
+HIIT_vs_MICT	all annotated	853	0.001	0.012895662368112544
+HIIT_vs_MICT	Amino acid	191	0.001	0.010471204188481676
+HIIT_vs_MICT	Xenobiotic metabolism/AMR	24	0.001	0.0
+HIIT_vs_MICT	Lipid	54	0.001	0.018518518518518517
+HIIT_vs_MICT	Carbohydrate/glycan	148	0.001	0.033783783783783786
+HIIT_vs_MICT	Energy	79	0.001	0.0
+HIIT_vs_MICT	Signal transduction/regulation	22	0.001	0.0
+HIIT_vs_MICT	Fiber fermentation and SCFA	35	0.001	0.05714285714285714
+HIIT_vs_MICT	Nucleotide	85	0.001	0.0
+HIIT_vs_MICT	Cell envelope/structure/stress response	29	0.001	0.0
+HIIT_vs_MICT	Cofactor/vitamin	105	0.001	0.0
+HIIT_vs_MICT	Transcription/Translation/RNA processing	96	0.001	0.020833333333333332
+HIIT_vs_MICT	Motility/adhesion	3	0.001	0.0
+HIIT_vs_MICT	DNA replication/repair	26	0.001	0.0
+HIIT_vs_MICT	Quorum sensing/biofilm/colonization	8	0.001	0.0
+HIIT_vs_MICT	Energy-coupled ion transport	1	0.001	0.0
+HIIT_vs_MICT	General transport	2	0.001	0.0
+HIIT_vs_MICT	all annotated	853	0.002	0.01992966002344666
+HIIT_vs_MICT	Amino acid	191	0.002	0.015706806282722512
+HIIT_vs_MICT	Xenobiotic metabolism/AMR	24	0.002	0.0
+HIIT_vs_MICT	Lipid	54	0.002	0.018518518518518517
+HIIT_vs_MICT	Carbohydrate/glycan	148	0.002	0.05405405405405406
+HIIT_vs_MICT	Energy	79	0.002	0.012658227848101266
+HIIT_vs_MICT	Signal transduction/regulation	22	0.002	0.0
+HIIT_vs_MICT	Fiber fermentation and SCFA	35	0.002	0.05714285714285714
+HIIT_vs_MICT	Nucleotide	85	0.002	0.011764705882352941
+HIIT_vs_MICT	Cell envelope/structure/stress response	29	0.002	0.0
+HIIT_vs_MICT	Cofactor/vitamin	105	0.002	0.0
+HIIT_vs_MICT	Transcription/Translation/RNA processing	96	0.002	0.020833333333333332
+HIIT_vs_MICT	Motility/adhesion	3	0.002	0.0
+HIIT_vs_MICT	DNA replication/repair	26	0.002	0.0
+HIIT_vs_MICT	Quorum sensing/biofilm/colonization	8	0.002	0.0
+HIIT_vs_MICT	Energy-coupled ion transport	1	0.002	0.0
+HIIT_vs_MICT	General transport	2	0.002	0.0
+HIIT_vs_MICT	all annotated	853	0.005	0.03985932004689332
+HIIT_vs_MICT	Amino acid	191	0.005	0.020942408376963352
+HIIT_vs_MICT	Xenobiotic metabolism/AMR	24	0.005	0.0
+HIIT_vs_MICT	Lipid	54	0.005	0.05555555555555555
+HIIT_vs_MICT	Carbohydrate/glycan	148	0.005	0.07432432432432433
+HIIT_vs_MICT	Energy	79	0.005	0.012658227848101266
+HIIT_vs_MICT	Signal transduction/regulation	22	0.005	0.0
+HIIT_vs_MICT	Fiber fermentation and SCFA	35	0.005	0.05714285714285714
+HIIT_vs_MICT	Nucleotide	85	0.005	0.03529411764705882
+HIIT_vs_MICT	Cell envelope/structure/stress response	29	0.005	0.10344827586206896
+HIIT_vs_MICT	Cofactor/vitamin	105	0.005	0.0380952380952381
+HIIT_vs_MICT	Transcription/Translation/RNA processing	96	0.005	0.03125
+HIIT_vs_MICT	Motility/adhesion	3	0.005	0.0
+HIIT_vs_MICT	DNA replication/repair	26	0.005	0.07692307692307693
+HIIT_vs_MICT	Quorum sensing/biofilm/colonization	8	0.005	0.0
+HIIT_vs_MICT	Energy-coupled ion transport	1	0.005	0.0
+HIIT_vs_MICT	General transport	2	0.005	0.0
+HIIT_vs_MICT	all annotated	853	0.01	0.07971864009378664
+HIIT_vs_MICT	Amino acid	191	0.01	0.04712041884816754
+HIIT_vs_MICT	Xenobiotic metabolism/AMR	24	0.01	0.125
+HIIT_vs_MICT	Lipid	54	0.01	0.1111111111111111
+HIIT_vs_MICT	Carbohydrate/glycan	148	0.01	0.10135135135135136
+HIIT_vs_MICT	Energy	79	0.01	0.0759493670886076
+HIIT_vs_MICT	Signal transduction/regulation	22	0.01	0.045454545454545456
+HIIT_vs_MICT	Fiber fermentation and SCFA	35	0.01	0.14285714285714285
+HIIT_vs_MICT	Nucleotide	85	0.01	0.11764705882352941
+HIIT_vs_MICT	Cell envelope/structure/stress response	29	0.01	0.20689655172413793
+HIIT_vs_MICT	Cofactor/vitamin	105	0.01	0.0761904761904762
+HIIT_vs_MICT	Transcription/Translation/RNA processing	96	0.01	0.041666666666666664
+HIIT_vs_MICT	Motility/adhesion	3	0.01	0.0
+HIIT_vs_MICT	DNA replication/repair	26	0.01	0.07692307692307693
+HIIT_vs_MICT	Quorum sensing/biofilm/colonization	8	0.01	0.0
+HIIT_vs_MICT	Energy-coupled ion transport	1	0.01	0.0
+HIIT_vs_MICT	General transport	2	0.01	0.0
+HIIT_vs_MICT	all annotated	853	0.02	0.12192262602579132
+HIIT_vs_MICT	Amino acid	191	0.02	0.06806282722513089
+HIIT_vs_MICT	Xenobiotic metabolism/AMR	24	0.02	0.25
+HIIT_vs_MICT	Lipid	54	0.02	0.18518518518518517
+HIIT_vs_MICT	Carbohydrate/glycan	148	0.02	0.16216216216216217
+HIIT_vs_MICT	Energy	79	0.02	0.17721518987341772
+HIIT_vs_MICT	Signal transduction/regulation	22	0.02	0.045454545454545456
+HIIT_vs_MICT	Fiber fermentation and SCFA	35	0.02	0.2
+HIIT_vs_MICT	Nucleotide	85	0.02	0.16470588235294117
+HIIT_vs_MICT	Cell envelope/structure/stress response	29	0.02	0.2413793103448276
+HIIT_vs_MICT	Cofactor/vitamin	105	0.02	0.09523809523809523
+HIIT_vs_MICT	Transcription/Translation/RNA processing	96	0.02	0.052083333333333336
+HIIT_vs_MICT	Motility/adhesion	3	0.02	0.0
+HIIT_vs_MICT	DNA replication/repair	26	0.02	0.11538461538461539
+HIIT_vs_MICT	Quorum sensing/biofilm/colonization	8	0.02	0.0
+HIIT_vs_MICT	Energy-coupled ion transport	1	0.02	0.0
+HIIT_vs_MICT	General transport	2	0.02	0.0
+HIIT_vs_MICT	all annotated	853	0.05	0.22860492379835873
+HIIT_vs_MICT	Amino acid	191	0.05	0.18848167539267016
+HIIT_vs_MICT	Xenobiotic metabolism/AMR	24	0.05	0.375
+HIIT_vs_MICT	Lipid	54	0.05	0.2962962962962963
+HIIT_vs_MICT	Carbohydrate/glycan	148	0.05	0.30405405405405406
+HIIT_vs_MICT	Energy	79	0.05	0.2911392405063291
+HIIT_vs_MICT	Signal transduction/regulation	22	0.05	0.09090909090909091
+HIIT_vs_MICT	Fiber fermentation and SCFA	35	0.05	0.2857142857142857
+HIIT_vs_MICT	Nucleotide	85	0.05	0.27058823529411763
+HIIT_vs_MICT	Cell envelope/structure/stress response	29	0.05	0.5172413793103449
+HIIT_vs_MICT	Cofactor/vitamin	105	0.05	0.13333333333333333
+HIIT_vs_MICT	Transcription/Translation/RNA processing	96	0.05	0.14583333333333334
+HIIT_vs_MICT	Motility/adhesion	3	0.05	0.0
+HIIT_vs_MICT	DNA replication/repair	26	0.05	0.19230769230769232
+HIIT_vs_MICT	Quorum sensing/biofilm/colonization	8	0.05	0.0
+HIIT_vs_MICT	Energy-coupled ion transport	1	0.05	0.0
+HIIT_vs_MICT	General transport	2	0.05	0.0
+HIIT_vs_MICT	all annotated	853	0.1	0.33294255568581477
+HIIT_vs_MICT	Amino acid	191	0.1	0.3036649214659686
+HIIT_vs_MICT	Xenobiotic metabolism/AMR	24	0.1	0.375
+HIIT_vs_MICT	Lipid	54	0.1	0.3888888888888889
+HIIT_vs_MICT	Carbohydrate/glycan	148	0.1	0.40540540540540543
+HIIT_vs_MICT	Energy	79	0.1	0.3670886075949367
+HIIT_vs_MICT	Signal transduction/regulation	22	0.1	0.3181818181818182
+HIIT_vs_MICT	Fiber fermentation and SCFA	35	0.1	0.4
+HIIT_vs_MICT	Nucleotide	85	0.1	0.35294117647058826
+HIIT_vs_MICT	Cell envelope/structure/stress response	29	0.1	0.5517241379310345
+HIIT_vs_MICT	Cofactor/vitamin	105	0.1	0.2857142857142857
+HIIT_vs_MICT	Transcription/Translation/RNA processing	96	0.1	0.22916666666666666
+HIIT_vs_MICT	Motility/adhesion	3	0.1	0.0
+HIIT_vs_MICT	DNA replication/repair	26	0.1	0.3076923076923077
+HIIT_vs_MICT	Quorum sensing/biofilm/colonization	8	0.1	0.125
+HIIT_vs_MICT	Energy-coupled ion transport	1	0.1	0.0
+HIIT_vs_MICT	General transport	2	0.1	0.5
+HIIT_vs_MICT	all annotated	853	0.2	0.47596717467760846
+HIIT_vs_MICT	Amino acid	191	0.2	0.46596858638743455
+HIIT_vs_MICT	Xenobiotic metabolism/AMR	24	0.2	0.5
+HIIT_vs_MICT	Lipid	54	0.2	0.48148148148148145
+HIIT_vs_MICT	Carbohydrate/glycan	148	0.2	0.5472972972972973
+HIIT_vs_MICT	Energy	79	0.2	0.5822784810126582
+HIIT_vs_MICT	Signal transduction/regulation	22	0.2	0.36363636363636365
+HIIT_vs_MICT	Fiber fermentation and SCFA	35	0.2	0.5428571428571428
+HIIT_vs_MICT	Nucleotide	85	0.2	0.49411764705882355
+HIIT_vs_MICT	Cell envelope/structure/stress response	29	0.2	0.6206896551724138
+HIIT_vs_MICT	Cofactor/vitamin	105	0.2	0.4380952380952381
+HIIT_vs_MICT	Transcription/Translation/RNA processing	96	0.2	0.34375
+HIIT_vs_MICT	Motility/adhesion	3	0.2	0.3333333333333333
+HIIT_vs_MICT	DNA replication/repair	26	0.2	0.34615384615384615
+HIIT_vs_MICT	Quorum sensing/biofilm/colonization	8	0.2	0.25
+HIIT_vs_MICT	Energy-coupled ion transport	1	0.2	0.0
+HIIT_vs_MICT	General transport	2	0.2	1.0
+HIIT_vs_MICT	all annotated	853	0.3	0.5580304806565064
+HIIT_vs_MICT	Amino acid	191	0.3	0.5549738219895288
+HIIT_vs_MICT	Xenobiotic metabolism/AMR	24	0.3	0.5833333333333334
+HIIT_vs_MICT	Lipid	54	0.3	0.5740740740740741
+HIIT_vs_MICT	Carbohydrate/glycan	148	0.3	0.6148648648648649
+HIIT_vs_MICT	Energy	79	0.3	0.6708860759493671
+HIIT_vs_MICT	Signal transduction/regulation	22	0.3	0.45454545454545453
+HIIT_vs_MICT	Fiber fermentation and SCFA	35	0.3	0.6285714285714286
+HIIT_vs_MICT	Nucleotide	85	0.3	0.611764705882353
+HIIT_vs_MICT	Cell envelope/structure/stress response	29	0.3	0.6896551724137931
+HIIT_vs_MICT	Cofactor/vitamin	105	0.3	0.4857142857142857
+HIIT_vs_MICT	Transcription/Translation/RNA processing	96	0.3	0.40625
+HIIT_vs_MICT	Motility/adhesion	3	0.3	0.3333333333333333
+HIIT_vs_MICT	DNA replication/repair	26	0.3	0.5384615384615384
+HIIT_vs_MICT	Quorum sensing/biofilm/colonization	8	0.3	0.25
+HIIT_vs_MICT	Energy-coupled ion transport	1	0.3	0.0
+HIIT_vs_MICT	General transport	2	0.3	1.0
+HIIT_vs_MICT	all annotated	853	0.5	0.7010550996483002
+HIIT_vs_MICT	Amino acid	191	0.5	0.7486910994764397
+HIIT_vs_MICT	Xenobiotic metabolism/AMR	24	0.5	0.7916666666666666
+HIIT_vs_MICT	Lipid	54	0.5	0.7592592592592593
+HIIT_vs_MICT	Carbohydrate/glycan	148	0.5	0.7297297297297297
+HIIT_vs_MICT	Energy	79	0.5	0.7848101265822784
+HIIT_vs_MICT	Signal transduction/regulation	22	0.5	0.5454545454545454
+HIIT_vs_MICT	Fiber fermentation and SCFA	35	0.5	0.6571428571428571
+HIIT_vs_MICT	Nucleotide	85	0.5	0.7529411764705882
+HIIT_vs_MICT	Cell envelope/structure/stress response	29	0.5	0.7586206896551724
+HIIT_vs_MICT	Cofactor/vitamin	105	0.5	0.6857142857142857
+HIIT_vs_MICT	Transcription/Translation/RNA processing	96	0.5	0.5208333333333334
+HIIT_vs_MICT	Motility/adhesion	3	0.5	0.6666666666666666
+HIIT_vs_MICT	DNA replication/repair	26	0.5	0.6153846153846154
+HIIT_vs_MICT	Quorum sensing/biofilm/colonization	8	0.5	0.625
+HIIT_vs_MICT	Energy-coupled ion transport	1	0.5	1.0
+HIIT_vs_MICT	General transport	2	0.5	1.0
+HIIT_vs_MICT	all annotated	853	0.75	0.8323563892145369
+HIIT_vs_MICT	Amino acid	191	0.75	0.8743455497382199
+HIIT_vs_MICT	Xenobiotic metabolism/AMR	24	0.75	0.9166666666666666
+HIIT_vs_MICT	Lipid	54	0.75	0.8703703703703703
+HIIT_vs_MICT	Carbohydrate/glycan	148	0.75	0.8783783783783784
+HIIT_vs_MICT	Energy	79	0.75	0.8987341772151899
+HIIT_vs_MICT	Signal transduction/regulation	22	0.75	0.7727272727272727
+HIIT_vs_MICT	Fiber fermentation and SCFA	35	0.75	0.8285714285714286
+HIIT_vs_MICT	Nucleotide	85	0.75	0.8352941176470589
+HIIT_vs_MICT	Cell envelope/structure/stress response	29	0.75	0.8275862068965517
+HIIT_vs_MICT	Cofactor/vitamin	105	0.75	0.8285714285714286
+HIIT_vs_MICT	Transcription/Translation/RNA processing	96	0.75	0.6770833333333334
+HIIT_vs_MICT	Motility/adhesion	3	0.75	1.0
+HIIT_vs_MICT	DNA replication/repair	26	0.75	0.7692307692307693
+HIIT_vs_MICT	Quorum sensing/biofilm/colonization	8	0.75	0.625
+HIIT_vs_MICT	Energy-coupled ion transport	1	0.75	1.0
+HIIT_vs_MICT	General transport	2	0.75	1.0
+HIIT_vs_MICT	all annotated	853	1.0	1.0
+HIIT_vs_MICT	Amino acid	191	1.0	1.0
+HIIT_vs_MICT	Xenobiotic metabolism/AMR	24	1.0	1.0
+HIIT_vs_MICT	Lipid	54	1.0	1.0
+HIIT_vs_MICT	Carbohydrate/glycan	148	1.0	1.0
+HIIT_vs_MICT	Energy	79	1.0	1.0
+HIIT_vs_MICT	Signal transduction/regulation	22	1.0	1.0
+HIIT_vs_MICT	Fiber fermentation and SCFA	35	1.0	1.0
+HIIT_vs_MICT	Nucleotide	85	1.0	1.0
+HIIT_vs_MICT	Cell envelope/structure/stress response	29	1.0	1.0
+HIIT_vs_MICT	Cofactor/vitamin	105	1.0	1.0
+HIIT_vs_MICT	Transcription/Translation/RNA processing	96	1.0	1.0
+HIIT_vs_MICT	Motility/adhesion	3	1.0	1.0
+HIIT_vs_MICT	DNA replication/repair	26	1.0	1.0
+HIIT_vs_MICT	Quorum sensing/biofilm/colonization	8	1.0	1.0
+HIIT_vs_MICT	Energy-coupled ion transport	1	1.0	1.0
+HIIT_vs_MICT	General transport	2	1.0	1.0
+three_arms	all annotated	853	0.001	0.004689331770222743
+three_arms	Amino acid	191	0.001	0.005235602094240838
+three_arms	Xenobiotic metabolism/AMR	24	0.001	0.0
+three_arms	Lipid	54	0.001	0.0
+three_arms	Carbohydrate/glycan	148	0.001	0.006756756756756757
+three_arms	Energy	79	0.001	0.0
+three_arms	Signal transduction/regulation	22	0.001	0.0
+three_arms	Fiber fermentation and SCFA	35	0.001	0.05714285714285714
+three_arms	Nucleotide	85	0.001	0.0
+three_arms	Cell envelope/structure/stress response	29	0.001	0.0
+three_arms	Cofactor/vitamin	105	0.001	0.0
+three_arms	Transcription/Translation/RNA processing	96	0.001	0.010416666666666666
+three_arms	Motility/adhesion	3	0.001	0.0
+three_arms	DNA replication/repair	26	0.001	0.0
+three_arms	Quorum sensing/biofilm/colonization	8	0.001	0.0
+three_arms	Energy-coupled ion transport	1	0.001	0.0
+three_arms	General transport	2	0.001	0.0
+three_arms	all annotated	853	0.002	0.010550996483001172
+three_arms	Amino acid	191	0.002	0.010471204188481676
+three_arms	Xenobiotic metabolism/AMR	24	0.002	0.0
+three_arms	Lipid	54	0.002	0.0
+three_arms	Carbohydrate/glycan	148	0.002	0.02702702702702703
+three_arms	Energy	79	0.002	0.012658227848101266
+three_arms	Signal transduction/regulation	22	0.002	0.0
+three_arms	Fiber fermentation and SCFA	35	0.002	0.05714285714285714
+three_arms	Nucleotide	85	0.002	0.0
+three_arms	Cell envelope/structure/stress response	29	0.002	0.0
+three_arms	Cofactor/vitamin	105	0.002	0.0
+three_arms	Transcription/Translation/RNA processing	96	0.002	0.010416666666666666
+three_arms	Motility/adhesion	3	0.002	0.0
+three_arms	DNA replication/repair	26	0.002	0.0
+three_arms	Quorum sensing/biofilm/colonization	8	0.002	0.0
+three_arms	Energy-coupled ion transport	1	0.002	0.0
+three_arms	General transport	2	0.002	0.0
+three_arms	all annotated	853	0.005	0.022274325908558032
+three_arms	Amino acid	191	0.005	0.02617801047120419
+three_arms	Xenobiotic metabolism/AMR	24	0.005	0.0
+three_arms	Lipid	54	0.005	0.037037037037037035
+three_arms	Carbohydrate/glycan	148	0.005	0.033783783783783786
+three_arms	Energy	79	0.005	0.012658227848101266
+three_arms	Signal transduction/regulation	22	0.005	0.0
+three_arms	Fiber fermentation and SCFA	35	0.005	0.05714285714285714
+three_arms	Nucleotide	85	0.005	0.011764705882352941
+three_arms	Cell envelope/structure/stress response	29	0.005	0.0
+three_arms	Cofactor/vitamin	105	0.005	0.01904761904761905
+three_arms	Transcription/Translation/RNA processing	96	0.005	0.020833333333333332
+three_arms	Motility/adhesion	3	0.005	0.0
+three_arms	DNA replication/repair	26	0.005	0.0
+three_arms	Quorum sensing/biofilm/colonization	8	0.005	0.0
+three_arms	Energy-coupled ion transport	1	0.005	0.0
+three_arms	General transport	2	0.005	0.0
+three_arms	all annotated	853	0.01	0.04806565064478312
+three_arms	Amino acid	191	0.01	0.03664921465968586
+three_arms	Xenobiotic metabolism/AMR	24	0.01	0.0
+three_arms	Lipid	54	0.01	0.05555555555555555
+three_arms	Carbohydrate/glycan	148	0.01	0.0945945945945946
+three_arms	Energy	79	0.01	0.0379746835443038
+three_arms	Signal transduction/regulation	22	0.01	0.0
+three_arms	Fiber fermentation and SCFA	35	0.01	0.11428571428571428
+three_arms	Nucleotide	85	0.01	0.047058823529411764
+three_arms	Cell envelope/structure/stress response	29	0.01	0.10344827586206896
+three_arms	Cofactor/vitamin	105	0.01	0.02857142857142857
+three_arms	Transcription/Translation/RNA processing	96	0.01	0.03125
+three_arms	Motility/adhesion	3	0.01	0.0
+three_arms	DNA replication/repair	26	0.01	0.07692307692307693
+three_arms	Quorum sensing/biofilm/colonization	8	0.01	0.0
+three_arms	Energy-coupled ion transport	1	0.01	0.0
+three_arms	General transport	2	0.01	0.0
+three_arms	all annotated	853	0.02	0.07620164126611957
+three_arms	Amino acid	191	0.02	0.04712041884816754
+three_arms	Xenobiotic metabolism/AMR	24	0.02	0.125
+three_arms	Lipid	54	0.02	0.1111111111111111
+three_arms	Carbohydrate/glycan	148	0.02	0.12162162162162163
+three_arms	Energy	79	0.02	0.08860759493670886
+three_arms	Signal transduction/regulation	22	0.02	0.0
+three_arms	Fiber fermentation and SCFA	35	0.02	0.14285714285714285
+three_arms	Nucleotide	85	0.02	0.07058823529411765
+three_arms	Cell envelope/structure/stress response	29	0.02	0.1724137931034483
+three_arms	Cofactor/vitamin	105	0.02	0.06666666666666667
+three_arms	Transcription/Translation/RNA processing	96	0.02	0.052083333333333336
+three_arms	Motility/adhesion	3	0.02	0.0
+three_arms	DNA replication/repair	26	0.02	0.07692307692307693
+three_arms	Quorum sensing/biofilm/colonization	8	0.02	0.0
+three_arms	Energy-coupled ion transport	1	0.02	0.0
+three_arms	General transport	2	0.02	0.0
+three_arms	all annotated	853	0.05	0.17233294255568582
+three_arms	Amino acid	191	0.05	0.1256544502617801
+three_arms	Xenobiotic metabolism/AMR	24	0.05	0.25
+three_arms	Lipid	54	0.05	0.2777777777777778
+three_arms	Carbohydrate/glycan	148	0.05	0.24324324324324326
+three_arms	Energy	79	0.05	0.25316455696202533
+three_arms	Signal transduction/regulation	22	0.05	0.09090909090909091
+three_arms	Fiber fermentation and SCFA	35	0.05	0.17142857142857143
+three_arms	Nucleotide	85	0.05	0.16470588235294117
+three_arms	Cell envelope/structure/stress response	29	0.05	0.3103448275862069
+three_arms	Cofactor/vitamin	105	0.05	0.12380952380952381
+three_arms	Transcription/Translation/RNA processing	96	0.05	0.11458333333333333
+three_arms	Motility/adhesion	3	0.05	0.0
+three_arms	DNA replication/repair	26	0.05	0.15384615384615385
+three_arms	Quorum sensing/biofilm/colonization	8	0.05	0.0
+three_arms	Energy-coupled ion transport	1	0.05	0.0
+three_arms	General transport	2	0.05	0.0
+three_arms	all annotated	853	0.1	0.27667057444314186
+three_arms	Amino acid	191	0.1	0.225130890052356
+three_arms	Xenobiotic metabolism/AMR	24	0.1	0.3333333333333333
+three_arms	Lipid	54	0.1	0.37037037037037035
+three_arms	Carbohydrate/glycan	148	0.1	0.3783783783783784
+three_arms	Energy	79	0.1	0.35443037974683544
+three_arms	Signal transduction/regulation	22	0.1	0.13636363636363635
+three_arms	Fiber fermentation and SCFA	35	0.1	0.37142857142857144
+three_arms	Nucleotide	85	0.1	0.27058823529411763
+three_arms	Cell envelope/structure/stress response	29	0.1	0.5172413793103449
+three_arms	Cofactor/vitamin	105	0.1	0.2
+three_arms	Transcription/Translation/RNA processing	96	0.1	0.19791666666666666
+three_arms	Motility/adhesion	3	0.1	0.0
+three_arms	DNA replication/repair	26	0.1	0.23076923076923078
+three_arms	Quorum sensing/biofilm/colonization	8	0.1	0.125
+three_arms	Energy-coupled ion transport	1	0.1	0.0
+three_arms	General transport	2	0.1	0.5
+three_arms	all annotated	853	0.2	0.43376318874560377
+three_arms	Amino acid	191	0.2	0.418848167539267
+three_arms	Xenobiotic metabolism/AMR	24	0.2	0.4166666666666667
+three_arms	Lipid	54	0.2	0.5
+three_arms	Carbohydrate/glycan	148	0.2	0.5337837837837838
+three_arms	Energy	79	0.2	0.4810126582278481
+three_arms	Signal transduction/regulation	22	0.2	0.4090909090909091
+three_arms	Fiber fermentation and SCFA	35	0.2	0.4857142857142857
+three_arms	Nucleotide	85	0.2	0.4470588235294118
+three_arms	Cell envelope/structure/stress response	29	0.2	0.6896551724137931
+three_arms	Cofactor/vitamin	105	0.2	0.3523809523809524
+three_arms	Transcription/Translation/RNA processing	96	0.2	0.3020833333333333
+three_arms	Motility/adhesion	3	0.2	0.0
+three_arms	DNA replication/repair	26	0.2	0.34615384615384615
+three_arms	Quorum sensing/biofilm/colonization	8	0.2	0.25
+three_arms	Energy-coupled ion transport	1	0.2	0.0
+three_arms	General transport	2	0.2	0.5
+three_arms	all annotated	853	0.3	0.5357561547479485
+three_arms	Amino acid	191	0.3	0.5130890052356021
+three_arms	Xenobiotic metabolism/AMR	24	0.3	0.625
+three_arms	Lipid	54	0.3	0.5925925925925926
+three_arms	Carbohydrate/glycan	148	0.3	0.5878378378378378
+three_arms	Energy	79	0.3	0.6329113924050633
+three_arms	Signal transduction/regulation	22	0.3	0.45454545454545453
+three_arms	Fiber fermentation and SCFA	35	0.3	0.5428571428571428
+three_arms	Nucleotide	85	0.3	0.5294117647058824
+three_arms	Cell envelope/structure/stress response	29	0.3	0.6896551724137931
+three_arms	Cofactor/vitamin	105	0.3	0.5142857142857142
+three_arms	Transcription/Translation/RNA processing	96	0.3	0.3958333333333333
+three_arms	Motility/adhesion	3	0.3	0.3333333333333333
+three_arms	DNA replication/repair	26	0.3	0.46153846153846156
+three_arms	Quorum sensing/biofilm/colonization	8	0.3	0.25
+three_arms	Energy-coupled ion transport	1	0.3	0.0
+three_arms	General transport	2	0.3	1.0
+three_arms	all annotated	853	0.5	0.6951934349355217
+three_arms	Amino acid	191	0.5	0.6910994764397905
+three_arms	Xenobiotic metabolism/AMR	24	0.5	0.75
+three_arms	Lipid	54	0.5	0.7222222222222222
+three_arms	Carbohydrate/glycan	148	0.5	0.75
+three_arms	Energy	79	0.5	0.7721518987341772
+three_arms	Signal transduction/regulation	22	0.5	0.6363636363636364
+three_arms	Fiber fermentation and SCFA	35	0.5	0.7142857142857143
+three_arms	Nucleotide	85	0.5	0.7058823529411765
+three_arms	Cell envelope/structure/stress response	29	0.5	0.7931034482758621
+three_arms	Cofactor/vitamin	105	0.5	0.6190476190476191
+three_arms	Transcription/Translation/RNA processing	96	0.5	0.6041666666666666
+three_arms	Motility/adhesion	3	0.5	0.3333333333333333
+three_arms	DNA replication/repair	26	0.5	0.6923076923076923
+three_arms	Quorum sensing/biofilm/colonization	8	0.5	0.375
+three_arms	Energy-coupled ion transport	1	0.5	0.0
+three_arms	General transport	2	0.5	1.0
+three_arms	all annotated	853	0.75	0.8698710433763188
+three_arms	Amino acid	191	0.75	0.8534031413612565
+three_arms	Xenobiotic metabolism/AMR	24	0.75	0.8333333333333334
+three_arms	Lipid	54	0.75	0.8518518518518519
+three_arms	Carbohydrate/glycan	148	0.75	0.9121621621621622
+three_arms	Energy	79	0.75	0.8734177215189873
+three_arms	Signal transduction/regulation	22	0.75	0.8181818181818182
+three_arms	Fiber fermentation and SCFA	35	0.75	0.7714285714285715
+three_arms	Nucleotide	85	0.75	0.8941176470588236
+three_arms	Cell envelope/structure/stress response	29	0.75	0.896551724137931
+three_arms	Cofactor/vitamin	105	0.75	0.8666666666666667
+three_arms	Transcription/Translation/RNA processing	96	0.75	0.8645833333333334
+three_arms	Motility/adhesion	3	0.75	1.0
+three_arms	DNA replication/repair	26	0.75	0.8846153846153846
+three_arms	Quorum sensing/biofilm/colonization	8	0.75	1.0
+three_arms	Energy-coupled ion transport	1	0.75	1.0
+three_arms	General transport	2	0.75	1.0
+three_arms	all annotated	853	1.0	1.0
+three_arms	Amino acid	191	1.0	1.0
+three_arms	Xenobiotic metabolism/AMR	24	1.0	1.0
+three_arms	Lipid	54	1.0	1.0
+three_arms	Carbohydrate/glycan	148	1.0	1.0
+three_arms	Energy	79	1.0	1.0
+three_arms	Signal transduction/regulation	22	1.0	1.0
+three_arms	Fiber fermentation and SCFA	35	1.0	1.0
+three_arms	Nucleotide	85	1.0	1.0
+three_arms	Cell envelope/structure/stress response	29	1.0	1.0
+three_arms	Cofactor/vitamin	105	1.0	1.0
+three_arms	Transcription/Translation/RNA processing	96	1.0	1.0
+three_arms	Motility/adhesion	3	1.0	1.0
+three_arms	DNA replication/repair	26	1.0	1.0
+three_arms	Quorum sensing/biofilm/colonization	8	1.0	1.0
+three_arms	Energy-coupled ion transport	1	1.0	1.0
+three_arms	General transport	2	1.0	1.0

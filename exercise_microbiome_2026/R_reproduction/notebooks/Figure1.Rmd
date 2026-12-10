@@ -1,0 +1,145 @@
+---
+title: "Figure 1 and Table 1: clinical response to 12 weeks of exercise"
+subtitle: "R reproduction edition, stage 1"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    df_print: paged
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE, dpi = 200)
+# This notebook only loads results. Run run_stage1.R once before knitting.
+source("../scripts/00_setup.R", local = knitr::knit_global())
+SAVE_PANELS <- FALSE
+source("../scripts/02b_figure1_panels.R", local = knitr::knit_global())   # loads output/_clinical.rds as C2 and defines the draw_* functions
+```
+
+## What this notebook shows
+
+Forty-three women completed the trial (control 15, MICT 15, HIIT 13). Seventy-eight clinical
+variables were measured at baseline and at week 12. The computations are in two scripts:
+
+| Script | What it does |
+|---|---|
+| `scripts/01_import.R` | reads `04_input/`, builds abundance tables and the before / after clinical matrices |
+| `scripts/02_clinical.R` | ANCOVA, paired tests, Table 1, trajectories, composite indices |
+
+The paper reports the numbers of the Python pipeline. `logs/stage1_check.txt` lists how closely
+the R tables agree with them.
+
+```{r check, echo=FALSE, comment=""}
+f <- file.path(LOG_DIR, "stage1_check.txt")
+if (file.exists(f)) cat(readLines(f, encoding = "UTF-8"), sep = "\n") else cat("stage1_check.txt not found; run run_stage1.R")
+```
+
+## Table 1. Baseline characteristics
+
+Mean and SD per arm. *P* from the Kruskal-Wallis test across the three arms.
+
+```{r table1}
+T1 <- C2$T1; T1$P <- signif(T1$P, 2)
+knitr::kable(T1, align = "lrrrr")
+```
+
+## Statistical model used for every clinical variable
+
+Each variable was analysed with a baseline-adjusted linear model (ANCOVA):
+
+`week 12 value ~ baseline value + group`
+
+The three-group model gives MICT vs control, HIIT vs control and HIIT vs MICT. A second model
+with the two exercise arms pooled gives exercise vs control. Within each arm the change from
+baseline was tested with the paired Wilcoxon signed-rank test. *P* values were adjusted across
+variables with the Benjamini-Hochberg method, separately for each contrast.
+
+```{r ancova-example}
+# the function is defined in scripts/00_setup.R; body weight as an example
+ancova_contrasts(C2$after$Weight, C2$before$Weight, C2$grp)
+```
+
+Number of variables with FDR *q* < 0.05 in each contrast:
+
+```{r nsig}
+CL <- C2$CL
+sapply(c(Exercise_vs_control = "q_Ex_vs_C", MICT_vs_control = "q_MICT_vs_C",
+         HIIT_vs_control = "q_HIIT_vs_C", HIIT_vs_MICT = "q_HIIT_vs_MICT"),
+       function(k) sum(CL[[k]] < 0.05, na.rm = TRUE))
+```
+
+The variables with the strongest exercise effect:
+
+```{r top}
+top <- CL[order(CL$P_Ex_vs_C), c("Label", "Domain", "est_Ex_vs_C", "lo_Ex_vs_C", "hi_Ex_vs_C", "P_Ex_vs_C", "q_Ex_vs_C")]
+top[, 3:7] <- signif(top[, 3:7], 3)
+utils::head(top, 15)
+```
+
+## Figure 1B. Body weight before and after
+
+Boxes show the distribution at baseline (open) and week 12 (filled); lines join the two
+measurements of each participant. The *P* above each arm is the paired Wilcoxon test.
+
+```{r fig1b, fig.width=70/25.4, fig.height=48/25.4}
+draw_paired_box("Weight", "Body weight (kg)")
+```
+
+## Figure 1C. Clinical trajectories
+
+All 86 clinical profiles (43 participants, two visits) were placed in one ordination: Gower
+distance on the 78 variables, then principal coordinate analysis. Each arrow is one participant,
+drawn from a common origin, and points from her baseline to her week-12 position. Bold arrows
+are group means. The test is a PERMANOVA (9,999 permutations) on the 78 standardized changes;
+the angle between the group-mean arrows is given in brackets.
+
+```{r fig1c, fig.width=95/25.4, fig.height=62/25.4}
+draw_trajectory()
+```
+
+```{r trajtests}
+TR <- C2$TR; TR[, 2:3] <- signif(TR[, 2:3], 3); TR
+```
+
+The sign of a principal coordinate is arbitrary, so the R panel can be flipped relative to the
+Python panel. Angles and test results are not affected.
+
+## Figure 1D. Composite indices
+
+Seven indices were defined before the analysis. Each is the mean of its baseline-standardized
+components, signed so that a positive change means improvement.
+
+```{r indexdef, echo=FALSE}
+knitr::kable(data.frame(Index = names(C2$INDEX),
+  Components = sapply(C2$INDEX, function(cp) paste(sprintf("%s (%s)", names(cp), ifelse(cp > 0, "+", "-")), collapse = ", ")),
+  row.names = NULL))
+```
+
+The radar shows the mean change of each index per arm. The dashed circle is zero change;
+points outside it improved.
+
+```{r fig1d, fig.width=90/25.4, fig.height=90/25.4}
+draw_indices_radar()
+```
+
+```{r indextests}
+IX <- C2$IX[, c("Index", "est_Ex_vs_C", "lo_Ex_vs_C", "hi_Ex_vs_C", "P_Ex_vs_C", "P_MICT_vs_C", "P_HIIT_vs_C", "P_HIIT_vs_MICT")]
+IX[, -1] <- signif(IX[, -1], 3); IX
+```
+
+## Supplementary. All 78 clinical variables
+
+Baseline-adjusted difference from control in baseline-SD units with 95% confidence interval.
+Filled symbols have FDR *q* < 0.05.
+
+```{r forest, fig.width=90/25.4, fig.height=230/25.4}
+draw_forest()
+```
+
+## Files
+
+Tables are in `R_reproduction/output/`, panels in `R_reproduction/panels/`.
+
+```{r session, echo=FALSE, comment=""}
+sessionInfo()
+```

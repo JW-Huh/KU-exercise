@@ -1,0 +1,14 @@
+# Python 3.12 (analysis run with CPython 3.12.10, Windows 11).
+# Versions are those installed in the interpreter that produced the result tables (pip list, 2026-11-19).
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.1.0
+matplotlib==3.11.2
+networkx==3.7
+scikit-learn==1.9.1
+# Leiden modules of the group-wise networks (p105 only)
+python-igraph==1.0.0
+leidenalg==0.12.0
+# supplementary workbooks (p55, p82: openpyxl; p100: xlsxwriter)
+openpyxl==3.1.5
+xlsxwriter==3.3.1

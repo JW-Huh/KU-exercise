@@ -1,0 +1,119 @@
+---
+title: "Figure 3: co-abundance clusters and co-change of prevalent species"
+subtitle: "R reproduction edition, stage 3"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    df_print: paged
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE, dpi = 200)
+# This notebook only loads results. Run run_stage3.R once before knitting.
+source("../scripts/00_setup.R", local = knitr::knit_global())
+SAVE_PANELS <- FALSE
+source("../scripts/12_figure3_panels.R", local = knitr::knit_global())
+```
+
+## What this notebook shows
+
+| Script | What it does | Panel |
+|---|---|---|
+| `scripts/08_taxa_da.R` | change of every taxon: paired tests and ANCOVA contrasts | side tiles of 3A, Table S4 |
+| `scripts/09_sparcc_clusters.R` | SparCC correlations of prevalent species, Ward clustering | 3A (below the diagonal), S1 |
+| `scripts/10_cochange.R` | correlation of within-person changes, block permutation tests | 3A (above the diagonal) |
+| `scripts/11_cluster_scores.R` | literature taxon sets in each cluster, cluster scores and tests | 3B, 3C |
+
+Agreement of the R tables with the Python tables used in the paper:
+
+```{r check, echo=FALSE, comment=""}
+f <- file.path(LOG_DIR, "stage3_check.txt")
+if (file.exists(f)) cat(readLines(f, encoding = "UTF-8"), sep = "\n") else cat("stage3_check.txt not found; run run_stage3.R")
+```
+
+## Two questions, two correlation matrices
+
+**Co-occurrence** asks which species tend to be abundant in the same samples. It is estimated
+across the 86 samples with SparCC, which corrects for the fact that relative abundances sum to one.
+
+**Co-change** asks which species move together within a woman over the 12 weeks. It is the
+Spearman correlation of the CLR changes (week 12 minus baseline) across the 43 women.
+
+The species analysed are the prevalent ones: present in at least half of the samples with a mean
+relative abundance of at least 0.1%.
+
+```{r nspecies}
+length(CLU$taxa)
+```
+
+SparCC averages over random draws. By default the matrix of the paper is read and used; the
+script also computes the matrix in R, and their agreement is printed in `logs/stage3_log.txt`.
+
+## Clusters
+
+Species were grouped by Ward clustering of the SparCC correlations. The number of clusters was
+chosen by the mean silhouette width.
+
+```{r clusters}
+table(CLU$labels)
+CLU$silhouette
+```
+
+## Figure 3A. Co-occurrence and co-change
+
+Below the diagonal: SparCC correlation across samples. Above the diagonal: correlation of
+within-person changes. Boxes mark the clusters. Side tiles give the cluster, the reported
+short-chain fatty acid product of the genus, and the baseline-adjusted difference between
+exercisers and controls (green, higher with exercise; red, lower; filled circle *P* < 0.01,
+open circle *P* < 0.05, asterisk *P* < 0.1).
+
+```{r fig3a, fig.width=180/25.4, fig.height=150/25.4}
+draw_mirror()
+```
+
+Mean co-change within and between clusters, with the range expected when cluster labels are
+shuffled (5,000 permutations):
+
+```{r blocks}
+b <- CO$BT; b[, 3:ncol(b)] <- signif(b[, 3:ncol(b)], 3); b
+```
+
+## Figure 3B. What the clusters contain
+
+Genus lists from the literature were mapped to the member species of each cluster. A species
+belongs to a set when its genus does.
+
+```{r fig3b, fig.width=100/25.4, fig.height=62/25.4}
+draw_membership()
+```
+
+## Figure 3C. Cluster scores at week 12
+
+The cluster score of a sample is the mean robust CLR of the member species. *P* values in the
+panel are Mann-Whitney tests between arms at week 12.
+
+```{r fig3c, fig.width=130/25.4, fig.height=62/25.4}
+draw_cluster_scores()
+```
+
+The baseline-adjusted ANCOVA contrasts, in baseline-SD units, are the estimates quoted in the text:
+
+```{r ancova}
+x <- CSC$CT[CSC$CT$score == CSC$MAIN_SCORE, c("cluster", "n_taxa", "estSD_MICT_vs_C", "P_MICT_vs_C", "estSD_HIIT_vs_C", "P_HIIT_vs_C", "estSD_HIIT_vs_MICT", "P_HIIT_vs_MICT")]
+x[, 3:8] <- signif(x[, 3:8], 3); x
+```
+
+## Supplementary Figure S1. Dendrogram
+
+```{r figs1, fig.width=120/25.4, fig.height=170/25.4}
+draw_dendrogram()
+```
+
+## Files
+
+Tables are in `R_reproduction/output/`, panels in `R_reproduction/panels/`.
+
+```{r session, echo=FALSE, comment=""}
+sessionInfo()
+```

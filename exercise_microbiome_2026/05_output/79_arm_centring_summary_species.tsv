@@ -1,0 +1,2 @@
+level	theta	n_exercisers	lambda_orig	lambda_centred	arm_diff_P_lt_0_05	n_columns	expected_by_chance	edges_orig	edges_centred	shared	shared_same_sign	kept_share	jaccard	taxon_clinical_orig	taxon_clinical_centred	taxon_clinical_shared	theta_spearman_pairs_ge_0_2	n_pairs_ge_0_2	modules_orig	modules_centred	module_ARI_common_nodes	n_common_nodes	sign_consistency_centred
+species	0.47	28	0.3764132412675588	0.3764174577221221	3	114	5.7	176	178	157	149	0.8920454545454546	0.7969543147208121	58	57	50	0.8103573756251778	527	5	6	0.4663513983643	112	0.9101123595505618

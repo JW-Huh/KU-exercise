@@ -1,0 +1,34 @@
+# caches written by the scripts (pickles passed between scripts; rebuilt by run_all.sh)
+05_output/_*.pkl
+05_output/_*.log
+*.pkl
+__pycache__/
+*.pyc
+
+# figure panels are regenerated (SVG + JPG, several hundred MB for the full network tree)
+03_figure_panels/
+v9_functional_categories/0_figure6_flow/
+v9_functional_categories/1_routes_with_rationale/
+v9_functional_categories/2_ANCOVA_only/
+v9_functional_categories/3_sensitivity/
+
+# workbooks / documents written to the paper folder when EXMB_PAPER points inside the repository
+_paper/
+*.xlsx
+*.docx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+logs/
+
+# R reproduction: regenerated objects, panels and logs
+R_reproduction/output/
+R_reproduction/panels/
+R_reproduction/logs/
+R_reproduction/notebooks/*.html
+.RData
+.Rhistory

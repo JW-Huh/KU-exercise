@@ -1,0 +1,21 @@
+taxon	analysis	n_carrier	n_non	median_carrier	median_non	P	note	beta_adj	P_adj	group	P_global
+Klebsiella_724518	baseline insulin, all 43	22	21.0	6.15	7.2	0.8174302550713238	exercisers only P = 0.577				
+Klebsiella_724518	delta insulin, exercisers	12	16.0	-0.2999999999999998	1.0500000000000005	0.02024224014862354	OLS Δ ~ carrier + baseline insulin + BMI (exercisers)	-3.6016768743329233	0.0318209150348748		
+Klebsiella_724518	delta insulin, controls	10	5.0	-0.25000000000000033	-0.5	0.9024365360883044					
+Coprobacillus cateniformis	baseline insulin, all 43	10	33.0	9.4	6.2	0.3006298914374048	exercisers only P = 0.047				
+Coprobacillus cateniformis	delta insulin, exercisers	8	20.0	-4.1000000000000005	0.95	0.0019157621142533226	OLS Δ ~ carrier + baseline insulin + BMI (exercisers)	-4.7105619673259165	0.015276147212960832		
+Coprobacillus cateniformis	delta insulin, controls	2	13.0	1.7	-0.5						
+Klebsiella + Coprobacillus	delta insulin, exercisers, 4 groups	13		1.4000000000000004						Neither	0.004157365421847416
+Klebsiella + Coprobacillus	delta insulin, exercisers, 4 groups	7		-0.20000000000000018		0.0369453044375645				Klebsiella only	0.004157365421847416
+Klebsiella + Coprobacillus	delta insulin, exercisers, 4 groups	3		-2.8000000000000003		0.014285714285714285				Coprobacillus only	0.004157365421847416
+Klebsiella + Coprobacillus	delta insulin, exercisers, 4 groups	5		-5.4		0.0028011204481792717				Both	0.004157365421847416
+Klebsiella + Coprobacillus	delta insulin, exercisers, 3 groups	13		1.4000000000000004						Neither	0.002239629249116082
+Klebsiella + Coprobacillus	delta insulin, exercisers, 3 groups	10		-0.2999999999999998		0.006980869651063896				One	0.002239629249116082
+Klebsiella + Coprobacillus	delta insulin, exercisers, 3 groups	5		-5.4		0.0028011204481792717				Both	0.002239629249116082
+Klebsiella + Coprobacillus	delta insulin, exercisers, 3 groups	5				0.19764688367450167				One vs Both	
+Klebsiella + Coprobacillus	delta insulin, exercisers, 2 groups	13		1.4000000000000004						Neither	0.0009079023783299748
+Klebsiella + Coprobacillus	delta insulin, exercisers, 2 groups	15		-0.39999999999999947		0.0009079023783299748				At least one	0.0009079023783299748
+Klebsiella + Coprobacillus	trend: Δ insulin ~ number carried + baseline insulin + BMI (exercisers)	28					Spearman ρ -0.67, P 0.000	-3.428593972264011	0.0021238868164471245		
+Klebsiella + Coprobacillus	origin: Δ number detected vs Δ insulin (exercisers)	16				0.09709693753474082	Spearman ρ 0.43; lost≥1 & insulin fell 8/13				
+Klebsiella_724518	carriers-only ΔCLR vs Δ insulin (exercisers)	13				0.1591796875	C_w 0.46 (P 0.159); Δρ 0.19 (P 0.607)	0.4563473114781199			
+Coprobacillus cateniformis	carriers-only ΔCLR vs Δ insulin (exercisers)	9				0.06640625	C_w 0.68 (P 0.066); Δρ -0.01 (P 0.980)	0.6813337491331695			

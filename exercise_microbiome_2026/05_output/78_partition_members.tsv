@@ -1,0 +1,1621 @@
+network	method	node	module
+species_theta0.47_full	signed_modularity	Acetatifactor sp900066565	M1
+species_theta0.47_full	signed_modularity	Adiponectin	M1
+species_theta0.47_full	signed_modularity	Agathobacter faecis	M2
+species_theta0.47_full	signed_modularity	Agathobacter rectalis	unassigned
+species_theta0.47_full	signed_modularity	Agathobaculum butyriciproducens	M2
+species_theta0.47_full	signed_modularity	Alistipes_A_871400 putredinis	unassigned
+species_theta0.47_full	signed_modularity	Alistipes_A_871400 shahii	unassigned
+species_theta0.47_full	signed_modularity	Anaerostipes hadrus	M2
+species_theta0.47_full	signed_modularity	BMI	M3
+species_theta0.47_full	signed_modularity	Bacteroides_H caccae	M1
+species_theta0.47_full	signed_modularity	Bacteroides_H fragilis	M2
+species_theta0.47_full	signed_modularity	Bacteroides_H ovatus	M1
+species_theta0.47_full	signed_modularity	Bacteroides_H thetaiotaomicron	M1
+species_theta0.47_full	signed_modularity	Bacteroides_H uniformis	M1
+species_theta0.47_full	signed_modularity	Basophil	M2
+species_theta0.47_full	signed_modularity	Bifidobacterium longum	M3
+species_theta0.47_full	signed_modularity	Bifidobacterium pseudocatenulatum	M1
+species_theta0.47_full	signed_modularity	Bilophila wadsworthia	unassigned
+species_theta0.47_full	signed_modularity	Blautia_A_141781 faecis	M4
+species_theta0.47_full	signed_modularity	Blautia_A_141781 massiliensis	M1
+species_theta0.47_full	signed_modularity	Blautia_A_141781 obeum	M2
+species_theta0.47_full	signed_modularity	Body_fat_mass	M3
+species_theta0.47_full	signed_modularity	Body_fat_pct	M3
+species_theta0.47_full	signed_modularity	Butyricimonas faecihominis	M1
+species_theta0.47_full	signed_modularity	CAG-41 sp001941225	M2
+species_theta0.47_full	signed_modularity	CRP	M1
+species_theta0.47_full	signed_modularity	Clostridium_A leptum	M4
+species_theta0.47_full	signed_modularity	Clostridium_Q_135822 fessum	M4
+species_theta0.47_full	signed_modularity	Copromonas sp900066535	M1
+species_theta0.47_full	signed_modularity	DBP	M2
+species_theta0.47_full	signed_modularity	Dorea_A formicigenerans	M3
+species_theta0.47_full	signed_modularity	Dorea_A longicatena	M2
+species_theta0.47_full	signed_modularity	Dysosmobacter sp000403435	M2
+species_theta0.47_full	signed_modularity	Dysosmobacter welbionis	M1
+species_theta0.47_full	signed_modularity	ER4 sp000765235	M2
+species_theta0.47_full	signed_modularity	Enterocloster sp000431375	M1
+species_theta0.47_full	signed_modularity	Eosinophil	M3
+species_theta0.47_full	signed_modularity	Erythropoietin	M4
+species_theta0.47_full	signed_modularity	Evtepia gabavorous	M3
+species_theta0.47_full	signed_modularity	FFA	M2
+species_theta0.47_full	signed_modularity	FMD	M1
+species_theta0.47_full	signed_modularity	Faecalibacterium prausnitzii_C_71358	M1
+species_theta0.47_full	signed_modularity	Faecousia sp000434635	unassigned
+species_theta0.47_full	signed_modularity	Fibrinogen	unassigned
+species_theta0.47_full	signed_modularity	Fusicatenibacter saccharivorans	M2
+species_theta0.47_full	signed_modularity	Gemmiger_A_73129 qucibialis	M4
+species_theta0.47_full	signed_modularity	Glucose	M2
+species_theta0.47_full	signed_modularity	Grip_strength_R	M2
+species_theta0.47_full	signed_modularity	HDL	M4
+species_theta0.47_full	signed_modularity	Hb	M5
+species_theta0.47_full	signed_modularity	HbA1c	M4
+species_theta0.47_full	signed_modularity	Hct	M5
+species_theta0.47_full	signed_modularity	IL_6	M4
+species_theta0.47_full	signed_modularity	Insulin	M1
+species_theta0.47_full	signed_modularity	LDL	M1
+species_theta0.47_full	signed_modularity	Lachnospira eligens	M2
+species_theta0.47_full	signed_modularity	Lachnospira rogosae_A	unassigned
+species_theta0.47_full	signed_modularity	Lawsonibacter asaccharolyticus	M1
+species_theta0.47_full	signed_modularity	Leptin	M1
+species_theta0.47_full	signed_modularity	Lymphocyte	M3
+species_theta0.47_full	signed_modularity	Mediterraneibacter_A_155507 faecis	unassigned
+species_theta0.47_full	signed_modularity	Mediterraneibacter_A_155507 torques	M1
+species_theta0.47_full	signed_modularity	Monocyte	M3
+species_theta0.47_full	signed_modularity	Muscle_mass	M2
+species_theta0.47_full	signed_modularity	Odoribacter splanchnicus	M1
+species_theta0.47_full	signed_modularity	PWV_L	M2
+species_theta0.47_full	signed_modularity	PWV_R	M2
+species_theta0.47_full	signed_modularity	Parabacteroides_B_862066 distasonis	unassigned
+species_theta0.47_full	signed_modularity	Parabacteroides_B_862066 merdae	M1
+species_theta0.47_full	signed_modularity	Phascolarctobacterium_A faecium	M1
+species_theta0.47_full	signed_modularity	Phocaeicola_A_858004 plebeius	M2
+species_theta0.47_full	signed_modularity	Phocaeicola_A_858004 vulgatus	unassigned
+species_theta0.47_full	signed_modularity	Platelet	M4
+species_theta0.47_full	signed_modularity	Prevotella copri	M4
+species_theta0.47_full	signed_modularity	RBC	M5
+species_theta0.47_full	signed_modularity	Resistin	M2
+species_theta0.47_full	signed_modularity	Romboutsia_B ilealis	M3
+species_theta0.47_full	signed_modularity	Roseburia inulinivorans	M1
+species_theta0.47_full	signed_modularity	Ruminococcus_C_58660 callidus	M2
+species_theta0.47_full	signed_modularity	Ruminococcus_D bicirculans	M2
+species_theta0.47_full	signed_modularity	Ruthenibacterium lactatiformans	M1
+species_theta0.47_full	signed_modularity	SBP	M2
+species_theta0.47_full	signed_modularity	Skeletal_muscle_mass	M2
+species_theta0.47_full	signed_modularity	Streptococcus vestibularis	M4
+species_theta0.47_full	signed_modularity	Sutterella wadsworthensis_A_565869	M1
+species_theta0.47_full	signed_modularity	TC	M1
+species_theta0.47_full	signed_modularity	TG	M1
+species_theta0.47_full	signed_modularity	TNF_alpha	M4
+species_theta0.47_full	signed_modularity	UBA1417 sp003531055	M1
+species_theta0.47_full	signed_modularity	Unclassified Anaerobutyricum	M3
+species_theta0.47_full	signed_modularity	Unclassified Bacteroides_H	M1
+species_theta0.47_full	signed_modularity	Unclassified Bariatricus	M2
+species_theta0.47_full	signed_modularity	Unclassified Blautia_A_141780	M1
+species_theta0.47_full	signed_modularity	Unclassified Blautia_A_141781	M4
+species_theta0.47_full	signed_modularity	Unclassified Clostridium_T	unassigned
+species_theta0.47_full	signed_modularity	Unclassified Collinsella	M4
+species_theta0.47_full	signed_modularity	Unclassified Eisenbergiella	M2
+species_theta0.47_full	signed_modularity	Unclassified Enterocloster	M1
+species_theta0.47_full	signed_modularity	Unclassified Escherichia_710834	unassigned
+species_theta0.47_full	signed_modularity	Unclassified Eubacterium_I	M1
+species_theta0.47_full	signed_modularity	Unclassified Faecalibacterium	M1
+species_theta0.47_full	signed_modularity	Unclassified Gemmiger_A_73129	M2
+species_theta0.47_full	signed_modularity	Unclassified Intestinibacter	M3
+species_theta0.47_full	signed_modularity	Unclassified Lachnospira	M2
+species_theta0.47_full	signed_modularity	Unclassified Lachnospiraceae	M2
+species_theta0.47_full	signed_modularity	Unclassified Lawsonibacter	M1
+species_theta0.47_full	signed_modularity	Unclassified Porcincola	M2
+species_theta0.47_full	signed_modularity	Unclassified Ruminococcus_B	M1
+species_theta0.47_full	signed_modularity	VO2peak	M3
+species_theta0.47_full	signed_modularity	WBC	M4
+species_theta0.47_full	signed_modularity	Waist_circumference	M3
+species_theta0.47_full	signed_modularity	Weight	M3
+species_theta0.47_full	bsbm	Acetatifactor sp900066565	M1
+species_theta0.47_full	bsbm	Adiponectin	M1
+species_theta0.47_full	bsbm	Agathobacter faecis	M1
+species_theta0.47_full	bsbm	Agathobacter rectalis	M2
+species_theta0.47_full	bsbm	Agathobaculum butyriciproducens	M1
+species_theta0.47_full	bsbm	Alistipes_A_871400 putredinis	M1
+species_theta0.47_full	bsbm	Alistipes_A_871400 shahii	M1
+species_theta0.47_full	bsbm	Anaerostipes hadrus	M2
+species_theta0.47_full	bsbm	BMI	M1
+species_theta0.47_full	bsbm	Bacteroides_H caccae	M1
+species_theta0.47_full	bsbm	Bacteroides_H fragilis	M1
+species_theta0.47_full	bsbm	Bacteroides_H ovatus	M2
+species_theta0.47_full	bsbm	Bacteroides_H thetaiotaomicron	M2
+species_theta0.47_full	bsbm	Bacteroides_H uniformis	M2
+species_theta0.47_full	bsbm	Basophil	M2
+species_theta0.47_full	bsbm	Bifidobacterium longum	M2
+species_theta0.47_full	bsbm	Bifidobacterium pseudocatenulatum	M1
+species_theta0.47_full	bsbm	Bilophila wadsworthia	M2
+species_theta0.47_full	bsbm	Blautia_A_141781 faecis	M1
+species_theta0.47_full	bsbm	Blautia_A_141781 massiliensis	M1
+species_theta0.47_full	bsbm	Blautia_A_141781 obeum	M2
+species_theta0.47_full	bsbm	Body_fat_mass	M1
+species_theta0.47_full	bsbm	Body_fat_pct	M1
+species_theta0.47_full	bsbm	Butyricimonas faecihominis	M2
+species_theta0.47_full	bsbm	CAG-41 sp001941225	M1
+species_theta0.47_full	bsbm	CRP	M1
+species_theta0.47_full	bsbm	Clostridium_A leptum	M1
+species_theta0.47_full	bsbm	Clostridium_Q_135822 fessum	M1
+species_theta0.47_full	bsbm	Copromonas sp900066535	M1
+species_theta0.47_full	bsbm	DBP	M1
+species_theta0.47_full	bsbm	Dorea_A formicigenerans	M1
+species_theta0.47_full	bsbm	Dorea_A longicatena	M1
+species_theta0.47_full	bsbm	Dysosmobacter sp000403435	M1
+species_theta0.47_full	bsbm	Dysosmobacter welbionis	M1
+species_theta0.47_full	bsbm	ER4 sp000765235	M1
+species_theta0.47_full	bsbm	Enterocloster sp000431375	M2
+species_theta0.47_full	bsbm	Eosinophil	M1
+species_theta0.47_full	bsbm	Erythropoietin	M1
+species_theta0.47_full	bsbm	Evtepia gabavorous	M2
+species_theta0.47_full	bsbm	FFA	M1
+species_theta0.47_full	bsbm	FMD	M2
+species_theta0.47_full	bsbm	Faecalibacterium prausnitzii_C_71358	M1
+species_theta0.47_full	bsbm	Faecousia sp000434635	M2
+species_theta0.47_full	bsbm	Fibrinogen	M2
+species_theta0.47_full	bsbm	Fusicatenibacter saccharivorans	M1
+species_theta0.47_full	bsbm	Gemmiger_A_73129 qucibialis	M1
+species_theta0.47_full	bsbm	Glucose	M1
+species_theta0.47_full	bsbm	Grip_strength_R	M2
+species_theta0.47_full	bsbm	HDL	M1
+species_theta0.47_full	bsbm	Hb	M1
+species_theta0.47_full	bsbm	HbA1c	M1
+species_theta0.47_full	bsbm	Hct	M1
+species_theta0.47_full	bsbm	IL_6	M1
+species_theta0.47_full	bsbm	Insulin	M1
+species_theta0.47_full	bsbm	LDL	M1
+species_theta0.47_full	bsbm	Lachnospira eligens	M1
+species_theta0.47_full	bsbm	Lachnospira rogosae_A	M1
+species_theta0.47_full	bsbm	Lawsonibacter asaccharolyticus	M1
+species_theta0.47_full	bsbm	Leptin	M1
+species_theta0.47_full	bsbm	Lymphocyte	M1
+species_theta0.47_full	bsbm	Mediterraneibacter_A_155507 faecis	M2
+species_theta0.47_full	bsbm	Mediterraneibacter_A_155507 torques	M1
+species_theta0.47_full	bsbm	Monocyte	M1
+species_theta0.47_full	bsbm	Muscle_mass	M1
+species_theta0.47_full	bsbm	Odoribacter splanchnicus	M1
+species_theta0.47_full	bsbm	PWV_L	M2
+species_theta0.47_full	bsbm	PWV_R	M1
+species_theta0.47_full	bsbm	Parabacteroides_B_862066 distasonis	M1
+species_theta0.47_full	bsbm	Parabacteroides_B_862066 merdae	M2
+species_theta0.47_full	bsbm	Phascolarctobacterium_A faecium	M2
+species_theta0.47_full	bsbm	Phocaeicola_A_858004 plebeius	M2
+species_theta0.47_full	bsbm	Phocaeicola_A_858004 vulgatus	M2
+species_theta0.47_full	bsbm	Platelet	M1
+species_theta0.47_full	bsbm	Prevotella copri	M2
+species_theta0.47_full	bsbm	RBC	M1
+species_theta0.47_full	bsbm	Resistin	M1
+species_theta0.47_full	bsbm	Romboutsia_B ilealis	M1
+species_theta0.47_full	bsbm	Roseburia inulinivorans	M1
+species_theta0.47_full	bsbm	Ruminococcus_C_58660 callidus	M1
+species_theta0.47_full	bsbm	Ruminococcus_D bicirculans	M1
+species_theta0.47_full	bsbm	Ruthenibacterium lactatiformans	M1
+species_theta0.47_full	bsbm	SBP	M1
+species_theta0.47_full	bsbm	Skeletal_muscle_mass	M1
+species_theta0.47_full	bsbm	Streptococcus vestibularis	M1
+species_theta0.47_full	bsbm	Sutterella wadsworthensis_A_565869	M2
+species_theta0.47_full	bsbm	TC	M2
+species_theta0.47_full	bsbm	TG	M1
+species_theta0.47_full	bsbm	TNF_alpha	M2
+species_theta0.47_full	bsbm	UBA1417 sp003531055	M1
+species_theta0.47_full	bsbm	Unclassified Anaerobutyricum	M1
+species_theta0.47_full	bsbm	Unclassified Bacteroides_H	M1
+species_theta0.47_full	bsbm	Unclassified Bariatricus	M1
+species_theta0.47_full	bsbm	Unclassified Blautia_A_141780	M1
+species_theta0.47_full	bsbm	Unclassified Blautia_A_141781	M1
+species_theta0.47_full	bsbm	Unclassified Clostridium_T	M2
+species_theta0.47_full	bsbm	Unclassified Collinsella	M1
+species_theta0.47_full	bsbm	Unclassified Eisenbergiella	M1
+species_theta0.47_full	bsbm	Unclassified Enterocloster	M1
+species_theta0.47_full	bsbm	Unclassified Escherichia_710834	M2
+species_theta0.47_full	bsbm	Unclassified Eubacterium_I	M1
+species_theta0.47_full	bsbm	Unclassified Faecalibacterium	M1
+species_theta0.47_full	bsbm	Unclassified Gemmiger_A_73129	M1
+species_theta0.47_full	bsbm	Unclassified Intestinibacter	M1
+species_theta0.47_full	bsbm	Unclassified Lachnospira	M1
+species_theta0.47_full	bsbm	Unclassified Lachnospiraceae	M1
+species_theta0.47_full	bsbm	Unclassified Lawsonibacter	M1
+species_theta0.47_full	bsbm	Unclassified Porcincola	M2
+species_theta0.47_full	bsbm	Unclassified Ruminococcus_B	M2
+species_theta0.47_full	bsbm	VO2peak	M1
+species_theta0.47_full	bsbm	WBC	M1
+species_theta0.47_full	bsbm	Waist_circumference	M1
+species_theta0.47_full	bsbm	Weight	M2
+species_theta0.47_full	ssbm	Acetatifactor sp900066565	M1
+species_theta0.47_full	ssbm	Adiponectin	M1
+species_theta0.47_full	ssbm	Agathobacter faecis	M1
+species_theta0.47_full	ssbm	Agathobacter rectalis	M2
+species_theta0.47_full	ssbm	Agathobaculum butyriciproducens	M1
+species_theta0.47_full	ssbm	Alistipes_A_871400 putredinis	M1
+species_theta0.47_full	ssbm	Alistipes_A_871400 shahii	M1
+species_theta0.47_full	ssbm	Anaerostipes hadrus	M2
+species_theta0.47_full	ssbm	BMI	M1
+species_theta0.47_full	ssbm	Bacteroides_H caccae	M1
+species_theta0.47_full	ssbm	Bacteroides_H fragilis	M1
+species_theta0.47_full	ssbm	Bacteroides_H ovatus	M2
+species_theta0.47_full	ssbm	Bacteroides_H thetaiotaomicron	M2
+species_theta0.47_full	ssbm	Bacteroides_H uniformis	M2
+species_theta0.47_full	ssbm	Basophil	M2
+species_theta0.47_full	ssbm	Bifidobacterium longum	M2
+species_theta0.47_full	ssbm	Bifidobacterium pseudocatenulatum	M1
+species_theta0.47_full	ssbm	Bilophila wadsworthia	M2
+species_theta0.47_full	ssbm	Blautia_A_141781 faecis	M1
+species_theta0.47_full	ssbm	Blautia_A_141781 massiliensis	M1
+species_theta0.47_full	ssbm	Blautia_A_141781 obeum	M2
+species_theta0.47_full	ssbm	Body_fat_mass	M1
+species_theta0.47_full	ssbm	Body_fat_pct	M1
+species_theta0.47_full	ssbm	Butyricimonas faecihominis	M2
+species_theta0.47_full	ssbm	CAG-41 sp001941225	M1
+species_theta0.47_full	ssbm	CRP	M1
+species_theta0.47_full	ssbm	Clostridium_A leptum	M1
+species_theta0.47_full	ssbm	Clostridium_Q_135822 fessum	M1
+species_theta0.47_full	ssbm	Copromonas sp900066535	M1
+species_theta0.47_full	ssbm	DBP	M1
+species_theta0.47_full	ssbm	Dorea_A formicigenerans	M1
+species_theta0.47_full	ssbm	Dorea_A longicatena	M1
+species_theta0.47_full	ssbm	Dysosmobacter sp000403435	M1
+species_theta0.47_full	ssbm	Dysosmobacter welbionis	M1
+species_theta0.47_full	ssbm	ER4 sp000765235	M1
+species_theta0.47_full	ssbm	Enterocloster sp000431375	M2
+species_theta0.47_full	ssbm	Eosinophil	M1
+species_theta0.47_full	ssbm	Erythropoietin	M1
+species_theta0.47_full	ssbm	Evtepia gabavorous	M2
+species_theta0.47_full	ssbm	FFA	M1
+species_theta0.47_full	ssbm	FMD	M2
+species_theta0.47_full	ssbm	Faecalibacterium prausnitzii_C_71358	M1
+species_theta0.47_full	ssbm	Faecousia sp000434635	M2
+species_theta0.47_full	ssbm	Fibrinogen	M2
+species_theta0.47_full	ssbm	Fusicatenibacter saccharivorans	M1
+species_theta0.47_full	ssbm	Gemmiger_A_73129 qucibialis	M1
+species_theta0.47_full	ssbm	Glucose	M1
+species_theta0.47_full	ssbm	Grip_strength_R	M2
+species_theta0.47_full	ssbm	HDL	M1
+species_theta0.47_full	ssbm	Hb	M1
+species_theta0.47_full	ssbm	HbA1c	M1
+species_theta0.47_full	ssbm	Hct	M1
+species_theta0.47_full	ssbm	IL_6	M1
+species_theta0.47_full	ssbm	Insulin	M1
+species_theta0.47_full	ssbm	LDL	M1
+species_theta0.47_full	ssbm	Lachnospira eligens	M1
+species_theta0.47_full	ssbm	Lachnospira rogosae_A	M1
+species_theta0.47_full	ssbm	Lawsonibacter asaccharolyticus	M1
+species_theta0.47_full	ssbm	Leptin	M1
+species_theta0.47_full	ssbm	Lymphocyte	M1
+species_theta0.47_full	ssbm	Mediterraneibacter_A_155507 faecis	M2
+species_theta0.47_full	ssbm	Mediterraneibacter_A_155507 torques	M1
+species_theta0.47_full	ssbm	Monocyte	M1
+species_theta0.47_full	ssbm	Muscle_mass	M1
+species_theta0.47_full	ssbm	Odoribacter splanchnicus	M1
+species_theta0.47_full	ssbm	PWV_L	M2
+species_theta0.47_full	ssbm	PWV_R	M1
+species_theta0.47_full	ssbm	Parabacteroides_B_862066 distasonis	M1
+species_theta0.47_full	ssbm	Parabacteroides_B_862066 merdae	M2
+species_theta0.47_full	ssbm	Phascolarctobacterium_A faecium	M2
+species_theta0.47_full	ssbm	Phocaeicola_A_858004 plebeius	M2
+species_theta0.47_full	ssbm	Phocaeicola_A_858004 vulgatus	M2
+species_theta0.47_full	ssbm	Platelet	M1
+species_theta0.47_full	ssbm	Prevotella copri	M2
+species_theta0.47_full	ssbm	RBC	M1
+species_theta0.47_full	ssbm	Resistin	M1
+species_theta0.47_full	ssbm	Romboutsia_B ilealis	M1
+species_theta0.47_full	ssbm	Roseburia inulinivorans	M1
+species_theta0.47_full	ssbm	Ruminococcus_C_58660 callidus	M1
+species_theta0.47_full	ssbm	Ruminococcus_D bicirculans	M1
+species_theta0.47_full	ssbm	Ruthenibacterium lactatiformans	M1
+species_theta0.47_full	ssbm	SBP	M1
+species_theta0.47_full	ssbm	Skeletal_muscle_mass	M1
+species_theta0.47_full	ssbm	Streptococcus vestibularis	M1
+species_theta0.47_full	ssbm	Sutterella wadsworthensis_A_565869	M2
+species_theta0.47_full	ssbm	TC	M2
+species_theta0.47_full	ssbm	TG	M1
+species_theta0.47_full	ssbm	TNF_alpha	M2
+species_theta0.47_full	ssbm	UBA1417 sp003531055	M1
+species_theta0.47_full	ssbm	Unclassified Anaerobutyricum	M1
+species_theta0.47_full	ssbm	Unclassified Bacteroides_H	M1
+species_theta0.47_full	ssbm	Unclassified Bariatricus	M1
+species_theta0.47_full	ssbm	Unclassified Blautia_A_141780	M1
+species_theta0.47_full	ssbm	Unclassified Blautia_A_141781	M1
+species_theta0.47_full	ssbm	Unclassified Clostridium_T	M2
+species_theta0.47_full	ssbm	Unclassified Collinsella	M1
+species_theta0.47_full	ssbm	Unclassified Eisenbergiella	M1
+species_theta0.47_full	ssbm	Unclassified Enterocloster	M1
+species_theta0.47_full	ssbm	Unclassified Escherichia_710834	M2
+species_theta0.47_full	ssbm	Unclassified Eubacterium_I	M1
+species_theta0.47_full	ssbm	Unclassified Faecalibacterium	M1
+species_theta0.47_full	ssbm	Unclassified Gemmiger_A_73129	M1
+species_theta0.47_full	ssbm	Unclassified Intestinibacter	M1
+species_theta0.47_full	ssbm	Unclassified Lachnospira	M1
+species_theta0.47_full	ssbm	Unclassified Lachnospiraceae	M1
+species_theta0.47_full	ssbm	Unclassified Lawsonibacter	M1
+species_theta0.47_full	ssbm	Unclassified Porcincola	M2
+species_theta0.47_full	ssbm	Unclassified Ruminococcus_B	M2
+species_theta0.47_full	ssbm	VO2peak	M1
+species_theta0.47_full	ssbm	WBC	M1
+species_theta0.47_full	ssbm	Waist_circumference	M1
+species_theta0.47_full	ssbm	Weight	M2
+species_theta0.47_full	sbm	Acetatifactor sp900066565	M1
+species_theta0.47_full	sbm	Adiponectin	M1
+species_theta0.47_full	sbm	Agathobacter faecis	M1
+species_theta0.47_full	sbm	Agathobacter rectalis	M1
+species_theta0.47_full	sbm	Agathobaculum butyriciproducens	M1
+species_theta0.47_full	sbm	Alistipes_A_871400 putredinis	M1
+species_theta0.47_full	sbm	Alistipes_A_871400 shahii	M1
+species_theta0.47_full	sbm	Anaerostipes hadrus	M1
+species_theta0.47_full	sbm	BMI	M1
+species_theta0.47_full	sbm	Bacteroides_H caccae	M2
+species_theta0.47_full	sbm	Bacteroides_H fragilis	M1
+species_theta0.47_full	sbm	Bacteroides_H ovatus	M1
+species_theta0.47_full	sbm	Bacteroides_H thetaiotaomicron	M1
+species_theta0.47_full	sbm	Bacteroides_H uniformis	M1
+species_theta0.47_full	sbm	Basophil	M1
+species_theta0.47_full	sbm	Bifidobacterium longum	M1
+species_theta0.47_full	sbm	Bifidobacterium pseudocatenulatum	M1
+species_theta0.47_full	sbm	Bilophila wadsworthia	M1
+species_theta0.47_full	sbm	Blautia_A_141781 faecis	M1
+species_theta0.47_full	sbm	Blautia_A_141781 massiliensis	M1
+species_theta0.47_full	sbm	Blautia_A_141781 obeum	M1
+species_theta0.47_full	sbm	Body_fat_mass	M1
+species_theta0.47_full	sbm	Body_fat_pct	M1
+species_theta0.47_full	sbm	Butyricimonas faecihominis	M2
+species_theta0.47_full	sbm	CAG-41 sp001941225	M1
+species_theta0.47_full	sbm	CRP	M1
+species_theta0.47_full	sbm	Clostridium_A leptum	M1
+species_theta0.47_full	sbm	Clostridium_Q_135822 fessum	M1
+species_theta0.47_full	sbm	Copromonas sp900066535	M1
+species_theta0.47_full	sbm	DBP	M1
+species_theta0.47_full	sbm	Dorea_A formicigenerans	M1
+species_theta0.47_full	sbm	Dorea_A longicatena	M1
+species_theta0.47_full	sbm	Dysosmobacter sp000403435	M1
+species_theta0.47_full	sbm	Dysosmobacter welbionis	M2
+species_theta0.47_full	sbm	ER4 sp000765235	M1
+species_theta0.47_full	sbm	Enterocloster sp000431375	M1
+species_theta0.47_full	sbm	Eosinophil	M1
+species_theta0.47_full	sbm	Erythropoietin	M1
+species_theta0.47_full	sbm	Evtepia gabavorous	M1
+species_theta0.47_full	sbm	FFA	M1
+species_theta0.47_full	sbm	FMD	M1
+species_theta0.47_full	sbm	Faecalibacterium prausnitzii_C_71358	M2
+species_theta0.47_full	sbm	Faecousia sp000434635	M1
+species_theta0.47_full	sbm	Fibrinogen	M1
+species_theta0.47_full	sbm	Fusicatenibacter saccharivorans	M1
+species_theta0.47_full	sbm	Gemmiger_A_73129 qucibialis	M1
+species_theta0.47_full	sbm	Glucose	M2
+species_theta0.47_full	sbm	Grip_strength_R	M1
+species_theta0.47_full	sbm	HDL	M2
+species_theta0.47_full	sbm	Hb	M1
+species_theta0.47_full	sbm	HbA1c	M1
+species_theta0.47_full	sbm	Hct	M1
+species_theta0.47_full	sbm	IL_6	M1
+species_theta0.47_full	sbm	Insulin	M1
+species_theta0.47_full	sbm	LDL	M2
+species_theta0.47_full	sbm	Lachnospira eligens	M1
+species_theta0.47_full	sbm	Lachnospira rogosae_A	M1
+species_theta0.47_full	sbm	Lawsonibacter asaccharolyticus	M1
+species_theta0.47_full	sbm	Leptin	M1
+species_theta0.47_full	sbm	Lymphocyte	M1
+species_theta0.47_full	sbm	Mediterraneibacter_A_155507 faecis	M1
+species_theta0.47_full	sbm	Mediterraneibacter_A_155507 torques	M2
+species_theta0.47_full	sbm	Monocyte	M1
+species_theta0.47_full	sbm	Muscle_mass	M1
+species_theta0.47_full	sbm	Odoribacter splanchnicus	M2
+species_theta0.47_full	sbm	PWV_L	M1
+species_theta0.47_full	sbm	PWV_R	M1
+species_theta0.47_full	sbm	Parabacteroides_B_862066 distasonis	M1
+species_theta0.47_full	sbm	Parabacteroides_B_862066 merdae	M1
+species_theta0.47_full	sbm	Phascolarctobacterium_A faecium	M1
+species_theta0.47_full	sbm	Phocaeicola_A_858004 plebeius	M1
+species_theta0.47_full	sbm	Phocaeicola_A_858004 vulgatus	M1
+species_theta0.47_full	sbm	Platelet	M2
+species_theta0.47_full	sbm	Prevotella copri	M1
+species_theta0.47_full	sbm	RBC	M1
+species_theta0.47_full	sbm	Resistin	M1
+species_theta0.47_full	sbm	Romboutsia_B ilealis	M1
+species_theta0.47_full	sbm	Roseburia inulinivorans	M1
+species_theta0.47_full	sbm	Ruminococcus_C_58660 callidus	M1
+species_theta0.47_full	sbm	Ruminococcus_D bicirculans	M1
+species_theta0.47_full	sbm	Ruthenibacterium lactatiformans	M2
+species_theta0.47_full	sbm	SBP	M1
+species_theta0.47_full	sbm	Skeletal_muscle_mass	M1
+species_theta0.47_full	sbm	Streptococcus vestibularis	M1
+species_theta0.47_full	sbm	Sutterella wadsworthensis_A_565869	M1
+species_theta0.47_full	sbm	TC	M2
+species_theta0.47_full	sbm	TG	M2
+species_theta0.47_full	sbm	TNF_alpha	M2
+species_theta0.47_full	sbm	UBA1417 sp003531055	M1
+species_theta0.47_full	sbm	Unclassified Anaerobutyricum	M1
+species_theta0.47_full	sbm	Unclassified Bacteroides_H	M1
+species_theta0.47_full	sbm	Unclassified Bariatricus	M1
+species_theta0.47_full	sbm	Unclassified Blautia_A_141780	M2
+species_theta0.47_full	sbm	Unclassified Blautia_A_141781	M1
+species_theta0.47_full	sbm	Unclassified Clostridium_T	M1
+species_theta0.47_full	sbm	Unclassified Collinsella	M1
+species_theta0.47_full	sbm	Unclassified Eisenbergiella	M1
+species_theta0.47_full	sbm	Unclassified Enterocloster	M1
+species_theta0.47_full	sbm	Unclassified Escherichia_710834	M1
+species_theta0.47_full	sbm	Unclassified Eubacterium_I	M1
+species_theta0.47_full	sbm	Unclassified Faecalibacterium	M1
+species_theta0.47_full	sbm	Unclassified Gemmiger_A_73129	M1
+species_theta0.47_full	sbm	Unclassified Intestinibacter	M1
+species_theta0.47_full	sbm	Unclassified Lachnospira	M1
+species_theta0.47_full	sbm	Unclassified Lachnospiraceae	M1
+species_theta0.47_full	sbm	Unclassified Lawsonibacter	M1
+species_theta0.47_full	sbm	Unclassified Porcincola	M1
+species_theta0.47_full	sbm	Unclassified Ruminococcus_B	M1
+species_theta0.47_full	sbm	VO2peak	M1
+species_theta0.47_full	sbm	WBC	M1
+species_theta0.47_full	sbm	Waist_circumference	M1
+species_theta0.47_full	sbm	Weight	M1
+species_theta0.47_pruned	signed_modularity	Acetatifactor sp900066565	M3
+species_theta0.47_pruned	signed_modularity	Adiponectin	M3
+species_theta0.47_pruned	signed_modularity	Agathobacter faecis	M1
+species_theta0.47_pruned	signed_modularity	Agathobacter rectalis	unassigned
+species_theta0.47_pruned	signed_modularity	Agathobaculum butyriciproducens	M1
+species_theta0.47_pruned	signed_modularity	Alistipes_A_871400 putredinis	unassigned
+species_theta0.47_pruned	signed_modularity	Alistipes_A_871400 shahii	unassigned
+species_theta0.47_pruned	signed_modularity	Anaerostipes hadrus	M1
+species_theta0.47_pruned	signed_modularity	Bacteroides_H caccae	M3
+species_theta0.47_pruned	signed_modularity	Bacteroides_H fragilis	M5
+species_theta0.47_pruned	signed_modularity	Bacteroides_H ovatus	M4
+species_theta0.47_pruned	signed_modularity	Bacteroides_H thetaiotaomicron	M3
+species_theta0.47_pruned	signed_modularity	Bacteroides_H uniformis	M4
+species_theta0.47_pruned	signed_modularity	Basophil	M1
+species_theta0.47_pruned	signed_modularity	Bifidobacterium longum	M2
+species_theta0.47_pruned	signed_modularity	Bifidobacterium pseudocatenulatum	M3
+species_theta0.47_pruned	signed_modularity	Bilophila wadsworthia	unassigned
+species_theta0.47_pruned	signed_modularity	Blautia_A_141781 faecis	M2
+species_theta0.47_pruned	signed_modularity	Blautia_A_141781 massiliensis	M4
+species_theta0.47_pruned	signed_modularity	Blautia_A_141781 obeum	M1
+species_theta0.47_pruned	signed_modularity	Body_fat_pct	M1
+species_theta0.47_pruned	signed_modularity	Butyricimonas faecihominis	M3
+species_theta0.47_pruned	signed_modularity	CAG-41 sp001941225	M1
+species_theta0.47_pruned	signed_modularity	CRP	M3
+species_theta0.47_pruned	signed_modularity	Clostridium_A leptum	M2
+species_theta0.47_pruned	signed_modularity	Clostridium_Q_135822 fessum	M2
+species_theta0.47_pruned	signed_modularity	Copromonas sp900066535	M4
+species_theta0.47_pruned	signed_modularity	DBP	M1
+species_theta0.47_pruned	signed_modularity	Dorea_A formicigenerans	M2
+species_theta0.47_pruned	signed_modularity	Dorea_A longicatena	M1
+species_theta0.47_pruned	signed_modularity	Dysosmobacter sp000403435	M1
+species_theta0.47_pruned	signed_modularity	Dysosmobacter welbionis	M3
+species_theta0.47_pruned	signed_modularity	ER4 sp000765235	M1
+species_theta0.47_pruned	signed_modularity	Enterocloster sp000431375	M4
+species_theta0.47_pruned	signed_modularity	Eosinophil	M2
+species_theta0.47_pruned	signed_modularity	Evtepia gabavorous	M2
+species_theta0.47_pruned	signed_modularity	FFA	M1
+species_theta0.47_pruned	signed_modularity	FMD	M3
+species_theta0.47_pruned	signed_modularity	Faecalibacterium prausnitzii_C_71358	M4
+species_theta0.47_pruned	signed_modularity	Faecousia sp000434635	unassigned
+species_theta0.47_pruned	signed_modularity	Fibrinogen	unassigned
+species_theta0.47_pruned	signed_modularity	Fusicatenibacter saccharivorans	M1
+species_theta0.47_pruned	signed_modularity	Gemmiger_A_73129 qucibialis	M2
+species_theta0.47_pruned	signed_modularity	Grip_strength_R	M5
+species_theta0.47_pruned	signed_modularity	HDL	M2
+species_theta0.47_pruned	signed_modularity	HbA1c	M2
+species_theta0.47_pruned	signed_modularity	IL_6	M2
+species_theta0.47_pruned	signed_modularity	Insulin	M3
+species_theta0.47_pruned	signed_modularity	LDL	M4
+species_theta0.47_pruned	signed_modularity	Lachnospira eligens	M1
+species_theta0.47_pruned	signed_modularity	Lachnospira rogosae_A	unassigned
+species_theta0.47_pruned	signed_modularity	Lawsonibacter asaccharolyticus	M4
+species_theta0.47_pruned	signed_modularity	Leptin	M3
+species_theta0.47_pruned	signed_modularity	Lymphocyte	M2
+species_theta0.47_pruned	signed_modularity	Mediterraneibacter_A_155507 faecis	unassigned
+species_theta0.47_pruned	signed_modularity	Mediterraneibacter_A_155507 torques	M3
+species_theta0.47_pruned	signed_modularity	Monocyte	M2
+species_theta0.47_pruned	signed_modularity	Muscle_mass	M5
+species_theta0.47_pruned	signed_modularity	Odoribacter splanchnicus	M3
+species_theta0.47_pruned	signed_modularity	PWV_L	unassigned
+species_theta0.47_pruned	signed_modularity	Parabacteroides_B_862066 distasonis	unassigned
+species_theta0.47_pruned	signed_modularity	Parabacteroides_B_862066 merdae	M4
+species_theta0.47_pruned	signed_modularity	Phascolarctobacterium_A faecium	M3
+species_theta0.47_pruned	signed_modularity	Phocaeicola_A_858004 plebeius	M1
+species_theta0.47_pruned	signed_modularity	Phocaeicola_A_858004 vulgatus	unassigned
+species_theta0.47_pruned	signed_modularity	Platelet	M2
+species_theta0.47_pruned	signed_modularity	Prevotella copri	M2
+species_theta0.47_pruned	signed_modularity	Resistin	M1
+species_theta0.47_pruned	signed_modularity	Romboutsia_B ilealis	M2
+species_theta0.47_pruned	signed_modularity	Roseburia inulinivorans	M3
+species_theta0.47_pruned	signed_modularity	Ruminococcus_C_58660 callidus	M1
+species_theta0.47_pruned	signed_modularity	Ruminococcus_D bicirculans	M1
+species_theta0.47_pruned	signed_modularity	Ruthenibacterium lactatiformans	M3
+species_theta0.47_pruned	signed_modularity	Streptococcus vestibularis	M2
+species_theta0.47_pruned	signed_modularity	Sutterella wadsworthensis_A_565869	M3
+species_theta0.47_pruned	signed_modularity	TC	M4
+species_theta0.47_pruned	signed_modularity	TG	M3
+species_theta0.47_pruned	signed_modularity	TNF_alpha	M2
+species_theta0.47_pruned	signed_modularity	UBA1417 sp003531055	M3
+species_theta0.47_pruned	signed_modularity	Unclassified Anaerobutyricum	M2
+species_theta0.47_pruned	signed_modularity	Unclassified Bacteroides_H	M3
+species_theta0.47_pruned	signed_modularity	Unclassified Bariatricus	M1
+species_theta0.47_pruned	signed_modularity	Unclassified Blautia_A_141780	M3
+species_theta0.47_pruned	signed_modularity	Unclassified Blautia_A_141781	M2
+species_theta0.47_pruned	signed_modularity	Unclassified Clostridium_T	unassigned
+species_theta0.47_pruned	signed_modularity	Unclassified Collinsella	M2
+species_theta0.47_pruned	signed_modularity	Unclassified Eisenbergiella	M1
+species_theta0.47_pruned	signed_modularity	Unclassified Enterocloster	M3
+species_theta0.47_pruned	signed_modularity	Unclassified Escherichia_710834	unassigned
+species_theta0.47_pruned	signed_modularity	Unclassified Eubacterium_I	M4
+species_theta0.47_pruned	signed_modularity	Unclassified Faecalibacterium	M4
+species_theta0.47_pruned	signed_modularity	Unclassified Gemmiger_A_73129	M1
+species_theta0.47_pruned	signed_modularity	Unclassified Intestinibacter	M2
+species_theta0.47_pruned	signed_modularity	Unclassified Lachnospira	M1
+species_theta0.47_pruned	signed_modularity	Unclassified Lachnospiraceae	M1
+species_theta0.47_pruned	signed_modularity	Unclassified Lawsonibacter	M3
+species_theta0.47_pruned	signed_modularity	Unclassified Porcincola	M1
+species_theta0.47_pruned	signed_modularity	Unclassified Ruminococcus_B	M4
+species_theta0.47_pruned	signed_modularity	WBC	M2
+species_theta0.47_pruned	signed_modularity	Waist_circumference	M2
+species_theta0.47_pruned	bsbm	Acetatifactor sp900066565	M1
+species_theta0.47_pruned	bsbm	Adiponectin	M1
+species_theta0.47_pruned	bsbm	Agathobacter faecis	M1
+species_theta0.47_pruned	bsbm	Agathobacter rectalis	M1
+species_theta0.47_pruned	bsbm	Agathobaculum butyriciproducens	M1
+species_theta0.47_pruned	bsbm	Alistipes_A_871400 putredinis	M2
+species_theta0.47_pruned	bsbm	Alistipes_A_871400 shahii	M1
+species_theta0.47_pruned	bsbm	Anaerostipes hadrus	M1
+species_theta0.47_pruned	bsbm	Bacteroides_H caccae	M1
+species_theta0.47_pruned	bsbm	Bacteroides_H fragilis	M2
+species_theta0.47_pruned	bsbm	Bacteroides_H ovatus	M2
+species_theta0.47_pruned	bsbm	Bacteroides_H thetaiotaomicron	M1
+species_theta0.47_pruned	bsbm	Bacteroides_H uniformis	M2
+species_theta0.47_pruned	bsbm	Basophil	M2
+species_theta0.47_pruned	bsbm	Bifidobacterium longum	M2
+species_theta0.47_pruned	bsbm	Bifidobacterium pseudocatenulatum	M1
+species_theta0.47_pruned	bsbm	Bilophila wadsworthia	M2
+species_theta0.47_pruned	bsbm	Blautia_A_141781 faecis	M1
+species_theta0.47_pruned	bsbm	Blautia_A_141781 massiliensis	M1
+species_theta0.47_pruned	bsbm	Blautia_A_141781 obeum	M2
+species_theta0.47_pruned	bsbm	Body_fat_pct	M1
+species_theta0.47_pruned	bsbm	Butyricimonas faecihominis	M2
+species_theta0.47_pruned	bsbm	CAG-41 sp001941225	M1
+species_theta0.47_pruned	bsbm	CRP	M1
+species_theta0.47_pruned	bsbm	Clostridium_A leptum	M1
+species_theta0.47_pruned	bsbm	Clostridium_Q_135822 fessum	M1
+species_theta0.47_pruned	bsbm	Copromonas sp900066535	M1
+species_theta0.47_pruned	bsbm	DBP	M1
+species_theta0.47_pruned	bsbm	Dorea_A formicigenerans	M1
+species_theta0.47_pruned	bsbm	Dorea_A longicatena	M1
+species_theta0.47_pruned	bsbm	Dysosmobacter sp000403435	M1
+species_theta0.47_pruned	bsbm	Dysosmobacter welbionis	M1
+species_theta0.47_pruned	bsbm	ER4 sp000765235	M1
+species_theta0.47_pruned	bsbm	Enterocloster sp000431375	M2
+species_theta0.47_pruned	bsbm	Eosinophil	M1
+species_theta0.47_pruned	bsbm	Evtepia gabavorous	M1
+species_theta0.47_pruned	bsbm	FFA	M1
+species_theta0.47_pruned	bsbm	FMD	M1
+species_theta0.47_pruned	bsbm	Faecalibacterium prausnitzii_C_71358	M1
+species_theta0.47_pruned	bsbm	Faecousia sp000434635	M2
+species_theta0.47_pruned	bsbm	Fibrinogen	M2
+species_theta0.47_pruned	bsbm	Fusicatenibacter saccharivorans	M1
+species_theta0.47_pruned	bsbm	Gemmiger_A_73129 qucibialis	M1
+species_theta0.47_pruned	bsbm	Grip_strength_R	M1
+species_theta0.47_pruned	bsbm	HDL	M1
+species_theta0.47_pruned	bsbm	HbA1c	M1
+species_theta0.47_pruned	bsbm	IL_6	M1
+species_theta0.47_pruned	bsbm	Insulin	M1
+species_theta0.47_pruned	bsbm	LDL	M1
+species_theta0.47_pruned	bsbm	Lachnospira eligens	M1
+species_theta0.47_pruned	bsbm	Lachnospira rogosae_A	M1
+species_theta0.47_pruned	bsbm	Lawsonibacter asaccharolyticus	M1
+species_theta0.47_pruned	bsbm	Leptin	M1
+species_theta0.47_pruned	bsbm	Lymphocyte	M1
+species_theta0.47_pruned	bsbm	Mediterraneibacter_A_155507 faecis	M2
+species_theta0.47_pruned	bsbm	Mediterraneibacter_A_155507 torques	M1
+species_theta0.47_pruned	bsbm	Monocyte	M1
+species_theta0.47_pruned	bsbm	Muscle_mass	M1
+species_theta0.47_pruned	bsbm	Odoribacter splanchnicus	M1
+species_theta0.47_pruned	bsbm	PWV_L	M2
+species_theta0.47_pruned	bsbm	Parabacteroides_B_862066 distasonis	M2
+species_theta0.47_pruned	bsbm	Parabacteroides_B_862066 merdae	M1
+species_theta0.47_pruned	bsbm	Phascolarctobacterium_A faecium	M2
+species_theta0.47_pruned	bsbm	Phocaeicola_A_858004 plebeius	M2
+species_theta0.47_pruned	bsbm	Phocaeicola_A_858004 vulgatus	M2
+species_theta0.47_pruned	bsbm	Platelet	M1
+species_theta0.47_pruned	bsbm	Prevotella copri	M2
+species_theta0.47_pruned	bsbm	Resistin	M1
+species_theta0.47_pruned	bsbm	Romboutsia_B ilealis	M1
+species_theta0.47_pruned	bsbm	Roseburia inulinivorans	M1
+species_theta0.47_pruned	bsbm	Ruminococcus_C_58660 callidus	M1
+species_theta0.47_pruned	bsbm	Ruminococcus_D bicirculans	M1
+species_theta0.47_pruned	bsbm	Ruthenibacterium lactatiformans	M1
+species_theta0.47_pruned	bsbm	Streptococcus vestibularis	M1
+species_theta0.47_pruned	bsbm	Sutterella wadsworthensis_A_565869	M2
+species_theta0.47_pruned	bsbm	TC	M1
+species_theta0.47_pruned	bsbm	TG	M1
+species_theta0.47_pruned	bsbm	TNF_alpha	M2
+species_theta0.47_pruned	bsbm	UBA1417 sp003531055	M2
+species_theta0.47_pruned	bsbm	Unclassified Anaerobutyricum	M1
+species_theta0.47_pruned	bsbm	Unclassified Bacteroides_H	M1
+species_theta0.47_pruned	bsbm	Unclassified Bariatricus	M1
+species_theta0.47_pruned	bsbm	Unclassified Blautia_A_141780	M1
+species_theta0.47_pruned	bsbm	Unclassified Blautia_A_141781	M1
+species_theta0.47_pruned	bsbm	Unclassified Clostridium_T	M2
+species_theta0.47_pruned	bsbm	Unclassified Collinsella	M1
+species_theta0.47_pruned	bsbm	Unclassified Eisenbergiella	M1
+species_theta0.47_pruned	bsbm	Unclassified Enterocloster	M1
+species_theta0.47_pruned	bsbm	Unclassified Escherichia_710834	M2
+species_theta0.47_pruned	bsbm	Unclassified Eubacterium_I	M1
+species_theta0.47_pruned	bsbm	Unclassified Faecalibacterium	M1
+species_theta0.47_pruned	bsbm	Unclassified Gemmiger_A_73129	M1
+species_theta0.47_pruned	bsbm	Unclassified Intestinibacter	M2
+species_theta0.47_pruned	bsbm	Unclassified Lachnospira	M1
+species_theta0.47_pruned	bsbm	Unclassified Lachnospiraceae	M1
+species_theta0.47_pruned	bsbm	Unclassified Lawsonibacter	M1
+species_theta0.47_pruned	bsbm	Unclassified Porcincola	M1
+species_theta0.47_pruned	bsbm	Unclassified Ruminococcus_B	M1
+species_theta0.47_pruned	bsbm	WBC	M1
+species_theta0.47_pruned	bsbm	Waist_circumference	M2
+species_theta0.47_pruned	ssbm	Acetatifactor sp900066565	M1
+species_theta0.47_pruned	ssbm	Adiponectin	M2
+species_theta0.47_pruned	ssbm	Agathobacter faecis	M1
+species_theta0.47_pruned	ssbm	Agathobacter rectalis	M1
+species_theta0.47_pruned	ssbm	Agathobaculum butyriciproducens	M2
+species_theta0.47_pruned	ssbm	Alistipes_A_871400 putredinis	M2
+species_theta0.47_pruned	ssbm	Alistipes_A_871400 shahii	M1
+species_theta0.47_pruned	ssbm	Anaerostipes hadrus	M1
+species_theta0.47_pruned	ssbm	Bacteroides_H caccae	M3
+species_theta0.47_pruned	ssbm	Bacteroides_H fragilis	M2
+species_theta0.47_pruned	ssbm	Bacteroides_H ovatus	M2
+species_theta0.47_pruned	ssbm	Bacteroides_H thetaiotaomicron	M1
+species_theta0.47_pruned	ssbm	Bacteroides_H uniformis	M1
+species_theta0.47_pruned	ssbm	Basophil	M1
+species_theta0.47_pruned	ssbm	Bifidobacterium longum	M3
+species_theta0.47_pruned	ssbm	Bifidobacterium pseudocatenulatum	M1
+species_theta0.47_pruned	ssbm	Bilophila wadsworthia	M2
+species_theta0.47_pruned	ssbm	Blautia_A_141781 faecis	M2
+species_theta0.47_pruned	ssbm	Blautia_A_141781 massiliensis	M2
+species_theta0.47_pruned	ssbm	Blautia_A_141781 obeum	M3
+species_theta0.47_pruned	ssbm	Body_fat_pct	M2
+species_theta0.47_pruned	ssbm	Butyricimonas faecihominis	M3
+species_theta0.47_pruned	ssbm	CAG-41 sp001941225	M1
+species_theta0.47_pruned	ssbm	CRP	M2
+species_theta0.47_pruned	ssbm	Clostridium_A leptum	M2
+species_theta0.47_pruned	ssbm	Clostridium_Q_135822 fessum	M1
+species_theta0.47_pruned	ssbm	Copromonas sp900066535	M2
+species_theta0.47_pruned	ssbm	DBP	M1
+species_theta0.47_pruned	ssbm	Dorea_A formicigenerans	M1
+species_theta0.47_pruned	ssbm	Dorea_A longicatena	M1
+species_theta0.47_pruned	ssbm	Dysosmobacter sp000403435	M1
+species_theta0.47_pruned	ssbm	Dysosmobacter welbionis	M2
+species_theta0.47_pruned	ssbm	ER4 sp000765235	M1
+species_theta0.47_pruned	ssbm	Enterocloster sp000431375	M1
+species_theta0.47_pruned	ssbm	Eosinophil	M2
+species_theta0.47_pruned	ssbm	Evtepia gabavorous	M1
+species_theta0.47_pruned	ssbm	FFA	M1
+species_theta0.47_pruned	ssbm	FMD	M2
+species_theta0.47_pruned	ssbm	Faecalibacterium prausnitzii_C_71358	M1
+species_theta0.47_pruned	ssbm	Faecousia sp000434635	M2
+species_theta0.47_pruned	ssbm	Fibrinogen	M2
+species_theta0.47_pruned	ssbm	Fusicatenibacter saccharivorans	M2
+species_theta0.47_pruned	ssbm	Gemmiger_A_73129 qucibialis	M1
+species_theta0.47_pruned	ssbm	Grip_strength_R	M1
+species_theta0.47_pruned	ssbm	HDL	M2
+species_theta0.47_pruned	ssbm	HbA1c	M2
+species_theta0.47_pruned	ssbm	IL_6	M2
+species_theta0.47_pruned	ssbm	Insulin	M1
+species_theta0.47_pruned	ssbm	LDL	M1
+species_theta0.47_pruned	ssbm	Lachnospira eligens	M2
+species_theta0.47_pruned	ssbm	Lachnospira rogosae_A	M2
+species_theta0.47_pruned	ssbm	Lawsonibacter asaccharolyticus	M1
+species_theta0.47_pruned	ssbm	Leptin	M1
+species_theta0.47_pruned	ssbm	Lymphocyte	M1
+species_theta0.47_pruned	ssbm	Mediterraneibacter_A_155507 faecis	M1
+species_theta0.47_pruned	ssbm	Mediterraneibacter_A_155507 torques	M3
+species_theta0.47_pruned	ssbm	Monocyte	M1
+species_theta0.47_pruned	ssbm	Muscle_mass	M1
+species_theta0.47_pruned	ssbm	Odoribacter splanchnicus	M3
+species_theta0.47_pruned	ssbm	PWV_L	M2
+species_theta0.47_pruned	ssbm	Parabacteroides_B_862066 distasonis	M1
+species_theta0.47_pruned	ssbm	Parabacteroides_B_862066 merdae	M2
+species_theta0.47_pruned	ssbm	Phascolarctobacterium_A faecium	M1
+species_theta0.47_pruned	ssbm	Phocaeicola_A_858004 plebeius	M3
+species_theta0.47_pruned	ssbm	Phocaeicola_A_858004 vulgatus	M2
+species_theta0.47_pruned	ssbm	Platelet	M3
+species_theta0.47_pruned	ssbm	Prevotella copri	M2
+species_theta0.47_pruned	ssbm	Resistin	M1
+species_theta0.47_pruned	ssbm	Romboutsia_B ilealis	M1
+species_theta0.47_pruned	ssbm	Roseburia inulinivorans	M2
+species_theta0.47_pruned	ssbm	Ruminococcus_C_58660 callidus	M2
+species_theta0.47_pruned	ssbm	Ruminococcus_D bicirculans	M1
+species_theta0.47_pruned	ssbm	Ruthenibacterium lactatiformans	M3
+species_theta0.47_pruned	ssbm	Streptococcus vestibularis	M2
+species_theta0.47_pruned	ssbm	Sutterella wadsworthensis_A_565869	M2
+species_theta0.47_pruned	ssbm	TC	M3
+species_theta0.47_pruned	ssbm	TG	M1
+species_theta0.47_pruned	ssbm	TNF_alpha	M3
+species_theta0.47_pruned	ssbm	UBA1417 sp003531055	M1
+species_theta0.47_pruned	ssbm	Unclassified Anaerobutyricum	M3
+species_theta0.47_pruned	ssbm	Unclassified Bacteroides_H	M3
+species_theta0.47_pruned	ssbm	Unclassified Bariatricus	M1
+species_theta0.47_pruned	ssbm	Unclassified Blautia_A_141780	M3
+species_theta0.47_pruned	ssbm	Unclassified Blautia_A_141781	M1
+species_theta0.47_pruned	ssbm	Unclassified Clostridium_T	M1
+species_theta0.47_pruned	ssbm	Unclassified Collinsella	M1
+species_theta0.47_pruned	ssbm	Unclassified Eisenbergiella	M2
+species_theta0.47_pruned	ssbm	Unclassified Enterocloster	M2
+species_theta0.47_pruned	ssbm	Unclassified Escherichia_710834	M1
+species_theta0.47_pruned	ssbm	Unclassified Eubacterium_I	M1
+species_theta0.47_pruned	ssbm	Unclassified Faecalibacterium	M2
+species_theta0.47_pruned	ssbm	Unclassified Gemmiger_A_73129	M2
+species_theta0.47_pruned	ssbm	Unclassified Intestinibacter	M2
+species_theta0.47_pruned	ssbm	Unclassified Lachnospira	M1
+species_theta0.47_pruned	ssbm	Unclassified Lachnospiraceae	M1
+species_theta0.47_pruned	ssbm	Unclassified Lawsonibacter	M1
+species_theta0.47_pruned	ssbm	Unclassified Porcincola	M1
+species_theta0.47_pruned	ssbm	Unclassified Ruminococcus_B	M2
+species_theta0.47_pruned	ssbm	WBC	M2
+species_theta0.47_pruned	ssbm	Waist_circumference	M2
+species_theta0.47_pruned	sbm	Acetatifactor sp900066565	M1
+species_theta0.47_pruned	sbm	Adiponectin	M1
+species_theta0.47_pruned	sbm	Agathobacter faecis	M1
+species_theta0.47_pruned	sbm	Agathobacter rectalis	M1
+species_theta0.47_pruned	sbm	Agathobaculum butyriciproducens	M1
+species_theta0.47_pruned	sbm	Alistipes_A_871400 putredinis	M1
+species_theta0.47_pruned	sbm	Alistipes_A_871400 shahii	M1
+species_theta0.47_pruned	sbm	Anaerostipes hadrus	M1
+species_theta0.47_pruned	sbm	Bacteroides_H caccae	M2
+species_theta0.47_pruned	sbm	Bacteroides_H fragilis	M1
+species_theta0.47_pruned	sbm	Bacteroides_H ovatus	M1
+species_theta0.47_pruned	sbm	Bacteroides_H thetaiotaomicron	M1
+species_theta0.47_pruned	sbm	Bacteroides_H uniformis	M1
+species_theta0.47_pruned	sbm	Basophil	M1
+species_theta0.47_pruned	sbm	Bifidobacterium longum	M2
+species_theta0.47_pruned	sbm	Bifidobacterium pseudocatenulatum	M1
+species_theta0.47_pruned	sbm	Bilophila wadsworthia	M1
+species_theta0.47_pruned	sbm	Blautia_A_141781 faecis	M1
+species_theta0.47_pruned	sbm	Blautia_A_141781 massiliensis	M1
+species_theta0.47_pruned	sbm	Blautia_A_141781 obeum	M2
+species_theta0.47_pruned	sbm	Body_fat_pct	M1
+species_theta0.47_pruned	sbm	Butyricimonas faecihominis	M2
+species_theta0.47_pruned	sbm	CAG-41 sp001941225	M1
+species_theta0.47_pruned	sbm	CRP	M1
+species_theta0.47_pruned	sbm	Clostridium_A leptum	M1
+species_theta0.47_pruned	sbm	Clostridium_Q_135822 fessum	M1
+species_theta0.47_pruned	sbm	Copromonas sp900066535	M1
+species_theta0.47_pruned	sbm	DBP	M1
+species_theta0.47_pruned	sbm	Dorea_A formicigenerans	M1
+species_theta0.47_pruned	sbm	Dorea_A longicatena	M1
+species_theta0.47_pruned	sbm	Dysosmobacter sp000403435	M1
+species_theta0.47_pruned	sbm	Dysosmobacter welbionis	M2
+species_theta0.47_pruned	sbm	ER4 sp000765235	M1
+species_theta0.47_pruned	sbm	Enterocloster sp000431375	M1
+species_theta0.47_pruned	sbm	Eosinophil	M1
+species_theta0.47_pruned	sbm	Evtepia gabavorous	M1
+species_theta0.47_pruned	sbm	FFA	M1
+species_theta0.47_pruned	sbm	FMD	M1
+species_theta0.47_pruned	sbm	Faecalibacterium prausnitzii_C_71358	M2
+species_theta0.47_pruned	sbm	Faecousia sp000434635	M1
+species_theta0.47_pruned	sbm	Fibrinogen	M1
+species_theta0.47_pruned	sbm	Fusicatenibacter saccharivorans	M1
+species_theta0.47_pruned	sbm	Gemmiger_A_73129 qucibialis	M1
+species_theta0.47_pruned	sbm	Grip_strength_R	M1
+species_theta0.47_pruned	sbm	HDL	M2
+species_theta0.47_pruned	sbm	HbA1c	M1
+species_theta0.47_pruned	sbm	IL_6	M1
+species_theta0.47_pruned	sbm	Insulin	M1
+species_theta0.47_pruned	sbm	LDL	M2
+species_theta0.47_pruned	sbm	Lachnospira eligens	M1
+species_theta0.47_pruned	sbm	Lachnospira rogosae_A	M1
+species_theta0.47_pruned	sbm	Lawsonibacter asaccharolyticus	M1
+species_theta0.47_pruned	sbm	Leptin	M1
+species_theta0.47_pruned	sbm	Lymphocyte	M1
+species_theta0.47_pruned	sbm	Mediterraneibacter_A_155507 faecis	M1
+species_theta0.47_pruned	sbm	Mediterraneibacter_A_155507 torques	M2
+species_theta0.47_pruned	sbm	Monocyte	M1
+species_theta0.47_pruned	sbm	Muscle_mass	M1
+species_theta0.47_pruned	sbm	Odoribacter splanchnicus	M2
+species_theta0.47_pruned	sbm	PWV_L	M1
+species_theta0.47_pruned	sbm	Parabacteroides_B_862066 distasonis	M1
+species_theta0.47_pruned	sbm	Parabacteroides_B_862066 merdae	M1
+species_theta0.47_pruned	sbm	Phascolarctobacterium_A faecium	M1
+species_theta0.47_pruned	sbm	Phocaeicola_A_858004 plebeius	M2
+species_theta0.47_pruned	sbm	Phocaeicola_A_858004 vulgatus	M1
+species_theta0.47_pruned	sbm	Platelet	M2
+species_theta0.47_pruned	sbm	Prevotella copri	M1
+species_theta0.47_pruned	sbm	Resistin	M1
+species_theta0.47_pruned	sbm	Romboutsia_B ilealis	M1
+species_theta0.47_pruned	sbm	Roseburia inulinivorans	M1
+species_theta0.47_pruned	sbm	Ruminococcus_C_58660 callidus	M1
+species_theta0.47_pruned	sbm	Ruminococcus_D bicirculans	M1
+species_theta0.47_pruned	sbm	Ruthenibacterium lactatiformans	M2
+species_theta0.47_pruned	sbm	Streptococcus vestibularis	M1
+species_theta0.47_pruned	sbm	Sutterella wadsworthensis_A_565869	M1
+species_theta0.47_pruned	sbm	TC	M1
+species_theta0.47_pruned	sbm	TG	M1
+species_theta0.47_pruned	sbm	TNF_alpha	M2
+species_theta0.47_pruned	sbm	UBA1417 sp003531055	M1
+species_theta0.47_pruned	sbm	Unclassified Anaerobutyricum	M2
+species_theta0.47_pruned	sbm	Unclassified Bacteroides_H	M1
+species_theta0.47_pruned	sbm	Unclassified Bariatricus	M1
+species_theta0.47_pruned	sbm	Unclassified Blautia_A_141780	M2
+species_theta0.47_pruned	sbm	Unclassified Blautia_A_141781	M1
+species_theta0.47_pruned	sbm	Unclassified Clostridium_T	M1
+species_theta0.47_pruned	sbm	Unclassified Collinsella	M1
+species_theta0.47_pruned	sbm	Unclassified Eisenbergiella	M1
+species_theta0.47_pruned	sbm	Unclassified Enterocloster	M1
+species_theta0.47_pruned	sbm	Unclassified Escherichia_710834	M1
+species_theta0.47_pruned	sbm	Unclassified Eubacterium_I	M1
+species_theta0.47_pruned	sbm	Unclassified Faecalibacterium	M1
+species_theta0.47_pruned	sbm	Unclassified Gemmiger_A_73129	M1
+species_theta0.47_pruned	sbm	Unclassified Intestinibacter	M1
+species_theta0.47_pruned	sbm	Unclassified Lachnospira	M1
+species_theta0.47_pruned	sbm	Unclassified Lachnospiraceae	M1
+species_theta0.47_pruned	sbm	Unclassified Lawsonibacter	M1
+species_theta0.47_pruned	sbm	Unclassified Porcincola	M1
+species_theta0.47_pruned	sbm	Unclassified Ruminococcus_B	M1
+species_theta0.47_pruned	sbm	WBC	M1
+species_theta0.47_pruned	sbm	Waist_circumference	M1
+genus_theta0.45_full	signed_modularity	Acetatifactor	M3
+genus_theta0.45_full	signed_modularity	Adiponectin	M2
+genus_theta0.45_full	signed_modularity	Agathobacter_164117	unassigned
+genus_theta0.45_full	signed_modularity	Agathobaculum	M1
+genus_theta0.45_full	signed_modularity	Alistipes_A_871400	M2
+genus_theta0.45_full	signed_modularity	Alistipes_A_871404	M2
+genus_theta0.45_full	signed_modularity	Anaerobutyricum	M2
+genus_theta0.45_full	signed_modularity	Anaerostipes	M1
+genus_theta0.45_full	signed_modularity	BMI	M4
+genus_theta0.45_full	signed_modularity	Bacteroides_H	M2
+genus_theta0.45_full	signed_modularity	Bariatricus	M1
+genus_theta0.45_full	signed_modularity	Basophil	M2
+genus_theta0.45_full	signed_modularity	Bifidobacterium_388775	M2
+genus_theta0.45_full	signed_modularity	Bilophila	unassigned
+genus_theta0.45_full	signed_modularity	Blautia_A_141780	M2
+genus_theta0.45_full	signed_modularity	Blautia_A_141781	M1
+genus_theta0.45_full	signed_modularity	Body_fat_mass	M4
+genus_theta0.45_full	signed_modularity	Body_fat_pct	M4
+genus_theta0.45_full	signed_modularity	Butyricimonas	M3
+genus_theta0.45_full	signed_modularity	CAG-41	M1
+genus_theta0.45_full	signed_modularity	CRP	M3
+genus_theta0.45_full	signed_modularity	Clostridium_A	M2
+genus_theta0.45_full	signed_modularity	Clostridium_Q_135822	M1
+genus_theta0.45_full	signed_modularity	Clostridium_T	M5
+genus_theta0.45_full	signed_modularity	Collinsella	M2
+genus_theta0.45_full	signed_modularity	Copromonas	M1
+genus_theta0.45_full	signed_modularity	DBP	M4
+genus_theta0.45_full	signed_modularity	Dialister	M3
+genus_theta0.45_full	signed_modularity	Dorea_A	M3
+genus_theta0.45_full	signed_modularity	Dysosmobacter	M2
+genus_theta0.45_full	signed_modularity	ER4	M3
+genus_theta0.45_full	signed_modularity	Eisenbergiella	M3
+genus_theta0.45_full	signed_modularity	Enterocloster	M1
+genus_theta0.45_full	signed_modularity	Eosinophil	M3
+genus_theta0.45_full	signed_modularity	Erysipelatoclostridium	M2
+genus_theta0.45_full	signed_modularity	Erythropoietin	M3
+genus_theta0.45_full	signed_modularity	Escherichia_710834	unassigned
+genus_theta0.45_full	signed_modularity	Eubacterium_G	M2
+genus_theta0.45_full	signed_modularity	Eubacterium_I	M1
+genus_theta0.45_full	signed_modularity	Evtepia	M3
+genus_theta0.45_full	signed_modularity	FFA	M1
+genus_theta0.45_full	signed_modularity	FMD	unassigned
+genus_theta0.45_full	signed_modularity	Faecalibacterium	M2
+genus_theta0.45_full	signed_modularity	Faecousia	M2
+genus_theta0.45_full	signed_modularity	Fibrinogen	M3
+genus_theta0.45_full	signed_modularity	Fusicatenibacter	M1
+genus_theta0.45_full	signed_modularity	Gemmiger_A_73129	M4
+genus_theta0.45_full	signed_modularity	Glucose	M6
+genus_theta0.45_full	signed_modularity	Grip_strength_R	unassigned
+genus_theta0.45_full	signed_modularity	HDL	M5
+genus_theta0.45_full	signed_modularity	Hb	M1
+genus_theta0.45_full	signed_modularity	HbA1c	unassigned
+genus_theta0.45_full	signed_modularity	Hct	M1
+genus_theta0.45_full	signed_modularity	IL_6	M3
+genus_theta0.45_full	signed_modularity	Insulin	M2
+genus_theta0.45_full	signed_modularity	Intestinibacter	M3
+genus_theta0.45_full	signed_modularity	Klebsiella_724518	M3
+genus_theta0.45_full	signed_modularity	LDL	M5
+genus_theta0.45_full	signed_modularity	Lachnospira	M2
+genus_theta0.45_full	signed_modularity	Lawsonibacter	M2
+genus_theta0.45_full	signed_modularity	Leptin	M6
+genus_theta0.45_full	signed_modularity	Limivivens	M1
+genus_theta0.45_full	signed_modularity	Lymphocyte	M3
+genus_theta0.45_full	signed_modularity	Mediterraneibacter_A_155507	M2
+genus_theta0.45_full	signed_modularity	Monocyte	M3
+genus_theta0.45_full	signed_modularity	Muscle_mass	M1
+genus_theta0.45_full	signed_modularity	Odoribacter_865974	M3
+genus_theta0.45_full	signed_modularity	Oliverpabstia	M3
+genus_theta0.45_full	signed_modularity	PWV_L	M4
+genus_theta0.45_full	signed_modularity	PWV_R	M4
+genus_theta0.45_full	signed_modularity	Parabacteroides_B_862066	M2
+genus_theta0.45_full	signed_modularity	Phascolarctobacterium_A	M3
+genus_theta0.45_full	signed_modularity	Phocaeicola_A_858004	M1
+genus_theta0.45_full	signed_modularity	Platelet	M5
+genus_theta0.45_full	signed_modularity	Porcincola	M1
+genus_theta0.45_full	signed_modularity	Prevotella	M4
+genus_theta0.45_full	signed_modularity	RBC	M1
+genus_theta0.45_full	signed_modularity	Resistin	M6
+genus_theta0.45_full	signed_modularity	Romboutsia_B	M2
+genus_theta0.45_full	signed_modularity	Roseburia	M3
+genus_theta0.45_full	signed_modularity	Ruminococcus_B	M1
+genus_theta0.45_full	signed_modularity	Ruminococcus_C_58660	M1
+genus_theta0.45_full	signed_modularity	Ruminococcus_D	M1
+genus_theta0.45_full	signed_modularity	Ruminococcus_E	M3
+genus_theta0.45_full	signed_modularity	Ruthenibacterium	M2
+genus_theta0.45_full	signed_modularity	SBP	M4
+genus_theta0.45_full	signed_modularity	Skeletal_muscle_mass	M1
+genus_theta0.45_full	signed_modularity	Streptococcus	M1
+genus_theta0.45_full	signed_modularity	Sutterella	M6
+genus_theta0.45_full	signed_modularity	TC	M5
+genus_theta0.45_full	signed_modularity	TG	M6
+genus_theta0.45_full	signed_modularity	TNF_alpha	M5
+genus_theta0.45_full	signed_modularity	UBA1417	M2
+genus_theta0.45_full	signed_modularity	Unclassified Lachnospiraceae	M6
+genus_theta0.45_full	signed_modularity	VO2peak	M3
+genus_theta0.45_full	signed_modularity	Veillonella_A	M1
+genus_theta0.45_full	signed_modularity	Ventrimonas	M1
+genus_theta0.45_full	signed_modularity	Vescimonas	M3
+genus_theta0.45_full	signed_modularity	WBC	M5
+genus_theta0.45_full	signed_modularity	Waist_circumference	M4
+genus_theta0.45_full	signed_modularity	Weight	M4
+genus_theta0.45_full	bsbm	Acetatifactor	M1
+genus_theta0.45_full	bsbm	Adiponectin	M2
+genus_theta0.45_full	bsbm	Agathobacter_164117	M1
+genus_theta0.45_full	bsbm	Agathobaculum	M2
+genus_theta0.45_full	bsbm	Alistipes_A_871400	M2
+genus_theta0.45_full	bsbm	Alistipes_A_871404	M2
+genus_theta0.45_full	bsbm	Anaerobutyricum	M2
+genus_theta0.45_full	bsbm	Anaerostipes	M2
+genus_theta0.45_full	bsbm	BMI	M1
+genus_theta0.45_full	bsbm	Bacteroides_H	M2
+genus_theta0.45_full	bsbm	Bariatricus	M1
+genus_theta0.45_full	bsbm	Basophil	M2
+genus_theta0.45_full	bsbm	Bifidobacterium_388775	M2
+genus_theta0.45_full	bsbm	Bilophila	M2
+genus_theta0.45_full	bsbm	Blautia_A_141780	M2
+genus_theta0.45_full	bsbm	Blautia_A_141781	M2
+genus_theta0.45_full	bsbm	Body_fat_mass	M1
+genus_theta0.45_full	bsbm	Body_fat_pct	M1
+genus_theta0.45_full	bsbm	Butyricimonas	M1
+genus_theta0.45_full	bsbm	CAG-41	M2
+genus_theta0.45_full	bsbm	CRP	M1
+genus_theta0.45_full	bsbm	Clostridium_A	M1
+genus_theta0.45_full	bsbm	Clostridium_Q_135822	M1
+genus_theta0.45_full	bsbm	Clostridium_T	M1
+genus_theta0.45_full	bsbm	Collinsella	M1
+genus_theta0.45_full	bsbm	Copromonas	M2
+genus_theta0.45_full	bsbm	DBP	M1
+genus_theta0.45_full	bsbm	Dialister	M2
+genus_theta0.45_full	bsbm	Dorea_A	M2
+genus_theta0.45_full	bsbm	Dysosmobacter	M2
+genus_theta0.45_full	bsbm	ER4	M1
+genus_theta0.45_full	bsbm	Eisenbergiella	M2
+genus_theta0.45_full	bsbm	Enterocloster	M2
+genus_theta0.45_full	bsbm	Eosinophil	M1
+genus_theta0.45_full	bsbm	Erysipelatoclostridium	M2
+genus_theta0.45_full	bsbm	Erythropoietin	M2
+genus_theta0.45_full	bsbm	Escherichia_710834	M1
+genus_theta0.45_full	bsbm	Eubacterium_G	M2
+genus_theta0.45_full	bsbm	Eubacterium_I	M1
+genus_theta0.45_full	bsbm	Evtepia	M1
+genus_theta0.45_full	bsbm	FFA	M1
+genus_theta0.45_full	bsbm	FMD	M2
+genus_theta0.45_full	bsbm	Faecalibacterium	M2
+genus_theta0.45_full	bsbm	Faecousia	M2
+genus_theta0.45_full	bsbm	Fibrinogen	M1
+genus_theta0.45_full	bsbm	Fusicatenibacter	M2
+genus_theta0.45_full	bsbm	Gemmiger_A_73129	M1
+genus_theta0.45_full	bsbm	Glucose	M1
+genus_theta0.45_full	bsbm	Grip_strength_R	M2
+genus_theta0.45_full	bsbm	HDL	M2
+genus_theta0.45_full	bsbm	Hb	M1
+genus_theta0.45_full	bsbm	HbA1c	M1
+genus_theta0.45_full	bsbm	Hct	M1
+genus_theta0.45_full	bsbm	IL_6	M1
+genus_theta0.45_full	bsbm	Insulin	M2
+genus_theta0.45_full	bsbm	Intestinibacter	M1
+genus_theta0.45_full	bsbm	Klebsiella_724518	M1
+genus_theta0.45_full	bsbm	LDL	M2
+genus_theta0.45_full	bsbm	Lachnospira	M2
+genus_theta0.45_full	bsbm	Lawsonibacter	M2
+genus_theta0.45_full	bsbm	Leptin	M2
+genus_theta0.45_full	bsbm	Limivivens	M2
+genus_theta0.45_full	bsbm	Lymphocyte	M1
+genus_theta0.45_full	bsbm	Mediterraneibacter_A_155507	M2
+genus_theta0.45_full	bsbm	Monocyte	M1
+genus_theta0.45_full	bsbm	Muscle_mass	M1
+genus_theta0.45_full	bsbm	Odoribacter_865974	M1
+genus_theta0.45_full	bsbm	Oliverpabstia	M1
+genus_theta0.45_full	bsbm	PWV_L	M1
+genus_theta0.45_full	bsbm	PWV_R	M2
+genus_theta0.45_full	bsbm	Parabacteroides_B_862066	M2
+genus_theta0.45_full	bsbm	Phascolarctobacterium_A	M1
+genus_theta0.45_full	bsbm	Phocaeicola_A_858004	M2
+genus_theta0.45_full	bsbm	Platelet	M2
+genus_theta0.45_full	bsbm	Porcincola	M1
+genus_theta0.45_full	bsbm	Prevotella	M1
+genus_theta0.45_full	bsbm	RBC	M1
+genus_theta0.45_full	bsbm	Resistin	M1
+genus_theta0.45_full	bsbm	Romboutsia_B	M2
+genus_theta0.45_full	bsbm	Roseburia	M1
+genus_theta0.45_full	bsbm	Ruminococcus_B	M1
+genus_theta0.45_full	bsbm	Ruminococcus_C_58660	M1
+genus_theta0.45_full	bsbm	Ruminococcus_D	M1
+genus_theta0.45_full	bsbm	Ruminococcus_E	M2
+genus_theta0.45_full	bsbm	Ruthenibacterium	M2
+genus_theta0.45_full	bsbm	SBP	M1
+genus_theta0.45_full	bsbm	Skeletal_muscle_mass	M1
+genus_theta0.45_full	bsbm	Streptococcus	M1
+genus_theta0.45_full	bsbm	Sutterella	M2
+genus_theta0.45_full	bsbm	TC	M2
+genus_theta0.45_full	bsbm	TG	M1
+genus_theta0.45_full	bsbm	TNF_alpha	M2
+genus_theta0.45_full	bsbm	UBA1417	M2
+genus_theta0.45_full	bsbm	Unclassified Lachnospiraceae	M2
+genus_theta0.45_full	bsbm	VO2peak	M1
+genus_theta0.45_full	bsbm	Veillonella_A	M1
+genus_theta0.45_full	bsbm	Ventrimonas	M2
+genus_theta0.45_full	bsbm	Vescimonas	M1
+genus_theta0.45_full	bsbm	WBC	M2
+genus_theta0.45_full	bsbm	Waist_circumference	M1
+genus_theta0.45_full	bsbm	Weight	M1
+genus_theta0.45_full	ssbm	Acetatifactor	M1
+genus_theta0.45_full	ssbm	Adiponectin	M2
+genus_theta0.45_full	ssbm	Agathobacter_164117	M1
+genus_theta0.45_full	ssbm	Agathobaculum	M2
+genus_theta0.45_full	ssbm	Alistipes_A_871400	M2
+genus_theta0.45_full	ssbm	Alistipes_A_871404	M2
+genus_theta0.45_full	ssbm	Anaerobutyricum	M2
+genus_theta0.45_full	ssbm	Anaerostipes	M2
+genus_theta0.45_full	ssbm	BMI	M1
+genus_theta0.45_full	ssbm	Bacteroides_H	M2
+genus_theta0.45_full	ssbm	Bariatricus	M1
+genus_theta0.45_full	ssbm	Basophil	M2
+genus_theta0.45_full	ssbm	Bifidobacterium_388775	M2
+genus_theta0.45_full	ssbm	Bilophila	M2
+genus_theta0.45_full	ssbm	Blautia_A_141780	M2
+genus_theta0.45_full	ssbm	Blautia_A_141781	M2
+genus_theta0.45_full	ssbm	Body_fat_mass	M1
+genus_theta0.45_full	ssbm	Body_fat_pct	M1
+genus_theta0.45_full	ssbm	Butyricimonas	M1
+genus_theta0.45_full	ssbm	CAG-41	M2
+genus_theta0.45_full	ssbm	CRP	M1
+genus_theta0.45_full	ssbm	Clostridium_A	M1
+genus_theta0.45_full	ssbm	Clostridium_Q_135822	M1
+genus_theta0.45_full	ssbm	Clostridium_T	M1
+genus_theta0.45_full	ssbm	Collinsella	M1
+genus_theta0.45_full	ssbm	Copromonas	M2
+genus_theta0.45_full	ssbm	DBP	M1
+genus_theta0.45_full	ssbm	Dialister	M2
+genus_theta0.45_full	ssbm	Dorea_A	M2
+genus_theta0.45_full	ssbm	Dysosmobacter	M2
+genus_theta0.45_full	ssbm	ER4	M1
+genus_theta0.45_full	ssbm	Eisenbergiella	M2
+genus_theta0.45_full	ssbm	Enterocloster	M2
+genus_theta0.45_full	ssbm	Eosinophil	M1
+genus_theta0.45_full	ssbm	Erysipelatoclostridium	M2
+genus_theta0.45_full	ssbm	Erythropoietin	M2
+genus_theta0.45_full	ssbm	Escherichia_710834	M1
+genus_theta0.45_full	ssbm	Eubacterium_G	M2
+genus_theta0.45_full	ssbm	Eubacterium_I	M1
+genus_theta0.45_full	ssbm	Evtepia	M1
+genus_theta0.45_full	ssbm	FFA	M1
+genus_theta0.45_full	ssbm	FMD	M2
+genus_theta0.45_full	ssbm	Faecalibacterium	M2
+genus_theta0.45_full	ssbm	Faecousia	M2
+genus_theta0.45_full	ssbm	Fibrinogen	M1
+genus_theta0.45_full	ssbm	Fusicatenibacter	M2
+genus_theta0.45_full	ssbm	Gemmiger_A_73129	M1
+genus_theta0.45_full	ssbm	Glucose	M1
+genus_theta0.45_full	ssbm	Grip_strength_R	M2
+genus_theta0.45_full	ssbm	HDL	M2
+genus_theta0.45_full	ssbm	Hb	M1
+genus_theta0.45_full	ssbm	HbA1c	M1
+genus_theta0.45_full	ssbm	Hct	M1
+genus_theta0.45_full	ssbm	IL_6	M1
+genus_theta0.45_full	ssbm	Insulin	M2
+genus_theta0.45_full	ssbm	Intestinibacter	M1
+genus_theta0.45_full	ssbm	Klebsiella_724518	M1
+genus_theta0.45_full	ssbm	LDL	M2
+genus_theta0.45_full	ssbm	Lachnospira	M2
+genus_theta0.45_full	ssbm	Lawsonibacter	M2
+genus_theta0.45_full	ssbm	Leptin	M2
+genus_theta0.45_full	ssbm	Limivivens	M2
+genus_theta0.45_full	ssbm	Lymphocyte	M1
+genus_theta0.45_full	ssbm	Mediterraneibacter_A_155507	M2
+genus_theta0.45_full	ssbm	Monocyte	M1
+genus_theta0.45_full	ssbm	Muscle_mass	M1
+genus_theta0.45_full	ssbm	Odoribacter_865974	M1
+genus_theta0.45_full	ssbm	Oliverpabstia	M1
+genus_theta0.45_full	ssbm	PWV_L	M1
+genus_theta0.45_full	ssbm	PWV_R	M2
+genus_theta0.45_full	ssbm	Parabacteroides_B_862066	M2
+genus_theta0.45_full	ssbm	Phascolarctobacterium_A	M1
+genus_theta0.45_full	ssbm	Phocaeicola_A_858004	M2
+genus_theta0.45_full	ssbm	Platelet	M2
+genus_theta0.45_full	ssbm	Porcincola	M1
+genus_theta0.45_full	ssbm	Prevotella	M1
+genus_theta0.45_full	ssbm	RBC	M1
+genus_theta0.45_full	ssbm	Resistin	M1
+genus_theta0.45_full	ssbm	Romboutsia_B	M2
+genus_theta0.45_full	ssbm	Roseburia	M1
+genus_theta0.45_full	ssbm	Ruminococcus_B	M1
+genus_theta0.45_full	ssbm	Ruminococcus_C_58660	M1
+genus_theta0.45_full	ssbm	Ruminococcus_D	M1
+genus_theta0.45_full	ssbm	Ruminococcus_E	M2
+genus_theta0.45_full	ssbm	Ruthenibacterium	M2
+genus_theta0.45_full	ssbm	SBP	M1
+genus_theta0.45_full	ssbm	Skeletal_muscle_mass	M1
+genus_theta0.45_full	ssbm	Streptococcus	M1
+genus_theta0.45_full	ssbm	Sutterella	M2
+genus_theta0.45_full	ssbm	TC	M2
+genus_theta0.45_full	ssbm	TG	M1
+genus_theta0.45_full	ssbm	TNF_alpha	M2
+genus_theta0.45_full	ssbm	UBA1417	M2
+genus_theta0.45_full	ssbm	Unclassified Lachnospiraceae	M2
+genus_theta0.45_full	ssbm	VO2peak	M1
+genus_theta0.45_full	ssbm	Veillonella_A	M1
+genus_theta0.45_full	ssbm	Ventrimonas	M2
+genus_theta0.45_full	ssbm	Vescimonas	M1
+genus_theta0.45_full	ssbm	WBC	M2
+genus_theta0.45_full	ssbm	Waist_circumference	M1
+genus_theta0.45_full	ssbm	Weight	M1
+genus_theta0.45_full	sbm	Acetatifactor	M1
+genus_theta0.45_full	sbm	Adiponectin	M1
+genus_theta0.45_full	sbm	Agathobacter_164117	M1
+genus_theta0.45_full	sbm	Agathobaculum	M1
+genus_theta0.45_full	sbm	Alistipes_A_871400	M2
+genus_theta0.45_full	sbm	Alistipes_A_871404	M2
+genus_theta0.45_full	sbm	Anaerobutyricum	M1
+genus_theta0.45_full	sbm	Anaerostipes	M1
+genus_theta0.45_full	sbm	BMI	M1
+genus_theta0.45_full	sbm	Bacteroides_H	M1
+genus_theta0.45_full	sbm	Bariatricus	M2
+genus_theta0.45_full	sbm	Basophil	M1
+genus_theta0.45_full	sbm	Bifidobacterium_388775	M1
+genus_theta0.45_full	sbm	Bilophila	M1
+genus_theta0.45_full	sbm	Blautia_A_141780	M1
+genus_theta0.45_full	sbm	Blautia_A_141781	M1
+genus_theta0.45_full	sbm	Body_fat_mass	M1
+genus_theta0.45_full	sbm	Body_fat_pct	M1
+genus_theta0.45_full	sbm	Butyricimonas	M1
+genus_theta0.45_full	sbm	CAG-41	M1
+genus_theta0.45_full	sbm	CRP	M1
+genus_theta0.45_full	sbm	Clostridium_A	M1
+genus_theta0.45_full	sbm	Clostridium_Q_135822	M1
+genus_theta0.45_full	sbm	Clostridium_T	M2
+genus_theta0.45_full	sbm	Collinsella	M1
+genus_theta0.45_full	sbm	Copromonas	M1
+genus_theta0.45_full	sbm	DBP	M1
+genus_theta0.45_full	sbm	Dialister	M1
+genus_theta0.45_full	sbm	Dorea_A	M1
+genus_theta0.45_full	sbm	Dysosmobacter	M1
+genus_theta0.45_full	sbm	ER4	M1
+genus_theta0.45_full	sbm	Eisenbergiella	M1
+genus_theta0.45_full	sbm	Enterocloster	M1
+genus_theta0.45_full	sbm	Eosinophil	M1
+genus_theta0.45_full	sbm	Erysipelatoclostridium	M2
+genus_theta0.45_full	sbm	Erythropoietin	M1
+genus_theta0.45_full	sbm	Escherichia_710834	M1
+genus_theta0.45_full	sbm	Eubacterium_G	M1
+genus_theta0.45_full	sbm	Eubacterium_I	M1
+genus_theta0.45_full	sbm	Evtepia	M1
+genus_theta0.45_full	sbm	FFA	M1
+genus_theta0.45_full	sbm	FMD	M1
+genus_theta0.45_full	sbm	Faecalibacterium	M1
+genus_theta0.45_full	sbm	Faecousia	M1
+genus_theta0.45_full	sbm	Fibrinogen	M1
+genus_theta0.45_full	sbm	Fusicatenibacter	M1
+genus_theta0.45_full	sbm	Gemmiger_A_73129	M1
+genus_theta0.45_full	sbm	Glucose	M1
+genus_theta0.45_full	sbm	Grip_strength_R	M1
+genus_theta0.45_full	sbm	HDL	M1
+genus_theta0.45_full	sbm	Hb	M1
+genus_theta0.45_full	sbm	HbA1c	M1
+genus_theta0.45_full	sbm	Hct	M1
+genus_theta0.45_full	sbm	IL_6	M1
+genus_theta0.45_full	sbm	Insulin	M1
+genus_theta0.45_full	sbm	Intestinibacter	M1
+genus_theta0.45_full	sbm	Klebsiella_724518	M1
+genus_theta0.45_full	sbm	LDL	M1
+genus_theta0.45_full	sbm	Lachnospira	M1
+genus_theta0.45_full	sbm	Lawsonibacter	M1
+genus_theta0.45_full	sbm	Leptin	M1
+genus_theta0.45_full	sbm	Limivivens	M1
+genus_theta0.45_full	sbm	Lymphocyte	M1
+genus_theta0.45_full	sbm	Mediterraneibacter_A_155507	M1
+genus_theta0.45_full	sbm	Monocyte	M1
+genus_theta0.45_full	sbm	Muscle_mass	M1
+genus_theta0.45_full	sbm	Odoribacter_865974	M1
+genus_theta0.45_full	sbm	Oliverpabstia	M1
+genus_theta0.45_full	sbm	PWV_L	M1
+genus_theta0.45_full	sbm	PWV_R	M1
+genus_theta0.45_full	sbm	Parabacteroides_B_862066	M1
+genus_theta0.45_full	sbm	Phascolarctobacterium_A	M1
+genus_theta0.45_full	sbm	Phocaeicola_A_858004	M1
+genus_theta0.45_full	sbm	Platelet	M2
+genus_theta0.45_full	sbm	Porcincola	M1
+genus_theta0.45_full	sbm	Prevotella	M1
+genus_theta0.45_full	sbm	RBC	M1
+genus_theta0.45_full	sbm	Resistin	M1
+genus_theta0.45_full	sbm	Romboutsia_B	M1
+genus_theta0.45_full	sbm	Roseburia	M1
+genus_theta0.45_full	sbm	Ruminococcus_B	M1
+genus_theta0.45_full	sbm	Ruminococcus_C_58660	M2
+genus_theta0.45_full	sbm	Ruminococcus_D	M1
+genus_theta0.45_full	sbm	Ruminococcus_E	M1
+genus_theta0.45_full	sbm	Ruthenibacterium	M2
+genus_theta0.45_full	sbm	SBP	M1
+genus_theta0.45_full	sbm	Skeletal_muscle_mass	M1
+genus_theta0.45_full	sbm	Streptococcus	M1
+genus_theta0.45_full	sbm	Sutterella	M1
+genus_theta0.45_full	sbm	TC	M1
+genus_theta0.45_full	sbm	TG	M1
+genus_theta0.45_full	sbm	TNF_alpha	M2
+genus_theta0.45_full	sbm	UBA1417	M2
+genus_theta0.45_full	sbm	Unclassified Lachnospiraceae	M1
+genus_theta0.45_full	sbm	VO2peak	M1
+genus_theta0.45_full	sbm	Veillonella_A	M1
+genus_theta0.45_full	sbm	Ventrimonas	M1
+genus_theta0.45_full	sbm	Vescimonas	M1
+genus_theta0.45_full	sbm	WBC	M1
+genus_theta0.45_full	sbm	Waist_circumference	M1
+genus_theta0.45_full	sbm	Weight	M1
+genus_theta0.45_pruned	signed_modularity	Acetatifactor	M3
+genus_theta0.45_pruned	signed_modularity	Adiponectin	M2
+genus_theta0.45_pruned	signed_modularity	Agathobacter_164117	unassigned
+genus_theta0.45_pruned	signed_modularity	Agathobaculum	M1
+genus_theta0.45_pruned	signed_modularity	Alistipes_A_871400	M2
+genus_theta0.45_pruned	signed_modularity	Alistipes_A_871404	M2
+genus_theta0.45_pruned	signed_modularity	Anaerobutyricum	M2
+genus_theta0.45_pruned	signed_modularity	Anaerostipes	M1
+genus_theta0.45_pruned	signed_modularity	BMI	unassigned
+genus_theta0.45_pruned	signed_modularity	Bacteroides_H	M2
+genus_theta0.45_pruned	signed_modularity	Bariatricus	M1
+genus_theta0.45_pruned	signed_modularity	Basophil	M2
+genus_theta0.45_pruned	signed_modularity	Bifidobacterium_388775	M2
+genus_theta0.45_pruned	signed_modularity	Bilophila	unassigned
+genus_theta0.45_pruned	signed_modularity	Blautia_A_141780	M2
+genus_theta0.45_pruned	signed_modularity	Blautia_A_141781	M1
+genus_theta0.45_pruned	signed_modularity	Butyricimonas	M3
+genus_theta0.45_pruned	signed_modularity	CAG-41	M1
+genus_theta0.45_pruned	signed_modularity	CRP	M3
+genus_theta0.45_pruned	signed_modularity	Clostridium_A	M2
+genus_theta0.45_pruned	signed_modularity	Clostridium_Q_135822	M1
+genus_theta0.45_pruned	signed_modularity	Clostridium_T	M4
+genus_theta0.45_pruned	signed_modularity	Collinsella	M2
+genus_theta0.45_pruned	signed_modularity	Copromonas	M1
+genus_theta0.45_pruned	signed_modularity	DBP	M1
+genus_theta0.45_pruned	signed_modularity	Dialister	M3
+genus_theta0.45_pruned	signed_modularity	Dorea_A	M3
+genus_theta0.45_pruned	signed_modularity	Dysosmobacter	M2
+genus_theta0.45_pruned	signed_modularity	ER4	M3
+genus_theta0.45_pruned	signed_modularity	Eisenbergiella	M3
+genus_theta0.45_pruned	signed_modularity	Enterocloster	M1
+genus_theta0.45_pruned	signed_modularity	Eosinophil	M3
+genus_theta0.45_pruned	signed_modularity	Erysipelatoclostridium	M2
+genus_theta0.45_pruned	signed_modularity	Erythropoietin	M3
+genus_theta0.45_pruned	signed_modularity	Escherichia_710834	unassigned
+genus_theta0.45_pruned	signed_modularity	Eubacterium_G	M2
+genus_theta0.45_pruned	signed_modularity	Eubacterium_I	M1
+genus_theta0.45_pruned	signed_modularity	Evtepia	M3
+genus_theta0.45_pruned	signed_modularity	FFA	M1
+genus_theta0.45_pruned	signed_modularity	FMD	unassigned
+genus_theta0.45_pruned	signed_modularity	Faecalibacterium	M2
+genus_theta0.45_pruned	signed_modularity	Faecousia	M2
+genus_theta0.45_pruned	signed_modularity	Fibrinogen	M3
+genus_theta0.45_pruned	signed_modularity	Fusicatenibacter	M1
+genus_theta0.45_pruned	signed_modularity	Gemmiger_A_73129	M1
+genus_theta0.45_pruned	signed_modularity	Glucose	M5
+genus_theta0.45_pruned	signed_modularity	Grip_strength_R	unassigned
+genus_theta0.45_pruned	signed_modularity	Hb	M1
+genus_theta0.45_pruned	signed_modularity	HbA1c	unassigned
+genus_theta0.45_pruned	signed_modularity	IL_6	M3
+genus_theta0.45_pruned	signed_modularity	Insulin	M2
+genus_theta0.45_pruned	signed_modularity	Intestinibacter	M3
+genus_theta0.45_pruned	signed_modularity	Klebsiella_724518	M3
+genus_theta0.45_pruned	signed_modularity	LDL	M4
+genus_theta0.45_pruned	signed_modularity	Lachnospira	M2
+genus_theta0.45_pruned	signed_modularity	Lawsonibacter	M2
+genus_theta0.45_pruned	signed_modularity	Leptin	M5
+genus_theta0.45_pruned	signed_modularity	Limivivens	M1
+genus_theta0.45_pruned	signed_modularity	Lymphocyte	M3
+genus_theta0.45_pruned	signed_modularity	Mediterraneibacter_A_155507	M2
+genus_theta0.45_pruned	signed_modularity	Monocyte	M3
+genus_theta0.45_pruned	signed_modularity	Muscle_mass	unassigned
+genus_theta0.45_pruned	signed_modularity	Odoribacter_865974	M3
+genus_theta0.45_pruned	signed_modularity	Oliverpabstia	M3
+genus_theta0.45_pruned	signed_modularity	PWV_L	unassigned
+genus_theta0.45_pruned	signed_modularity	Parabacteroides_B_862066	M2
+genus_theta0.45_pruned	signed_modularity	Phascolarctobacterium_A	M3
+genus_theta0.45_pruned	signed_modularity	Phocaeicola_A_858004	M1
+genus_theta0.45_pruned	signed_modularity	Platelet	M4
+genus_theta0.45_pruned	signed_modularity	Porcincola	M1
+genus_theta0.45_pruned	signed_modularity	Prevotella	M1
+genus_theta0.45_pruned	signed_modularity	Resistin	M5
+genus_theta0.45_pruned	signed_modularity	Romboutsia_B	M2
+genus_theta0.45_pruned	signed_modularity	Roseburia	M3
+genus_theta0.45_pruned	signed_modularity	Ruminococcus_B	M1
+genus_theta0.45_pruned	signed_modularity	Ruminococcus_C_58660	M1
+genus_theta0.45_pruned	signed_modularity	Ruminococcus_D	M1
+genus_theta0.45_pruned	signed_modularity	Ruminococcus_E	M3
+genus_theta0.45_pruned	signed_modularity	Ruthenibacterium	M2
+genus_theta0.45_pruned	signed_modularity	SBP	M1
+genus_theta0.45_pruned	signed_modularity	Streptococcus	M1
+genus_theta0.45_pruned	signed_modularity	Sutterella	M5
+genus_theta0.45_pruned	signed_modularity	TC	M4
+genus_theta0.45_pruned	signed_modularity	TNF_alpha	M4
+genus_theta0.45_pruned	signed_modularity	UBA1417	M2
+genus_theta0.45_pruned	signed_modularity	Unclassified Lachnospiraceae	M5
+genus_theta0.45_pruned	signed_modularity	VO2peak	M3
+genus_theta0.45_pruned	signed_modularity	Veillonella_A	M1
+genus_theta0.45_pruned	signed_modularity	Ventrimonas	M1
+genus_theta0.45_pruned	signed_modularity	Vescimonas	M3
+genus_theta0.45_pruned	signed_modularity	WBC	M4
+genus_theta0.45_pruned	signed_modularity	Waist_circumference	unassigned
+genus_theta0.45_pruned	bsbm	Acetatifactor	M2
+genus_theta0.45_pruned	bsbm	Adiponectin	M1
+genus_theta0.45_pruned	bsbm	Agathobacter_164117	M2
+genus_theta0.45_pruned	bsbm	Agathobaculum	M1
+genus_theta0.45_pruned	bsbm	Alistipes_A_871400	M1
+genus_theta0.45_pruned	bsbm	Alistipes_A_871404	M1
+genus_theta0.45_pruned	bsbm	Anaerobutyricum	M1
+genus_theta0.45_pruned	bsbm	Anaerostipes	M1
+genus_theta0.45_pruned	bsbm	BMI	M2
+genus_theta0.45_pruned	bsbm	Bacteroides_H	M1
+genus_theta0.45_pruned	bsbm	Bariatricus	M2
+genus_theta0.45_pruned	bsbm	Basophil	M1
+genus_theta0.45_pruned	bsbm	Bifidobacterium_388775	M1
+genus_theta0.45_pruned	bsbm	Bilophila	M1
+genus_theta0.45_pruned	bsbm	Blautia_A_141780	M1
+genus_theta0.45_pruned	bsbm	Blautia_A_141781	M1
+genus_theta0.45_pruned	bsbm	Butyricimonas	M2
+genus_theta0.45_pruned	bsbm	CAG-41	M1
+genus_theta0.45_pruned	bsbm	CRP	M2
+genus_theta0.45_pruned	bsbm	Clostridium_A	M2
+genus_theta0.45_pruned	bsbm	Clostridium_Q_135822	M2
+genus_theta0.45_pruned	bsbm	Clostridium_T	M2
+genus_theta0.45_pruned	bsbm	Collinsella	M2
+genus_theta0.45_pruned	bsbm	Copromonas	M1
+genus_theta0.45_pruned	bsbm	DBP	M2
+genus_theta0.45_pruned	bsbm	Dialister	M1
+genus_theta0.45_pruned	bsbm	Dorea_A	M1
+genus_theta0.45_pruned	bsbm	Dysosmobacter	M1
+genus_theta0.45_pruned	bsbm	ER4	M2
+genus_theta0.45_pruned	bsbm	Eisenbergiella	M1
+genus_theta0.45_pruned	bsbm	Enterocloster	M1
+genus_theta0.45_pruned	bsbm	Eosinophil	M2
+genus_theta0.45_pruned	bsbm	Erysipelatoclostridium	M1
+genus_theta0.45_pruned	bsbm	Erythropoietin	M1
+genus_theta0.45_pruned	bsbm	Escherichia_710834	M2
+genus_theta0.45_pruned	bsbm	Eubacterium_G	M1
+genus_theta0.45_pruned	bsbm	Eubacterium_I	M2
+genus_theta0.45_pruned	bsbm	Evtepia	M2
+genus_theta0.45_pruned	bsbm	FFA	M2
+genus_theta0.45_pruned	bsbm	FMD	M1
+genus_theta0.45_pruned	bsbm	Faecalibacterium	M1
+genus_theta0.45_pruned	bsbm	Faecousia	M1
+genus_theta0.45_pruned	bsbm	Fibrinogen	M2
+genus_theta0.45_pruned	bsbm	Fusicatenibacter	M1
+genus_theta0.45_pruned	bsbm	Gemmiger_A_73129	M2
+genus_theta0.45_pruned	bsbm	Glucose	M2
+genus_theta0.45_pruned	bsbm	Grip_strength_R	M1
+genus_theta0.45_pruned	bsbm	Hb	M2
+genus_theta0.45_pruned	bsbm	HbA1c	M2
+genus_theta0.45_pruned	bsbm	IL_6	M2
+genus_theta0.45_pruned	bsbm	Insulin	M1
+genus_theta0.45_pruned	bsbm	Intestinibacter	M2
+genus_theta0.45_pruned	bsbm	Klebsiella_724518	M2
+genus_theta0.45_pruned	bsbm	LDL	M1
+genus_theta0.45_pruned	bsbm	Lachnospira	M1
+genus_theta0.45_pruned	bsbm	Lawsonibacter	M1
+genus_theta0.45_pruned	bsbm	Leptin	M1
+genus_theta0.45_pruned	bsbm	Limivivens	M1
+genus_theta0.45_pruned	bsbm	Lymphocyte	M2
+genus_theta0.45_pruned	bsbm	Mediterraneibacter_A_155507	M1
+genus_theta0.45_pruned	bsbm	Monocyte	M2
+genus_theta0.45_pruned	bsbm	Muscle_mass	M2
+genus_theta0.45_pruned	bsbm	Odoribacter_865974	M2
+genus_theta0.45_pruned	bsbm	Oliverpabstia	M2
+genus_theta0.45_pruned	bsbm	PWV_L	M1
+genus_theta0.45_pruned	bsbm	Parabacteroides_B_862066	M1
+genus_theta0.45_pruned	bsbm	Phascolarctobacterium_A	M2
+genus_theta0.45_pruned	bsbm	Phocaeicola_A_858004	M1
+genus_theta0.45_pruned	bsbm	Platelet	M1
+genus_theta0.45_pruned	bsbm	Porcincola	M2
+genus_theta0.45_pruned	bsbm	Prevotella	M2
+genus_theta0.45_pruned	bsbm	Resistin	M2
+genus_theta0.45_pruned	bsbm	Romboutsia_B	M1
+genus_theta0.45_pruned	bsbm	Roseburia	M2
+genus_theta0.45_pruned	bsbm	Ruminococcus_B	M2
+genus_theta0.45_pruned	bsbm	Ruminococcus_C_58660	M2
+genus_theta0.45_pruned	bsbm	Ruminococcus_D	M2
+genus_theta0.45_pruned	bsbm	Ruminococcus_E	M1
+genus_theta0.45_pruned	bsbm	Ruthenibacterium	M1
+genus_theta0.45_pruned	bsbm	SBP	M2
+genus_theta0.45_pruned	bsbm	Streptococcus	M1
+genus_theta0.45_pruned	bsbm	Sutterella	M1
+genus_theta0.45_pruned	bsbm	TC	M1
+genus_theta0.45_pruned	bsbm	TNF_alpha	M1
+genus_theta0.45_pruned	bsbm	UBA1417	M1
+genus_theta0.45_pruned	bsbm	Unclassified Lachnospiraceae	M1
+genus_theta0.45_pruned	bsbm	VO2peak	M2
+genus_theta0.45_pruned	bsbm	Veillonella_A	M2
+genus_theta0.45_pruned	bsbm	Ventrimonas	M1
+genus_theta0.45_pruned	bsbm	Vescimonas	M2
+genus_theta0.45_pruned	bsbm	WBC	M1
+genus_theta0.45_pruned	bsbm	Waist_circumference	M2
+genus_theta0.45_pruned	ssbm	Acetatifactor	M2
+genus_theta0.45_pruned	ssbm	Adiponectin	M1
+genus_theta0.45_pruned	ssbm	Agathobacter_164117	M2
+genus_theta0.45_pruned	ssbm	Agathobaculum	M1
+genus_theta0.45_pruned	ssbm	Alistipes_A_871400	M1
+genus_theta0.45_pruned	ssbm	Alistipes_A_871404	M1
+genus_theta0.45_pruned	ssbm	Anaerobutyricum	M1
+genus_theta0.45_pruned	ssbm	Anaerostipes	M1
+genus_theta0.45_pruned	ssbm	BMI	M2
+genus_theta0.45_pruned	ssbm	Bacteroides_H	M1
+genus_theta0.45_pruned	ssbm	Bariatricus	M2
+genus_theta0.45_pruned	ssbm	Basophil	M1
+genus_theta0.45_pruned	ssbm	Bifidobacterium_388775	M1
+genus_theta0.45_pruned	ssbm	Bilophila	M1
+genus_theta0.45_pruned	ssbm	Blautia_A_141780	M1
+genus_theta0.45_pruned	ssbm	Blautia_A_141781	M1
+genus_theta0.45_pruned	ssbm	Butyricimonas	M2
+genus_theta0.45_pruned	ssbm	CAG-41	M1
+genus_theta0.45_pruned	ssbm	CRP	M2
+genus_theta0.45_pruned	ssbm	Clostridium_A	M2
+genus_theta0.45_pruned	ssbm	Clostridium_Q_135822	M2
+genus_theta0.45_pruned	ssbm	Clostridium_T	M2
+genus_theta0.45_pruned	ssbm	Collinsella	M2
+genus_theta0.45_pruned	ssbm	Copromonas	M1
+genus_theta0.45_pruned	ssbm	DBP	M2
+genus_theta0.45_pruned	ssbm	Dialister	M1
+genus_theta0.45_pruned	ssbm	Dorea_A	M1
+genus_theta0.45_pruned	ssbm	Dysosmobacter	M1
+genus_theta0.45_pruned	ssbm	ER4	M2
+genus_theta0.45_pruned	ssbm	Eisenbergiella	M1
+genus_theta0.45_pruned	ssbm	Enterocloster	M1
+genus_theta0.45_pruned	ssbm	Eosinophil	M2
+genus_theta0.45_pruned	ssbm	Erysipelatoclostridium	M1
+genus_theta0.45_pruned	ssbm	Erythropoietin	M1
+genus_theta0.45_pruned	ssbm	Escherichia_710834	M2
+genus_theta0.45_pruned	ssbm	Eubacterium_G	M1
+genus_theta0.45_pruned	ssbm	Eubacterium_I	M2
+genus_theta0.45_pruned	ssbm	Evtepia	M2
+genus_theta0.45_pruned	ssbm	FFA	M2
+genus_theta0.45_pruned	ssbm	FMD	M1
+genus_theta0.45_pruned	ssbm	Faecalibacterium	M1
+genus_theta0.45_pruned	ssbm	Faecousia	M1
+genus_theta0.45_pruned	ssbm	Fibrinogen	M2
+genus_theta0.45_pruned	ssbm	Fusicatenibacter	M1
+genus_theta0.45_pruned	ssbm	Gemmiger_A_73129	M2
+genus_theta0.45_pruned	ssbm	Glucose	M2
+genus_theta0.45_pruned	ssbm	Grip_strength_R	M1
+genus_theta0.45_pruned	ssbm	Hb	M2
+genus_theta0.45_pruned	ssbm	HbA1c	M2
+genus_theta0.45_pruned	ssbm	IL_6	M2
+genus_theta0.45_pruned	ssbm	Insulin	M1
+genus_theta0.45_pruned	ssbm	Intestinibacter	M2
+genus_theta0.45_pruned	ssbm	Klebsiella_724518	M2
+genus_theta0.45_pruned	ssbm	LDL	M1
+genus_theta0.45_pruned	ssbm	Lachnospira	M1
+genus_theta0.45_pruned	ssbm	Lawsonibacter	M1
+genus_theta0.45_pruned	ssbm	Leptin	M1
+genus_theta0.45_pruned	ssbm	Limivivens	M1
+genus_theta0.45_pruned	ssbm	Lymphocyte	M2
+genus_theta0.45_pruned	ssbm	Mediterraneibacter_A_155507	M1
+genus_theta0.45_pruned	ssbm	Monocyte	M2
+genus_theta0.45_pruned	ssbm	Muscle_mass	M2
+genus_theta0.45_pruned	ssbm	Odoribacter_865974	M2
+genus_theta0.45_pruned	ssbm	Oliverpabstia	M2
+genus_theta0.45_pruned	ssbm	PWV_L	M1
+genus_theta0.45_pruned	ssbm	Parabacteroides_B_862066	M1
+genus_theta0.45_pruned	ssbm	Phascolarctobacterium_A	M2
+genus_theta0.45_pruned	ssbm	Phocaeicola_A_858004	M1
+genus_theta0.45_pruned	ssbm	Platelet	M1
+genus_theta0.45_pruned	ssbm	Porcincola	M2
+genus_theta0.45_pruned	ssbm	Prevotella	M2
+genus_theta0.45_pruned	ssbm	Resistin	M2
+genus_theta0.45_pruned	ssbm	Romboutsia_B	M1
+genus_theta0.45_pruned	ssbm	Roseburia	M2
+genus_theta0.45_pruned	ssbm	Ruminococcus_B	M2
+genus_theta0.45_pruned	ssbm	Ruminococcus_C_58660	M2
+genus_theta0.45_pruned	ssbm	Ruminococcus_D	M2
+genus_theta0.45_pruned	ssbm	Ruminococcus_E	M1
+genus_theta0.45_pruned	ssbm	Ruthenibacterium	M1
+genus_theta0.45_pruned	ssbm	SBP	M2
+genus_theta0.45_pruned	ssbm	Streptococcus	M1
+genus_theta0.45_pruned	ssbm	Sutterella	M1
+genus_theta0.45_pruned	ssbm	TC	M1
+genus_theta0.45_pruned	ssbm	TNF_alpha	M1
+genus_theta0.45_pruned	ssbm	UBA1417	M1
+genus_theta0.45_pruned	ssbm	Unclassified Lachnospiraceae	M1
+genus_theta0.45_pruned	ssbm	VO2peak	M2
+genus_theta0.45_pruned	ssbm	Veillonella_A	M2
+genus_theta0.45_pruned	ssbm	Ventrimonas	M1
+genus_theta0.45_pruned	ssbm	Vescimonas	M2
+genus_theta0.45_pruned	ssbm	WBC	M1
+genus_theta0.45_pruned	ssbm	Waist_circumference	M2
+genus_theta0.45_pruned	sbm	Acetatifactor	M1
+genus_theta0.45_pruned	sbm	Adiponectin	M2
+genus_theta0.45_pruned	sbm	Agathobacter_164117	M1
+genus_theta0.45_pruned	sbm	Agathobaculum	M1
+genus_theta0.45_pruned	sbm	Alistipes_A_871400	M2
+genus_theta0.45_pruned	sbm	Alistipes_A_871404	M2
+genus_theta0.45_pruned	sbm	Anaerobutyricum	M1
+genus_theta0.45_pruned	sbm	Anaerostipes	M1
+genus_theta0.45_pruned	sbm	BMI	M1
+genus_theta0.45_pruned	sbm	Bacteroides_H	M1
+genus_theta0.45_pruned	sbm	Bariatricus	M2
+genus_theta0.45_pruned	sbm	Basophil	M1
+genus_theta0.45_pruned	sbm	Bifidobacterium_388775	M1
+genus_theta0.45_pruned	sbm	Bilophila	M1
+genus_theta0.45_pruned	sbm	Blautia_A_141780	M1
+genus_theta0.45_pruned	sbm	Blautia_A_141781	M1
+genus_theta0.45_pruned	sbm	Butyricimonas	M1
+genus_theta0.45_pruned	sbm	CAG-41	M1
+genus_theta0.45_pruned	sbm	CRP	M1
+genus_theta0.45_pruned	sbm	Clostridium_A	M1
+genus_theta0.45_pruned	sbm	Clostridium_Q_135822	M1
+genus_theta0.45_pruned	sbm	Clostridium_T	M2
+genus_theta0.45_pruned	sbm	Collinsella	M1
+genus_theta0.45_pruned	sbm	Copromonas	M1
+genus_theta0.45_pruned	sbm	DBP	M1
+genus_theta0.45_pruned	sbm	Dialister	M1
+genus_theta0.45_pruned	sbm	Dorea_A	M1
+genus_theta0.45_pruned	sbm	Dysosmobacter	M1
+genus_theta0.45_pruned	sbm	ER4	M1
+genus_theta0.45_pruned	sbm	Eisenbergiella	M1
+genus_theta0.45_pruned	sbm	Enterocloster	M1
+genus_theta0.45_pruned	sbm	Eosinophil	M1
+genus_theta0.45_pruned	sbm	Erysipelatoclostridium	M1
+genus_theta0.45_pruned	sbm	Erythropoietin	M1
+genus_theta0.45_pruned	sbm	Escherichia_710834	M1
+genus_theta0.45_pruned	sbm	Eubacterium_G	M1
+genus_theta0.45_pruned	sbm	Eubacterium_I	M1
+genus_theta0.45_pruned	sbm	Evtepia	M1
+genus_theta0.45_pruned	sbm	FFA	M1
+genus_theta0.45_pruned	sbm	FMD	M1
+genus_theta0.45_pruned	sbm	Faecalibacterium	M1
+genus_theta0.45_pruned	sbm	Faecousia	M1
+genus_theta0.45_pruned	sbm	Fibrinogen	M1
+genus_theta0.45_pruned	sbm	Fusicatenibacter	M1
+genus_theta0.45_pruned	sbm	Gemmiger_A_73129	M1
+genus_theta0.45_pruned	sbm	Glucose	M1
+genus_theta0.45_pruned	sbm	Grip_strength_R	M1
+genus_theta0.45_pruned	sbm	Hb	M1
+genus_theta0.45_pruned	sbm	HbA1c	M1
+genus_theta0.45_pruned	sbm	IL_6	M1
+genus_theta0.45_pruned	sbm	Insulin	M1
+genus_theta0.45_pruned	sbm	Intestinibacter	M1
+genus_theta0.45_pruned	sbm	Klebsiella_724518	M1
+genus_theta0.45_pruned	sbm	LDL	M1
+genus_theta0.45_pruned	sbm	Lachnospira	M1
+genus_theta0.45_pruned	sbm	Lawsonibacter	M1
+genus_theta0.45_pruned	sbm	Leptin	M1
+genus_theta0.45_pruned	sbm	Limivivens	M1
+genus_theta0.45_pruned	sbm	Lymphocyte	M1
+genus_theta0.45_pruned	sbm	Mediterraneibacter_A_155507	M1
+genus_theta0.45_pruned	sbm	Monocyte	M1
+genus_theta0.45_pruned	sbm	Muscle_mass	M1
+genus_theta0.45_pruned	sbm	Odoribacter_865974	M1
+genus_theta0.45_pruned	sbm	Oliverpabstia	M1
+genus_theta0.45_pruned	sbm	PWV_L	M1
+genus_theta0.45_pruned	sbm	Parabacteroides_B_862066	M1
+genus_theta0.45_pruned	sbm	Phascolarctobacterium_A	M1
+genus_theta0.45_pruned	sbm	Phocaeicola_A_858004	M1
+genus_theta0.45_pruned	sbm	Platelet	M2
+genus_theta0.45_pruned	sbm	Porcincola	M1
+genus_theta0.45_pruned	sbm	Prevotella	M1
+genus_theta0.45_pruned	sbm	Resistin	M1
+genus_theta0.45_pruned	sbm	Romboutsia_B	M1
+genus_theta0.45_pruned	sbm	Roseburia	M1
+genus_theta0.45_pruned	sbm	Ruminococcus_B	M1
+genus_theta0.45_pruned	sbm	Ruminococcus_C_58660	M2
+genus_theta0.45_pruned	sbm	Ruminococcus_D	M1
+genus_theta0.45_pruned	sbm	Ruminococcus_E	M1
+genus_theta0.45_pruned	sbm	Ruthenibacterium	M2
+genus_theta0.45_pruned	sbm	SBP	M1
+genus_theta0.45_pruned	sbm	Streptococcus	M1
+genus_theta0.45_pruned	sbm	Sutterella	M1
+genus_theta0.45_pruned	sbm	TC	M1
+genus_theta0.45_pruned	sbm	TNF_alpha	M2
+genus_theta0.45_pruned	sbm	UBA1417	M2
+genus_theta0.45_pruned	sbm	Unclassified Lachnospiraceae	M1
+genus_theta0.45_pruned	sbm	VO2peak	M1
+genus_theta0.45_pruned	sbm	Veillonella_A	M1
+genus_theta0.45_pruned	sbm	Ventrimonas	M1
+genus_theta0.45_pruned	sbm	Vescimonas	M1
+genus_theta0.45_pruned	sbm	WBC	M1
+genus_theta0.45_pruned	sbm	Waist_circumference	M1

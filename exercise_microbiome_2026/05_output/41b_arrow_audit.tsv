@@ -1,0 +1,666 @@
+taxon	variable	women_plotted	arrows_coloured	grey
+Ruthenibacterium	Insulin	28	23	5
+Ruthenibacterium lactatiformans	Insulin	28	22	6
+Faecalibacterium prausnitzii_C_71358	HDL	28	26	2
+Acetatifactor	Body_fat_mass	28	23	5
+Lachnospira eligens	Monocyte	28	26	2
+Alistipes_A_871404	Platelet	28	18	10
+Lawsonibacter asaccharolyticus	LDL	28	19	9
+Ruminococcus_E	Body_fat_mass	28	24	4
+Escherichia_710834	Monocyte	28	26	2
+Bacteroides_H uniformis	Body_fat_pct	28	27	1
+Faecalibacterium	LDL	28	27	1
+Intestinibacter	Grip_strength_R	28	19	9
+Blautia_A_141781 obeum	Hb	28	25	3
+Ruminococcus_E	Body_fat_pct	28	24	4
+Blautia_A_141781 obeum	Hct	28	25	3
+Streptococcus	Basophil	28	24	4
+Alistipes_A_871400 onderdonkii	Body_fat_pct	28	19	9
+Butyricimonas faecihominis	Platelet	28	14	14
+Bifidobacterium longum	Lymphocyte	28	24	4
+Bacteroides_H caccae	TNF_alpha	28	21	7
+Klebsiella_724518	FMD	28	13	15
+Alistipes_A_871404	Basophil	28	16	12
+Blautia_A_141781 obeum	TC	28	23	5
+Butyricimonas faecihominis	Insulin	28	14	14
+Alistipes_A_871400 onderdonkii	Body_fat_mass	28	19	9
+Bacteroides_H uniformis	Body_fat_mass	28	27	1
+Lachnoclostridium_B	Resistin	28	18	10
+Alistipes_A_871400 communis	TC	28	10	18
+Mediterraneibacter_A_155507 torques	Insulin	28	22	6
+Porcincola	WBC	28	23	5
+Lachnospira	Glucose	28	26	2
+Acetatifactor	Basophil	28	20	8
+Lachnospira	Monocyte	28	27	1
+Faecalibacillus	CRP	28	10	18
+Roseburia inulinivorans	Basophil	28	20	8
+Bacteroides_H	WBC	28	28	0
+Phocaeicola_A_858004 vulgatus	TNF_alpha	28	24	4
+Blautia_A_141781 obeum	Glucose	28	24	4
+Enterococcus_B	Adiponectin	28	13	15
+Escherichia_710834	FMD	28	26	2
+Ruminococcus_C_58660	Basophil	28	20	8
+Blautia_A_141781 massiliensis	TC	28	22	6
+Bifidobacterium longum	Muscle_mass	28	24	4
+Odoribacter_865974	Insulin	28	21	7
+Acetatifactor	Body_fat_pct	28	23	5
+Bariatricus	TNF_alpha	28	19	9
+Bifidobacterium adolescentis	FMD	28	16	12
+Parabacteroides_B_862066 merdae	HbA1c	28	19	9
+Parabacteroides_B_862066 distasonis	Skeletal_muscle_mass	28	23	5
+Faecalibacterium prausnitzii_C_71358	LDL	28	26	2
+Eggerthella lenta	Erythropoietin	28	19	9
+Parabacteroides_B_862066 merdae	FMD	28	21	7
+Faecalibacterium	FFA	28	28	0
+Agathobacter faecis	DBP	28	21	7
+Bifidobacterium_388775	LDL	28	27	1
+Paraprevotella clara	VO2peak	28	11	17
+Coprobacter	PWV_L	28	10	18
+Alistipes_A_871404	WBC	28	18	10
+Alistipes_A_871404	TNF_alpha	28	18	10
+Faecalibacterium	HDL	28	27	1
+Phocaeicola_A_858004 vulgatus	TC	28	22	6
+Faecalibacterium prausnitzii_C_71358	FFA	28	27	1
+Alistipes_A_871400	Body_fat_pct	28	24	4
+Blautia_A_141781 obeum	Weight	28	25	3
+Haemophilus_D_735815	Insulin	28	19	9
+Dorea_A	Insulin	28	28	0
+Collinsella	TC	28	24	4
+Sutterella	DBP	28	22	6
+Streptococcus vestibularis	TC	28	24	4
+Blautia_A_141780	IL_6	28	21	7
+Oliverpabstia	Insulin	28	14	14
+Dysosmobacter	Resistin	28	26	2
+Eubacterium_G ventriosum	WBC	28	20	8
+Parabacteroides_B_862066 distasonis	SBP	28	25	3
+Odoribacter splanchnicus	Insulin	28	21	7
+Oliverpabstia	TNF_alpha	28	14	14
+Vescimonas	FFA	28	22	6
+Coprococcus_A_187866 catus	Insulin	28	20	8
+Eubacterium_I	PWV_L	28	20	8
+Prevotella stercorea	Platelet	28	11	17
+Sutterella	PWV_R	28	22	6
+Alistipes_A_871400 shahii	TNF_alpha	28	20	8
+Blautia_A_141781 obeum	BMI	28	25	3
+Oliverpabstia	IL_6	28	14	14
+Dorea_A longicatena	SBP	28	25	3
+Alistipes_A_871400	Body_fat_mass	28	24	4
+Dorea_A longicatena	FFA	28	25	3
+Ruminococcus_C_58660 callidus	WBC	28	12	16
+Eggerthella	Erythropoietin	28	19	9
+Oliverpabstia	Lymphocyte	28	14	14
+Anaerobutyricum	Insulin	28	27	1
+Ruminococcus_C_58660 callidus	Resistin	28	12	16
+Clostridium_AQ	Glucose	28	18	10
+Sutterella wadsworthensis_A_565869	Lymphocyte	28	20	8
+Faecousia	VO2peak	28	18	10
+Anaerotignum_189125	TNF_alpha	28	22	6
+Acetatifactor	DBP	28	23	5
+Paraprevotella	VO2peak	28	11	17
+Alistipes_A_871400 putredinis	FFA	28	18	10
+Faecalibacterium prausnitzii_C_71358	Skeletal_muscle_mass	28	25	3
+Ruminiclostridium_E	PWV_R	28	12	16
+Ruminiclostridium_E siraeum	PWV_R	28	12	16
+Anaerobutyricum soehngenii	Glucose	28	12	16
+Pseudobutyricicoccus	VO2peak	28	16	12
+Bariatricus	Waist_circumference	28	19	9
+Butyricimonas	Insulin	28	19	9
+Porcincola	FMD	28	23	5
+Fusicatenibacter	Insulin	28	27	1
+Parabacteroides_B_862066 distasonis	Leptin	28	25	3
+Eubacterium_G	Erythropoietin	28	26	2
+Barnesiella intestinihominis	Muscle_mass	28	11	17
+Phocaeicola_A_858004 vulgatus	LDL	28	24	4
+Agathobacter faecis	SBP	28	21	7
+Ruminococcus_C_58660	WBC	28	22	6
+Roseburia inulinivorans	TC	28	20	8
+Blautia_A_141780	TNF_alpha	28	21	7
+Butyricimonas virosa	PWV_L	28	10	18
+Bifidobacterium_388775	Basophil	28	25	3
+Coprococcus_A_121497	Grip_strength_R	28	10	18
+Turicibacter	Adiponectin	28	16	12
+Eubacterium_I	PWV_R	28	20	8
+Fusicatenibacter saccharivorans	Erythropoietin	28	27	1
+Clostridium_Q_135822 fessum	IL_6	28	24	4
+Porcincola	IL_6	28	23	5
+Fusicatenibacter saccharivorans	Insulin	28	27	1
+Klebsiella_724518	RBC	28	13	15
+Parabacteroides_B_862066 merdae	Monocyte	28	21	7
+Bifidobacterium bifidum	Waist_circumference	28	14	14
+Roseburia inulinivorans	LDL	28	21	7
+Bifidobacterium pseudocatenulatum	Erythropoietin	28	22	6
+Collinsella	FMD	28	26	2
+Ventrimonas	Grip_strength_R	28	25	3
+Alistipes_A_871404 indistinctus	Basophil	28	12	16
+Alistipes_A_871404 ihumii	TG	28	14	14
+Onthenecus	DBP	28	17	11
+Intestinibacter	WBC	28	19	9
+Alistipes_A_871400 shahii	TC	28	18	10
+Dorea_A	FFA	28	28	0
+Faecalimonas	Body_fat_pct	28	10	18
+Erysipelatoclostridium	FFA	28	20	8
+Blautia_A_141780	FMD	28	21	7
+Eisenbergiella	Grip_strength_R	28	22	6
+Porcincola	Platelet	28	23	5
+Romboutsia_B	Lymphocyte	28	27	1
+Oliverpabstia	WBC	28	14	14
+Sellimonas intestinalis	FFA	28	12	16
+Negativibacillus massiliensis	TNF_alpha	28	18	10
+Negativibacillus	TNF_alpha	28	18	10
+Bifidobacterium bifidum	Basophil	28	12	16
+Clostridium_AQ innocuum	Erythropoietin	28	19	9
+Bariatricus	Muscle_mass	28	19	9
+Oliverpabstia	Muscle_mass	28	14	14
+Clostridium_AQ	Erythropoietin	28	19	9
+Oliverpabstia	Body_fat_mass	28	14	14
+Butyricimonas	Platelet	28	19	9
+Acetatifactor	LDL	28	22	6
+Oliverpabstia	Body_fat_pct	28	14	14
+Porcincola	CRP	28	11	17
+Lachnospira eligens	Glucose	28	25	3
+Phocaeicola_A_858004 coprocola	Grip_strength_R	28	10	18
+Klebsiella_724518	Hb	28	13	15
+Fusicatenibacter	Erythropoietin	28	27	1
+Ruminococcus_D bicirculans	Hb	28	21	7
+Ruminococcus_D	Hb	28	21	7
+Ruminococcus_C_58660	IL_6	28	22	6
+Alistipes_A_871400 shahii	VO2peak	28	20	8
+Gemmiger_A_73129	DBP	28	27	1
+Klebsiella_724518	Erythropoietin	28	13	15
+Sellimonas	FFA	28	12	16
+Roseburia	Monocyte	28	27	1
+Faecalibacillus intestinalis	Platelet	28	18	10
+Streptococcus	FFA	28	27	1
+Limivivens	FMD	28	22	6
+Prevotella stercorea	Erythropoietin	28	11	17
+Ruminococcus_D	Hct	28	21	7
+Ruminococcus_D bicirculans	Hct	28	21	7
+Gemmiger_A_73129 qucibialis	Weight	28	21	7
+Bacteroides_H uniformis	Waist_circumference	28	26	2
+Agathobacter_164117	TNF_alpha	28	26	2
+Romboutsia_B	Body_fat_pct	28	27	1
+Bacteroides_H	TNF_alpha	28	28	0
+Gemmiger_A_73129 qucibialis	BMI	28	21	7
+Romboutsia_B	Body_fat_mass	28	27	1
+Butyricimonas	Waist_circumference	28	18	10
+Vescimonas	HDL	28	21	7
+Acetatifactor	Waist_circumference	28	22	6
+Lachnospira	Resistin	28	27	1
+Vescimonas	TNF_alpha	28	22	6
+Paraprevotella clara	Fibrinogen	28	11	17
+Eubacterium_J plexicaudatum	FFA	28	11	17
+Romboutsia_B ilealis	Body_fat_pct	28	27	1
+Eubacterium_J	FFA	28	11	17
+Bacteroides_H fragilis	Fibrinogen	28	17	11
+Bifidobacterium longum	TNF_alpha	28	24	4
+Barnesiella	PWV_R	28	11	17
+Alistipes_A_871400 onderdonkii	DBP	28	19	9
+Veillonella_A	Leptin	28	16	12
+Bariatricus	WBC	28	19	9
+Onthenecus	Platelet	28	17	11
+Parabacteroides_B_862066 merdae	Lymphocyte	28	21	7
+Phocaeicola_A_858004 coprocola	Glucose	28	11	17
+Fimenecus	Resistin	28	16	12
+Escherichia_710834	Adiponectin	28	26	2
+Romboutsia_B ilealis	Body_fat_mass	28	27	1
+Blautia_A_141781	Body_fat_pct	28	28	0
+Pseudobutyricicoccus	IL_6	28	16	12
+Oliverpabstia	Skeletal_muscle_mass	28	13	15
+Oliverpabstia	VO2peak	28	14	14
+Acetatifactor	BMI	28	23	5
+Evtepia gabavorous	FFA	28	23	5
+Porcincola	Skeletal_muscle_mass	28	21	7
+Bacteroides_H uniformis	HDL	28	26	2
+Faecalibacterium	WBC	28	28	0
+Ruminococcus_E	HDL	28	23	5
+Butyricimonas faecihominis	WBC	28	14	14
+Bacteroides_H cellulosilyticus	FMD	28	15	13
+Phocaeicola_A_858004 vulgatus	Adiponectin	28	24	4
+Acetatifactor	Weight	28	23	5
+Copromonas	Insulin	28	26	2
+Bacteroides_H fragilis	Grip_strength_R	28	16	12
+Ruminococcus_D bicirculans	Adiponectin	28	21	7
+Lachnospira rogosae_A	Glucose	28	26	2
+Blautia_A_141781 caecimuris	Lymphocyte	28	13	15
+Prevotella stercorea	Eosinophil	28	10	18
+Klebsiella_724518	Leptin	28	13	15
+Escherichia_710834	Muscle_mass	28	26	2
+Ruminococcus_E	FMD	28	24	4
+Butyricimonas faecihominis	IL_6	28	14	14
+Escherichia_710834	Eosinophil	28	24	4
+Prevotella stercorea	SBP	28	11	17
+Coprococcus_A_121497	Muscle_mass	28	10	18
+Phocaeicola_A_858004 plebeius	Glucose	28	14	14
+Dorea_A	Erythropoietin	28	28	0
+Paraprevotella	Fibrinogen	28	11	17
+Haemophilus_D_735815	Leptin	28	19	9
+Blautia_A_141781	Body_fat_mass	28	28	0
+Pseudobutyricicoccus	PWV_L	28	16	12
+Bacteroides_H cellulosilyticus	Monocyte	28	15	13
+Phocaeicola_A_858004	Glucose	28	25	3
+Intestinibacter	IL_6	28	19	9
+Angelakisella	HDL	28	10	18
+Lachnospira rogosae_A	CRP	28	14	14
+Lachnospira rogosae_A	Monocyte	28	27	1
+Bacteroides_H stercoris	HbA1c	28	12	16
+Ruminococcus_C_58660 callidus	IL_6	28	12	16
+Butyribacter	Grip_strength_R	28	11	17
+Bariatricus	FFA	28	19	9
+Escherichia_710834	DBP	28	26	2
+Roseburia	Leptin	28	27	1
+Vescimonas coprocola	Glucose	28	14	14
+Barnesiella intestinihominis	LDL	28	11	17
+Collinsella	Leptin	28	26	2
+Alistipes_A_871400	TG	28	24	4
+Eubacterium_I	Muscle_mass	28	20	8
+Phocaeicola_A_858004	WBC	28	26	2
+Bifidobacterium_388775	Muscle_mass	28	28	0
+Collinsella	DBP	28	26	2
+Agathobaculum butyriciproducens	Basophil	28	23	5
+Klebsiella_724518	Resistin	28	13	15
+Ruminiclostridium_E	Resistin	28	12	16
+Lachnospira eligens	Skeletal_muscle_mass	28	24	4
+Streptococcus parasanguinis	TNF_alpha	28	16	12
+Anaerostipes hadrus	FFA	28	27	1
+Collinsella	Adiponectin	28	26	2
+Barnesiella intestinihominis	PWV_R	28	11	17
+Parasutterella	DBP	28	15	13
+Clostridium_Q_135822 fessum	WBC	28	24	4
+Ruminococcus_D	Adiponectin	28	21	7
+Parabacteroides_B_862066 merdae	PWV_R	28	21	7
+Blautia_A_141781 faecis	FFA	28	28	0
+Clostridium_AQ	DBP	28	19	9
+Butyribacter	IL_6	28	11	17
+Blautia_A_141781 obeum	RBC	28	25	3
+Parasutterella	TG	28	15	13
+Alloprevotella	TG	28	10	18
+Fimenecus	WBC	28	16	12
+Klebsiella_724518	Hct	28	13	15
+Ruminiclostridium_E siraeum	Resistin	28	12	16
+Acetatifactor	Eosinophil	28	21	7
+Alistipes_A_871400	FFA	28	24	4
+Parabacteroides_B_862066 distasonis	VO2peak	28	25	3
+Eubacterium_G	WBC	28	26	2
+Streptococcus vestibularis	Platelet	28	26	2
+Ruminococcus_E	Hct	28	24	4
+Clostridium_AQ innocuum	Fibrinogen	28	18	10
+Lachnospira	TG	28	27	1
+Parabacteroides_B_862066	FMD	28	27	1
+Porcincola	TNF_alpha	28	23	5
+Lachnospira rogosae_A	RBC	28	27	1
+Butyricimonas virosa	HbA1c	28	10	18
+Lachnospira eligens	VO2peak	28	26	2
+Phascolarctobacterium_A	BMI	28	22	6
+Phascolarctobacterium_A	Weight	28	22	6
+Lachnospira	Leptin	28	27	1
+Lachnospira	FFA	28	27	1
+Anaerostipes	FFA	28	28	0
+Clostridium_T	Adiponectin	28	23	5
+Lachnospira rogosae_A	Eosinophil	28	25	3
+Phocaeicola_A_858004 vulgatus	Hct	28	24	4
+Gemmiger_A_73129 qucibialis	WBC	28	21	7
+Clostridium ramosum	FFA	28	19	9
+Klebsiella_724518	IL_6	28	13	15
+Clostridium ramosum	RBC	28	19	9
+Clostridium_T	CRP	28	10	18
+Bacteroides_H caccae	Insulin	28	21	7
+Blautia_A_141781 obeum	Lymphocyte	28	25	3
+Klebsiella_724518	TG	28	13	15
+Ruminococcus_E	Hb	28	24	4
+Odoribacter_865974	Waist_circumference	28	20	8
+Clostridium_AQ	Fibrinogen	28	18	10
+Mediterraneibacter_A_155507 torques	TG	28	22	6
+Intestinibacter	Monocyte	28	19	9
+Ruminococcus_E	Fibrinogen	28	23	5
+Phocaeicola_A_858004 plebeius	Monocyte	28	14	14
+Romboutsia_B	Waist_circumference	28	26	2
+Haemophilus_D_735815	TNF_alpha	28	19	9
+Pseudobutyricicoccus	Lymphocyte	28	16	12
+Eubacterium_J	LDL	28	10	18
+Prevotella copri	Muscle_mass	28	19	9
+Klebsiella_724518	Skeletal_muscle_mass	28	11	17
+Escherichia_710834	PWV_L	28	26	2
+Alistipes_A_871400 shahii	Lymphocyte	28	20	8
+Bilophila	Resistin	28	25	3
+Prevotella stercorea	Glucose	28	10	18
+Lachnospira eligens	BMI	28	26	2
+Bilophila wadsworthia	Resistin	28	25	3
+Lachnospira eligens	Weight	28	26	2
+Alistipes_A_871400 shahii	HbA1c	28	19	9
+Eisenbergiella	Resistin	28	22	6
+Blautia_A_141781 caecimuris	Adiponectin	28	13	15
+Alistipes_A_871400 shahii	IL_6	28	20	8
+Alistipes_A_871404 indistinctus	FFA	28	13	15
+Klebsiella_724518	PWV_R	28	13	15
+Bifidobacterium pseudocatenulatum	Muscle_mass	28	22	6
+Lachnospira eligens	Muscle_mass	28	26	2
+Ruminococcus_E	DBP	28	24	4
+Blautia_A_141781 caecimuris	TNF_alpha	28	13	15
+Alistipes_A_871400 communis	Waist_circumference	28	11	17
+Gemmiger_A_73129 qucibialis	Resistin	28	21	7
+Enterococcus_B	Hb	28	13	15
+Limivicinus	TNF_alpha	28	17	11
+Blautia_A_141781 caecimuris	PWV_L	28	13	15
+Bacteroides_H caccae	FMD	28	21	7
+Parabacteroides_B_862066 merdae	Glucose	28	20	8
+Mediterraneibacter_A_155507 torques	TNF_alpha	28	22	6
+Faecalibacillus	Waist_circumference	28	19	9
+Bacteroides_H uniformis	LDL	28	26	2
+Clostridium_AQ innocuum	DBP	28	19	9
+Phocaeicola_A_858004 plebeius	Resistin	28	14	14
+Limivicinus	Fibrinogen	28	16	12
+Ruminococcus_E	Leptin	28	24	4
+Lachnospira eligens	Body_fat_pct	28	26	2
+Erysipelatoclostridium	RBC	28	20	8
+Parabacteroides_B_862066 merdae	TNF_alpha	28	21	7
+Bifidobacterium bifidum	HbA1c	28	13	15
+Faecalimonas	Erythropoietin	28	10	18
+Faecalimonas	TNF_alpha	28	10	18
+Lawsonibacter asaccharolyticus	Basophil	28	18	10
+Acetatifactor	HDL	28	22	6
+Parabacteroides_B_862066 distasonis	Eosinophil	28	23	5
+Ruminococcus_C_58660 callidus	TG	28	12	16
+Vescimonas coprocola	FFA	28	15	13
+Lachnospira	Skeletal_muscle_mass	28	25	3
+Alistipes_A_871400 communis	VO2peak	28	12	16
+Klebsiella_724518	PWV_L	28	13	15
+Butyricimonas faecihominis	TNF_alpha	28	14	14
+Blautia_A_141781 obeum	Skeletal_muscle_mass	28	23	5
+Vescimonas coprocola	Eosinophil	28	15	13
+Ruminococcus_E	SBP	28	24	4
+Dysosmobacter welbionis	TNF_alpha	28	25	3
+Ventrimonas	FMD	28	26	2
+Romboutsia_B ilealis	Waist_circumference	28	26	2
+Bacteroides_H uniformis	FFA	28	27	1
+Blautia_A_141780	WBC	28	21	7
+Bacteroides_H thetaiotaomicron	Resistin	28	26	2
+Clostridium_AQ	HbA1c	28	17	11
+Prevotella stercorea	Resistin	28	11	17
+Lachnospira eligens	SBP	28	26	2
+Anaerotignum faecicola	Muscle_mass	28	18	10
+Alistipes_A_871400 communis	DBP	28	12	16
+Klebsiella_724518	Fibrinogen	28	12	16
+Gemmiger_A_73129 qucibialis	HDL	28	20	8
+Blautia_A_141781 obeum	WBC	28	25	3
+Bilophila	WBC	28	25	3
+Agathobacter rectalis	CRP	28	12	16
+Bilophila	Waist_circumference	28	24	4
+Lachnospira eligens	TNF_alpha	28	26	2
+Ruminococcus_E	VO2peak	28	24	4
+Alistipes_A_871400 shahii	WBC	28	20	8
+Lachnospira	Body_fat_pct	28	27	1
+Eubacterium_I	Hb	28	20	8
+Phocaeicola_A_858004 plebeius	PWV_R	28	14	14
+Coprobacter	PWV_R	28	10	18
+Klebsiella_724518	Grip_strength_R	28	13	15
+Alistipes_A_871400 shahii	FMD	28	20	8
+Bilophila wadsworthia	Waist_circumference	28	24	4
+Lachnospira eligens	Resistin	28	26	2
+Odoribacter splanchnicus	Waist_circumference	28	20	8
+Blautia_A_141781 caecimuris	SBP	28	13	15
+Blautia_A_141781 obeum	Muscle_mass	28	25	3
+Agathobaculum butyriciproducens	LDL	28	25	3
+Bacteroides_H uniformis	Leptin	28	27	1
+Clostridium_AQ innocuum	HbA1c	28	17	11
+Prevotella copri	TNF_alpha	28	19	9
+Parabacteroides_B_862066 merdae	Eosinophil	28	19	9
+Coprococcus_A_187866 catus	Leptin	28	20	8
+Blautia_A_141781 obeum	Platelet	28	25	3
+Ruthenibacterium	Lymphocyte	28	23	5
+Blautia_A_141781 obeum	Adiponectin	28	25	3
+Blautia_A_141780	TG	28	21	7
+Bifidobacterium longum	LDL	28	23	5
+Escherichia_710834	Fibrinogen	28	25	3
+Paraprevotella clara	IL_6	28	11	17
+Lachnospira rogosae_A	Skeletal_muscle_mass	28	25	3
+Phocaeicola_A_858004 vulgatus	Basophil	28	22	6
+Lachnospira eligens	PWV_L	28	26	2
+Phocaeicola_A_858004 vulgatus	Muscle_mass	28	24	4
+Bifidobacterium bifidum	RBC	28	14	14
+Evtepia gabavorous	TNF_alpha	28	23	5
+Barnesiella	LDL	28	11	17
+Lachnospira rogosae_A	Fibrinogen	28	26	2
+Fusicatenibacter saccharivorans	FMD	28	27	1
+Vescimonas	Muscle_mass	28	22	6
+Schaedlerella glycyrrhizinilytica_A	TNF_alpha	28	11	17
+Bacteroides_H uniformis	WBC	28	27	1
+Klebsiella_724518	HbA1c	28	13	15
+Lachnospira eligens	Hct	28	26	2
+Phocaeicola_A_858004 vulgatus	Hb	28	24	4
+Mediterraneibacter_A_155507	Lymphocyte	28	27	1
+Sutterella wadsworthensis_A_565869	TNF_alpha	28	20	8
+Lachnospira eligens	Hb	28	26	2
+Clostridium_T	TNF_alpha	28	23	5
+Ruminococcus_E	IL_6	28	24	4
+Lachnospira eligens	FFA	28	26	2
+Lachnospira eligens	PWV_R	28	26	2
+Eubacterium_G ventriosum	Resistin	28	20	8
+Alistipes_A_871404	DBP	28	18	10
+Fusicatenibacter	FMD	28	27	1
+Bariatricus	Lymphocyte	28	19	9
+Ruminococcus_C_58660	Skeletal_muscle_mass	28	20	8
+Klebsiella_724518	TNF_alpha	28	13	15
+Eubacterium_R	Leptin	28	13	15
+Coprococcus_A_121497	Adiponectin	28	10	18
+Barnesiella	FMD	28	11	17
+Ruthenibacterium lactatiformans	TNF_alpha	28	22	6
+Bacteroides_H uniformis	Skeletal_muscle_mass	28	25	3
+Phocaeicola_A_858004 plebeius	Waist_circumference	28	13	15
+Klebsiella_724518	HDL	28	13	15
+Roseburia hominis	Fibrinogen	28	17	11
+Acutalibacter	Hb	28	11	17
+Barnesiella	Monocyte	28	11	17
+Alistipes_A_871404 indistinctus	Monocyte	28	13	15
+Phocaeicola_A_858004 vulgatus	IL_6	28	24	4
+Ruthenibacterium lactatiformans	Lymphocyte	28	22	6
+Klebsiella_724518	DBP	28	13	15
+Onthenecus	HbA1c	28	16	12
+Streptococcus	Resistin	28	27	1
+Clostridium_AQ innocuum	BMI	28	19	9
+Negativibacillus massiliensis	Muscle_mass	28	18	10
+Lachnospira	TNF_alpha	28	27	1
+Lachnospira	PWV_R	28	27	1
+Acutalibacter	Hct	28	11	17
+Lachnospira	SBP	28	27	1
+Lachnospira rogosae_A	Leptin	28	27	1
+Vescimonas coprocola	PWV_R	28	15	13
+Angelakisella massiliensis	PWV_L	28	10	18
+Roseburia hominis	HbA1c	28	15	13
+Sutterella	Leptin	28	22	6
+Phocaeicola_A_858004 coprocola	Resistin	28	11	17
+Bacteroides_H ovatus	LDL	28	24	4
+Negativibacillus	Muscle_mass	28	18	10
+Fusicatenibacter saccharivorans	Fibrinogen	28	26	2
+Parabacteroides_B_862066 merdae	Hb	28	21	7
+Blautia_A_141781 obeum	IL_6	28	25	3
+Ruthenibacterium	DBP	28	23	5
+Parabacteroides_B_862066 merdae	Adiponectin	28	21	7
+Blautia_A_141781 obeum	LDL	28	24	4
+Lachnospira rogosae_A	DBP	28	27	1
+Lawsonibacter asaccharolyticus	Waist_circumference	28	19	9
+Lachnospira	HbA1c	28	24	4
+Lachnospira	FMD	28	27	1
+Escherichia_710834	Hb	28	26	2
+Blautia_A_141781 obeum	TNF_alpha	28	25	3
+Streptococcus	LDL	28	26	2
+Anaerobutyricum soehngenii	Waist_circumference	28	12	16
+Lachnospira	PWV_L	28	27	1
+Ruminococcus_D	Skeletal_muscle_mass	28	19	9
+Enterococcus_B	FFA	28	13	15
+Eubacterium_I	Monocyte	28	20	8
+Ruminococcus_E	TNF_alpha	28	24	4
+Bifidobacterium longum	FMD	28	24	4
+Eubacterium_I	RBC	28	20	8
+Angelakisella	PWV_L	28	10	18
+Ruminococcus_D bicirculans	Skeletal_muscle_mass	28	19	9
+Phocea	TNF_alpha	28	21	7
+Sutterella wadsworthensis_A_565869	Muscle_mass	28	20	8
+Bifidobacterium longum	VO2peak	28	24	4
+Dorea_A formicigenerans	TG	28	22	6
+Lachnospira	Adiponectin	28	27	1
+Ruminococcus_D bicirculans	CRP	28	10	18
+Blautia_A_141781 faecis	Skeletal_muscle_mass	28	26	2
+Bacteroides_H caccae	TG	28	21	7
+Butyribacter	VO2peak	28	11	17
+Faecalimonas	Lymphocyte	28	10	18
+Lachnospira	IL_6	28	27	1
+Enterocloster	BMI	28	28	0
+Enterocloster	Weight	28	28	0
+Ruminococcus_E	BMI	28	24	4
+Ruminococcus_E	PWV_R	28	24	4
+Clostridium_AQ	PWV_L	28	19	9
+Escherichia_710834	Hct	28	26	2
+Fimenecus	TG	28	16	12
+Blautia_A_141781 obeum	SBP	28	25	3
+Bifidobacterium longum	Basophil	28	21	7
+Porcincola	Leptin	28	23	5
+Clostridium_AQ innocuum	PWV_L	28	19	9
+Bifidobacterium longum	IL_6	28	24	4
+Ruminococcus_D	CRP	28	10	18
+Lachnospira eligens	Fibrinogen	28	25	3
+Ruminococcus_E	Glucose	28	23	5
+Ruthenibacterium	TNF_alpha	28	23	5
+Ruminococcus_E	Weight	28	24	4
+Lachnospira rogosae_A	Weight	28	27	1
+Eubacterium_I	SBP	28	20	8
+Blautia_A_141780	VO2peak	28	21	7
+Alistipes_A_871400 shahii	Muscle_mass	28	20	8
+Lachnoclostridium_B	WBC	28	18	10
+Lachnospira rogosae_A	BMI	28	27	1
+Lachnospira	RBC	28	27	1
+Ruminococcus_E	Resistin	28	24	4
+Blautia_A_141781 obeum	VO2peak	28	25	3
+Klebsiella_724518	LDL	28	13	15
+Copromorpha	Muscle_mass	28	22	6
+Lachnospira eligens	Waist_circumference	28	25	3
+Porcincola	Muscle_mass	28	23	5
+Escherichia_710834	PWV_R	28	26	2
+Lachnospira eligens	Body_fat_mass	28	26	2
+Collinsella	LDL	28	25	3
+Lachnospira rogosae_A	IL_6	28	27	1
+Acetatifactor	Lymphocyte	28	23	5
+Phocaeicola_A_858004 vulgatus	CRP	28	11	17
+Phocaeicola_A_858004 vulgatus	FMD	28	24	4
+Lachnospira eligens	RBC	28	26	2
+Phocaeicola_A_858004 vulgatus	Lymphocyte	28	24	4
+Lachnospira	Weight	28	27	1
+Ruminococcus_C_58660	Muscle_mass	28	22	6
+Bifidobacterium adolescentis	TG	28	16	12
+Ruminococcus_E	CRP	28	12	16
+Blautia_A_141781 massiliensis	Skeletal_muscle_mass	28	22	6
+Acetatifactor	TNF_alpha	28	23	5
+Ruthenibacterium lactatiformans	DBP	28	22	6
+Intestinibacter	HDL	28	18	10
+Blautia_A_141781 obeum	Leptin	28	25	3
+Ruminococcus_E	Skeletal_muscle_mass	28	23	5
+Parabacteroides_B_862066 merdae	Hct	28	21	7
+Lachnospira rogosae_A	SBP	28	27	1
+Lachnospira	Hct	28	27	1
+Bacteroides_H cellulosilyticus	Hb	28	15	13
+Blautia_A_141781 obeum	HbA1c	28	22	6
+Ruminococcus_E	TG	28	24	4
+Bacteroides_H cellulosilyticus	Resistin	28	15	13
+Alistipes_A_871400 shahii	RBC	28	20	8
+Phocaeicola_A_858004	HDL	28	25	3
+Lachnospira eligens	DBP	28	26	2
+Lachnospira rogosae_A	Muscle_mass	28	27	1
+Blautia_A_141781 obeum	TG	28	25	3
+Erysipelatoclostridium	Resistin	28	20	8
+Lachnospira	LDL	28	26	2
+Alistipes_A_871400 shahii	Leptin	28	20	8
+Clostridium_AQ	WBC	28	19	9
+Gemmiger_A_73129	TG	28	27	1
+Lachnospira	BMI	28	27	1
+Escherichia_710834	BMI	28	26	2
+Butyribacter	Body_fat_mass	28	11	17
+Paraprevotella clara	LDL	28	10	18
+Clostridium_AQ	Lymphocyte	28	19	9
+Lachnospira rogosae_A	Adiponectin	28	27	1
+Barnesiella intestinihominis	Monocyte	28	11	17
+Coprococcus_A_121497	FMD	28	10	18
+Klebsiella_724518	VO2peak	28	13	15
+Clostridium_AQ	BMI	28	19	9
+Faecalibacterium	Monocyte	28	28	0
+Clostridium_AQ innocuum	TNF_alpha	28	19	9
+Alistipes_A_871400 shahii	TG	28	20	8
+Ruthenibacterium	PWV_L	28	23	5
+Clostridium ramosum	Resistin	28	19	9
+Lachnospira	DBP	28	27	1
+Anaerotruncus	SBP	28	16	12
+Sutterella	Muscle_mass	28	22	6
+Angelakisella	PWV_R	28	10	18
+Bacteroides_H cellulosilyticus	Leptin	28	15	13
+Lachnospira rogosae_A	VO2peak	28	27	1
+Parabacteroides_B_862066 merdae	LDL	28	20	8
+Clostridium_AQ	TNF_alpha	28	19	9
+Barnesiella intestinihominis	FMD	28	11	17
+Bifidobacterium adolescentis	Skeletal_muscle_mass	28	14	14
+Phocaeicola_A_858004 plebeius	HDL	28	13	15
+Eubacterium_G	FFA	28	26	2
+Ruthenibacterium lactatiformans	Skeletal_muscle_mass	28	21	7
+Clostridium ramosum	SBP	28	19	9
+Ruminococcus_E	Muscle_mass	28	24	4
+Vescimonas coprocola	Monocyte	28	15	13
+Lachnospira	Hb	28	27	1
+Alistipes_A_871400 shahii	Hct	28	20	8
+Blautia_A_141780	Muscle_mass	28	21	7
+Escherichia_710834	Weight	28	26	2
+Phocea	Hb	28	21	7
+Klebsiella_724518	Muscle_mass	28	13	15
+Phocea	Hct	28	21	7
+Alistipes_A_871400 shahii	Adiponectin	28	20	8
+Alistipes_A_871400 shahii	PWV_R	28	20	8
+Ruminococcus_E	RBC	28	24	4
+Klebsiella_724518	SBP	28	13	15
+Clostridium_AQ innocuum	PWV_R	28	19	9
+Blautia_A_141781 obeum	Fibrinogen	28	24	4
+Lachnospira	Lymphocyte	28	27	1
+Alistipes_A_871400 shahii	Fibrinogen	28	19	9
+Alistipes_A_871400 shahii	Skeletal_muscle_mass	28	18	10
+Acetatifactor	HbA1c	28	20	8
+Lachnospira eligens	Leptin	28	26	2
+Bacteroides_H cellulosilyticus	Hct	28	15	13
+Lachnospira eligens	TG	28	26	2
+Escherichia_710834	SBP	28	26	2
+Lachnospira	CRP	28	14	14
+Phocaeicola_A_858004 vulgatus	WBC	28	24	4
+Alistipes_A_871400 shahii	SBP	28	20	8
+Phocea	Lymphocyte	28	21	7
+Borkfalkia	Skeletal_muscle_mass	28	12	16
+Lachnospira	VO2peak	28	27	1
+Lachnospira eligens	LDL	28	25	3
+Bacteroides_H cellulosilyticus	BMI	28	15	13
+Alistipes_A_871400 shahii	Resistin	28	20	8
+Lachnospira rogosae_A	Hb	28	27	1
+Lachnospira rogosae_A	Hct	28	27	1
+Alistipes_A_871404	VO2peak	28	18	10
+Lachnospira	Fibrinogen	28	26	2
+Blautia_A_141781 obeum	Waist_circumference	28	24	4
+Lachnospira rogosae_A	PWV_R	28	27	1
+Angelakisella massiliensis	PWV_R	28	10	18
+Blautia_A_141781 faecis	Muscle_mass	28	28	0
+Agathobacter rectalis	VO2peak	28	23	5
+Phocaeicola_A_858004	Leptin	28	26	2
+Bacteroides_H stercoris	Leptin	28	14	14
+Paraprevotella	LDL	28	10	18
+Clostridium_T	Weight	28	23	5
+Alistipes_A_871400 shahii	Hb	28	20	8
+Bacteroides_H cellulosilyticus	Weight	28	15	13
+Clostridium_T	BMI	28	23	5
+Phocaeicola_A_858004 plebeius	Leptin	28	14	14
+Faecousia	TNF_alpha	28	18	10
+Phocaeicola_A_858004 vulgatus	Weight	28	24	4
+Ruthenibacterium	Skeletal_muscle_mass	28	22	6
+Porcincola	Fibrinogen	28	23	5
+Phocaeicola_A_858004 plebeius	Skeletal_muscle_mass	28	12	16
+Ruminococcus_E	HbA1c	28	21	7
+Lachnospira eligens	FMD	28	26	2
+Lachnospira eligens	HbA1c	28	24	4
+Phocaeicola_A_858004 vulgatus	BMI	28	24	4
+Eubacterium_I	VO2peak	28	20	8
+Lachnospira rogosae_A	FMD	28	27	1
+Lachnospira	Muscle_mass	28	27	1
+Ruminococcus_E	Monocyte	28	24	4
+Alistipes_A_871400 shahii	FFA	28	20	8
+Lachnospira rogosae_A	HbA1c	28	24	4
+Eubacterium_G	Body_fat_pct	28	26	2

@@ -1,0 +1,120 @@
+---
+title: "Figure 4: coupling of microbial and clinical changes in exercisers"
+subtitle: "R reproduction edition, stage 4"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    df_print: paged
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE, dpi = 200)
+# This notebook only loads results. Run run_stage4.R once before knitting.
+source("../scripts/00_setup.R", local = knitr::knit_global())
+SAVE_PANELS <- FALSE
+source("../scripts/17_figure4_panels.R", local = knitr::knit_global())
+```
+
+## What this notebook shows
+
+| Script | What it does | Panel |
+|---|---|---|
+| `scripts/13_screen.R` | C_w and partial Spearman of the changes for 181 taxa x 39 clinical variables | 4A, 4B |
+| `scripts/14_screen_permutation.R` | within-arm permutation: agreement beyond the shared response to exercise | 4B, text |
+| `scripts/15_carriers.R` | carriers-only statistics; the displayed pairs | 4C, 4D |
+| `scripts/16_kleb_copro.R` | insulin change by baseline carriage of two low-prevalence taxa | 4E |
+
+```{r check, echo=FALSE, comment=""}
+f <- file.path(LOG_DIR, "stage4_check.txt")
+if (file.exists(f)) cat(readLines(f, encoding = "UTF-8"), sep = "\n") else cat("stage4_check.txt not found; run run_stage4.R")
+```
+
+## Two statistics per pair
+
+Every pair consists of one taxon and one clinical variable, and each of the 28 exercisers
+contributes two changes (week 12 minus baseline).
+
+**C_w** asks whether the two variables move in the same direction within a woman. Each woman
+counts +1 (same direction) or -1 (opposite), weighted by how large her two changes are relative
+to the typical change of each variable. C_w runs from -1 to 1. Its P comes from a sign-flip
+test: if the two directions were unrelated, each woman's sign would be + or - with equal chance.
+
+**Delta-rho** asks whether a larger change in one accompanies a larger change in the other. It
+is the partial Spearman correlation of the two changes given age, baseline BMI and arm.
+
+A pair is called a consensus pair when both have P < 0.05 and the same sign.
+
+```{r counts}
+T <- SCR$T; a <- T$assessable == "True"
+c(pairs = nrow(T), assessable = sum(a), C_w_P_below_0.05 = sum(T$P_C[a] < 0.05), delta_rho_P_below_0.05 = sum(T$P_delta[a] < 0.05, na.rm = TRUE),
+  consensus = sum(T$consensus == "True"), consensus_with_exact_sign_flip_P = sum(T$consensus_exact == "True"))
+```
+
+The paper used a Monte-Carlo sign-flip test. The exact test (all sign patterns enumerated) is
+also computed here; the two P values differ by less than 0.006, which moves one borderline pair.
+
+## Figure 4A. The screen
+
+```{r fig4a, fig.width=110/25.4, fig.height=120/25.4}
+draw_screen()
+```
+
+## Figure 4B. The 30 strongest consensus pairs
+
+Fifteen per sign, ranked by the sum of the two -log10 P values. The diamond is the C_w that the
+two responses to exercise would produce on their own (next section).
+
+```{r fig4b, fig.width=120/25.4, fig.height=110/25.4}
+draw_key()
+```
+
+## Agreement beyond a shared response to exercise
+
+When exercise moves two variables in most women, they agree in direction even if they are
+unrelated. To tell this apart from coupling within a woman, the clinical changes were shuffled
+among the women of the same arm. E0 is the mean C_w of the shuffled data; P_perm tests the
+observed C_w against the shuffles.
+
+```{r perm}
+k <- PERM[PERM$assessable == "True" & PERM$perm_assessable == "True", ]; k <- k[order(k$P_perm), c("taxon", "variable", "n_same", "n_used", "C_w", "E0", "P_flip", "P_perm", "q_perm")]
+k[, 5:9] <- signif(k[, 5:9], 3); utils::head(k, 10)
+```
+
+The smallest possible P_perm with 99,999 shuffles is 0.00002 (no shuffle as extreme as the
+observation), so the q value of the leading pair is an upper bound.
+
+## Figure 4C-D. Single pairs among carriers
+
+Each arrow is one woman who carried the taxon at either visit and runs from the origin to her
+two changes. Arrows in the green quadrants agree in direction, arrows in the red quadrants
+disagree. Colour of the end point: arm.
+
+```{r fig4c, fig.width=55/25.4, fig.height=60/25.4}
+draw_origin("Species", "Ruthenibacterium lactatiformans", "Insulin")
+```
+
+```{r fig4d, fig.width=55/25.4, fig.height=60/25.4}
+draw_origin("Species", "Lachnospira eligens", "Monocyte")
+```
+
+All displayed pairs are written to `panels/Fig4CD_origin/`. Their statistics:
+
+```{r union}
+u <- CAR$U[, c("key", "taxon", "variable", "n_same", "n_used", "C_w", "P_exact", "rho_delta_c", "P_delta_c", "n_delta_c")]; u[, 6:9] <- signif(u[, 6:9], 3); u
+```
+
+## Figure 4E. Baseline carriage and the insulin response
+
+```{r fig4e, fig.width=150/25.4, fig.height=65/25.4}
+draw_insulin_carriage()
+```
+
+```{r kc}
+k <- KCI$KC[, c("taxon", "analysis", "group", "n_carrier", "n_non", "median_carrier", "median_non", "P", "P_global", "beta_adj", "P_adj")]
+k[, 6:11] <- signif(k[, 6:11], 3); k
+```
+
+```{r session, echo=FALSE, comment=""}
+sessionInfo()
+```

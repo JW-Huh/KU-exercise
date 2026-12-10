@@ -1,0 +1,152 @@
+key	value	source
+species.nodes	112	77_network_species_summary (θ 0.47, full)
+species.taxa	73	77_network_species_summary (θ 0.47, full)
+species.clinical	39	77_network_species_summary (θ 0.47, full)
+species.edges	176	77_network_species_summary (θ 0.47, full)
+species.taxon_taxon	88	77_network_species_summary (θ 0.47, full)
+species.clinical_clinical	30	77_network_species_summary (θ 0.47, full)
+species.taxon_clinical	58	77_network_species_summary (θ 0.47, full)
+species.negative_share	0.335	77_network_species_summary (θ 0.47, full)
+species.modules	5	77_network_species_summary (θ 0.47, full)
+species.Q	0.48	77_network_species_summary (θ 0.47, full)
+species.maintained_other	17	77_network_species_summary (θ 0.47, full)
+species.overlap_k	18	77_network_species_summary (θ 0.47, full)
+species.overlap_expected	13.9	77_network_species_summary (θ 0.47, full)
+species.overlap_P	0.15043378167914265	77_network_species_summary (θ 0.47, full)
+species.density	0.028314028314028315	graph from _net74_species.pkl
+species.mean_degree	3.142857142857143	graph
+species.components	1	graph
+species.scan.Z_Q	0.4864431687957513	75_theta_scan_species (θ 0.47)
+species.scan.ARI	0.7810605852432801	75_theta_scan_species (θ 0.47)
+species.scan.sign_consistency	0.9204545454545454	75_theta_scan_species (θ 0.47)
+species.scan.Q_signed	0.4799868697045058	75_theta_scan_species (θ 0.47)
+species.scan.resolution	0.25	75_theta_scan_species (θ 0.47)
+species.modules.pos_within	0.8803418803418803	78_partition_compare
+species.modules.neg_between	1.0	78_partition_compare
+species.modules.sign_consistency	0.9204545454545454	78_partition_compare
+species.theta0.45.edges	191	77_network_species_summary (θ 0.45, full)
+species.theta0.45.taxon_clinical	62	77_network_species_summary (θ 0.45, full)
+species.theta0.45.modules	5	77_network_species_summary (θ 0.45, full)
+species.theta0.53.edges	135	77_network_species_summary (θ 0.53, full)
+species.theta0.53.taxon_clinical	39	77_network_species_summary (θ 0.53, full)
+species.theta0.53.modules	8	77_network_species_summary (θ 0.53, full)
+species.pruned.dropped_clinical	Glucose, Weight, BMI, Body_fat_mass, Skeletal_muscle_mass, SBP, PWV_R, VO2peak, RBC, Hb, Hct, Erythropoietin	77_network_species_summary (θ 0.47, pruned)
+species.pruned.n_dropped	12	77_network_species_summary (θ 0.47, pruned)
+species.fate.clinical–clinical.lost	22	73_edge_fate/network_species_theta0.47_full
+species.fate.clinical–clinical.retained	4	73_edge_fate/network_species_theta0.47_full
+species.fate.clinical–clinical.reversed	0	73_edge_fate/network_species_theta0.47_full
+species.fate.clinical–clinical.weakened	4	73_edge_fate/network_species_theta0.47_full
+species.fate.clinical–clinical.all	30	73_edge_fate/network_species_theta0.47_full
+species.fate.clinical–clinical.maintained	8	73_edge_fate/network_species_theta0.47_full
+species.fate.taxon–clinical.lost	58	73_edge_fate/network_species_theta0.47_full
+species.fate.taxon–clinical.retained	0	73_edge_fate/network_species_theta0.47_full
+species.fate.taxon–clinical.reversed	0	73_edge_fate/network_species_theta0.47_full
+species.fate.taxon–clinical.weakened	0	73_edge_fate/network_species_theta0.47_full
+species.fate.taxon–clinical.all	58	73_edge_fate/network_species_theta0.47_full
+species.fate.taxon–clinical.maintained	0	73_edge_fate/network_species_theta0.47_full
+species.fate.taxon–taxon.lost	78	73_edge_fate/network_species_theta0.47_full
+species.fate.taxon–taxon.retained	2	73_edge_fate/network_species_theta0.47_full
+species.fate.taxon–taxon.reversed	1	73_edge_fate/network_species_theta0.47_full
+species.fate.taxon–taxon.weakened	7	73_edge_fate/network_species_theta0.47_full
+species.fate.taxon–taxon.all	88	73_edge_fate/network_species_theta0.47_full
+species.fate.taxon–taxon.maintained	9	73_edge_fate/network_species_theta0.47_full
+species.fate.all.lost	158	73_edge_fate/network_species_theta0.47_full
+species.fate.all.retained	6	73_edge_fate/network_species_theta0.47_full
+species.fate.all.reversed	1	73_edge_fate/network_species_theta0.47_full
+species.fate.all.weakened	11	73_edge_fate/network_species_theta0.47_full
+species.fate.all.all	176	73_edge_fate/network_species_theta0.47_full
+species.fate.all.maintained	17	73_edge_fate/network_species_theta0.47_full
+species.tc.theta_ge_0.8	7	80_network_top_taxon_clinical_species
+species.tc.maintained_in_controls	0	80_network_top_taxon_clinical_species
+species.tc_by_domain.Inflammation/adipokines	17 edges / 7 variables	taxon–clinical edges by clinical domain
+species.tc_by_domain.Hematology	15 edges / 10 variables	taxon–clinical edges by clinical domain
+species.tc_by_domain.Metabolic	12 edges / 8 variables	taxon–clinical edges by clinical domain
+species.tc_by_domain.Body composition	7 edges / 7 variables	taxon–clinical edges by clinical domain
+species.tc_by_domain.Cardiovascular	5 edges / 5 variables	taxon–clinical edges by clinical domain
+species.tc_by_domain.Fitness	2 edges / 2 variables	taxon–clinical edges by clinical domain
+species.insulin_partners	Ruthenibacterium lactatiformans (θ 0.92, β +0.202)	graph
+species.largest_abs_beta_tc	Ruthenibacterium lactatiformans – Insulin (β 0.202)	graph
+species.no_taxon_edge_clinical	BMI; Body fat mass; Erythropoietin; Glucose; Hemoglobin; Hematocrit; PWV (right); RBC; SBP; Skeletal muscle mass; VO2peak; Weight	graph
+genus.nodes	101	77_network_genus_summary (θ 0.45, full)
+genus.taxa	62	77_network_genus_summary (θ 0.45, full)
+genus.edges	164	77_network_genus_summary (θ 0.45, full)
+genus.taxon_clinical	48	77_network_genus_summary (θ 0.45, full)
+genus.modules	6	77_network_genus_summary (θ 0.45, full)
+genus.maintained_other	25	77_network_genus_summary (θ 0.45, full)
+genus.overlap_k	25	77_network_genus_summary (θ 0.45, full)
+genus.overlap_expected	12.1	77_network_genus_summary (θ 0.45, full)
+genus.overlap_P	0.0003527576874437964	77_network_genus_summary (θ 0.45, full)
+genus.scan.Z_Q	2.386876734891975	75_theta_scan_genus (θ 0.45)
+genus.scan.ARI	0.7953156185665125	75_theta_scan_genus (θ 0.45)
+genus.scan.sign_consistency	0.9329268292682927	75_theta_scan_genus (θ 0.45)
+genus.Ruthenibacterium_insulin_theta	0.96	graph from _net74_genus.pkl
+rule.species.theta_star	0.47	83_theta_rule_v7
+rule.species.admissible_min	0.4	83_theta_rule_v7
+rule.species.admissible_max	0.48	83_theta_rule_v7
+rule.species.nodes	112	83_theta_rule_v7
+rule.species.edges	176	83_theta_rule_v7
+rule.species.taxon_clinical	58	83_theta_rule_v7
+rule.species.n_modules	5	83_theta_rule_v7
+rule.species.ARI	0.7810605852432801	83_theta_rule_v7
+rule.species.sign_consistency	0.9204545454545454	83_theta_rule_v7
+rule.species.Z_Q	0.4864431687957513	83_theta_rule_v7
+rule.genus.theta_star	0.45	83_theta_rule_v7
+rule.genus.admissible_min	0.4	83_theta_rule_v7
+rule.genus.admissible_max	0.46	83_theta_rule_v7
+rule.genus.nodes	101	83_theta_rule_v7
+rule.genus.edges	164	83_theta_rule_v7
+rule.genus.taxon_clinical	48	83_theta_rule_v7
+rule.genus.n_modules	6	83_theta_rule_v7
+rule.genus.ARI	0.7953156185665125	83_theta_rule_v7
+rule.genus.sign_consistency	0.9329268292682927	83_theta_rule_v7
+rule.genus.Z_Q	2.386876734891975	83_theta_rule_v7
+rule.drho_species.theta_star	0.62	83_theta_rule_v7
+rule.drho_species.admissible_min	0.4	83_theta_rule_v7
+rule.drho_species.admissible_max	0.62	83_theta_rule_v7
+rule.drho_species.nodes	104	83_theta_rule_v7
+rule.drho_species.edges	151	83_theta_rule_v7
+rule.drho_species.taxon_clinical	49	83_theta_rule_v7
+rule.drho_species.n_modules	6	83_theta_rule_v7
+rule.drho_species.ARI	0.9744808727361831	83_theta_rule_v7
+rule.drho_species.sign_consistency	0.9536423841059603	83_theta_rule_v7
+rule.drho_species.Z_Q	6.039877667917399	83_theta_rule_v7
+drho.spieceasi_theta	0.47	80_spearman_vs_spieceasi
+drho.spieceasi_edges	176	80_spearman_vs_spieceasi
+drho.spieceasi_taxon_clinical	58	80_spearman_vs_spieceasi
+drho.spearman_theta	0.62	80_spearman_vs_spieceasi
+drho.spearman_nodes	104	80_spearman_vs_spieceasi
+drho.spearman_edges	151	80_spearman_vs_spieceasi
+drho.spearman_taxon_clinical	49	80_spearman_vs_spieceasi
+drho.shared	80	80_spearman_vs_spieceasi
+drho.shared_same_sign	77	80_spearman_vs_spieceasi
+drho.shared_taxon_clinical	24	80_spearman_vs_spieceasi
+drho.expected_by_chance	4.275418275418275	80_spearman_vs_spieceasi
+drho.hypergeom_P	5.122896906990875e-90	80_spearman_vs_spieceasi
+drho.spearman_modules	6	80_spearman_vs_spieceasi
+drho.spearman_Z_Q	6.039877667917399	80_spearman_vs_spieceasi
+drho.lactatiformans_insulin_theta	1.0	graph from _net74_drho_species.pkl
+centring.species.arm_diff_P_lt_0_05	3	79_arm_centring_summary_species
+centring.species.n_columns	114	79_arm_centring_summary_species
+centring.species.expected_by_chance	5.7	79_arm_centring_summary_species
+centring.species.edges_orig	176	79_arm_centring_summary_species
+centring.species.edges_centred	178	79_arm_centring_summary_species
+centring.species.shared	157	79_arm_centring_summary_species
+centring.species.shared_same_sign	149	79_arm_centring_summary_species
+centring.species.kept_share	0.8920454545454546	79_arm_centring_summary_species
+centring.species.taxon_clinical_orig	58	79_arm_centring_summary_species
+centring.species.taxon_clinical_shared	50	79_arm_centring_summary_species
+centring.species.theta_spearman_pairs_ge_0_2	0.8103573756251778	79_arm_centring_summary_species
+centring.species.module_ARI_common_nodes	0.4663513983643	79_arm_centring_summary_species
+centring.genus.arm_diff_P_lt_0_05	5	79_arm_centring_summary_genus
+centring.genus.n_columns	101	79_arm_centring_summary_genus
+centring.genus.expected_by_chance	5.1	79_arm_centring_summary_genus
+centring.genus.edges_orig	164	79_arm_centring_summary_genus
+centring.genus.edges_centred	174	79_arm_centring_summary_genus
+centring.genus.shared	151	79_arm_centring_summary_genus
+centring.genus.shared_same_sign	145	79_arm_centring_summary_genus
+centring.genus.kept_share	0.9207317073170732	79_arm_centring_summary_genus
+centring.genus.taxon_clinical_orig	48	79_arm_centring_summary_genus
+centring.genus.taxon_clinical_shared	44	79_arm_centring_summary_genus
+centring.genus.theta_spearman_pairs_ge_0_2	0.8813622355125444	79_arm_centring_summary_genus
+centring.genus.module_ARI_common_nodes	0.39980342156635473	79_arm_centring_summary_genus
+centring.species.lactatiformans_insulin_theta	0.92 → 0.92	79_arm_centring_edges_species

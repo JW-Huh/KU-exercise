@@ -1,0 +1,15 @@
+species	adjustment	rho	P	n
+R. lactatiformans	age, BMI, arm	0.6648262502121679	0.0002885156396287068	28
+R. lactatiformans	age, BMI, arm, Δ M. torques	0.5878293163896251	0.0025216110504142483	28
+R. lactatiformans	age, BMI, arm, Δ H. parainfluenzae	0.6233533255664785	0.001137068850819768	28
+R. lactatiformans	age, BMI, arm, Δ both other species	0.5934328418227209	0.002836392782545836	28
+M. torques	age, BMI, arm	0.428980127163785	0.03237214133742706	28
+M. torques	age, BMI, arm, Δ R. lactatiformans	0.20732468794392905	0.3310129454315452	28
+M. torques	age, BMI, arm, Δ H. parainfluenzae	0.2406101050133639	0.25740086581371185	28
+M. torques	age, BMI, arm, Δ both other species	0.04238769640829444	0.8477158757841391	28
+H. parainfluenzae	age, BMI, arm	-0.4168235871221686	0.038187385311661215	28
+H. parainfluenzae	age, BMI, arm, Δ R. lactatiformans	-0.307626984175089	0.14364779711668624	28
+H. parainfluenzae	age, BMI, arm, Δ M. torques	-0.21452695182178289	0.31410707629025375	28
+H. parainfluenzae	age, BMI, arm, Δ both other species	-0.23594582494338248	0.2784321999268187	28
+Δ H. parainfluenzae vs Δ R. lactatiformans	Spearman of the two ΔCLR	-0.3436563069834593	0.07336790417193838	28
+Δ H. parainfluenzae vs Δ M. torques	Spearman of the two ΔCLR	-0.5844114577668266	0.001092180657338352	28

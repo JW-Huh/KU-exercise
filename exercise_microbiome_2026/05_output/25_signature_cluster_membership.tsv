@@ -1,0 +1,16 @@
+row	cluster	n_species	n_cluster	share	mean_aggregate_rel_pct
+Butyrate producers	C1	13	32	0.40625	11.52610270160558
+Butyrate producers	C2	1	14	0.07142857142857142	1.9553791755242438
+Butyrate producers	C3	3	25	0.12	0.4330687632863659
+Propionate producers	C1	2	32	0.0625	14.783038318146371
+Propionate producers	C2	0	14	0.0	0.0
+Propionate producers	C3	12	25	0.48	18.107647605516444
+Cardiometabolic-protective	C1	7	32	0.21875	8.954342972513915
+Cardiometabolic-protective	C2	3	14	0.21428571428571427	3.1807159415026014
+Cardiometabolic-protective	C3	1	25	0.04	0.11959064639839334
+Cardiometabolic-risk	C1	5	32	0.15625	2.461356037217848
+Cardiometabolic-risk	C2	1	14	0.07142857142857142	0.2733118971061093
+Cardiometabolic-risk	C3	5	25	0.2	2.0152012049865933
+Bacteroides-enterotype species (Bacteroides s.l.)	C1	1	32	0.03125	3.464229631133094
+Bacteroides-enterotype species (Bacteroides s.l.)	C2	0	14	0.0	0.0
+Bacteroides-enterotype species (Bacteroides s.l.)	C3	7	25	0.28	15.10233840040166

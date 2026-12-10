@@ -1,0 +1,21 @@
+no	group	taxon	variable	C_w	P_C	kappa_w	P_kappa_w	shared_shift
+1	end	Ruthenibacterium	Insulin	0.882	8e-05	0.826	4.8e-05	0.022
+2	end	Phocaeicola_A_858004 coprocola	Grip_strength_R	0.77	0.02085	0.781	0.0284	0.333
+3	end	Eubacterium_J	FFA	-0.757	0.03181	-0.814	0.00198	0.419
+4	end	Butyricimonas virosa	PWV_L	-0.693	0.05486	-0.745	0.0392	0.141
+5	end	Oliverpabstia	IL_6	0.876	0.00188	0.648	0.0286	0.136
+6	end	Acetatifactor	Waist_circumference	-0.631	0.00796	-0.695	0.001576	0.241
+7	end	Faecalimonas	Insulin	0.687	0.05854	0.61	0.0956	0.022
+8	end	Bariatricus	FFA	0.74	0.0016	0.602	0.0222	0.249
+9	end	Prevotella stercorea	Platelet	-0.8	0.01573	-0.585	0.15	0.162
+10	end	Alistipes_A_871404	Platelet	-0.752	0.00438	-0.583	0.006694	0.15
+11	shift	Lachnospira eligens	Monocyte	0.785	0.00043	0.079	1.0	0.862
+12	shift	Lachnospira eligens	FMD	0.637	0.00366	0.068	1.0	0.862
+13	shift	Lachnospira	Monocyte	0.803	0.00027	0.334	0.1642	0.712
+14	shift	Lachnospira	Glucose	-0.775	0.00054	-0.206	0.4642	0.712
+15	shift	Bacteroides_H cellulosilyticus	FMD	0.718	0.01252	0.275	0.4034	0.7
+16	shift	Bacteroides_H cellulosilyticus	Monocyte	0.695	0.01721	0.285	0.2012	0.7
+17	shift	Blautia_A_141781 obeum	Glucose	-0.578	0.01666	0.068	1.0	0.615
+18	shift	Blautia_A_141781 obeum	Lymphocyte	0.534	0.02155	0.102	0.9094	0.615
+19	shift	Alistipes_A_871400 shahii	Lymphocyte	0.756	0.00122	0.237	0.5744	0.614
+20	shift	Alistipes_A_871400 shahii	FFA	-0.589	0.01521	0.012	1.0	0.614

@@ -1,0 +1,44 @@
+genus	scfa	basis
+Faecalibacterium	butyrate	F. prausnitzii, butyryl-CoA:acetate CoA-transferase route (Duncan 2002 IJSEM; Louis & Flint 2017 Environ Microbiol)
+Roseburia	butyrate	Roseburia spp. (Duncan 2002; Louis & Flint 2017)
+Agathobacter_164117	butyrate	A. rectalis = Eubacterium rectale (Rosero 2016 IJSEM; Louis & Flint 2017)
+Anaerostipes	butyrate	A. hadrus, lactate + acetate -> butyrate (Schwiertz 2002; Allen-Vercoe 2012)
+Anaerobutyricum	butyrate	A. hallii = Eubacterium hallii, lactate-utilising butyrate producer (Shetty 2018 IJSEM)
+Agathobaculum	butyrate	A. butyriciproducens (Ahn 2016 IJSEM)
+Gemmiger_A_73129	butyrate	G. formicilis / Subdoligranulum-like, butyrate (Gossling & Moore 1975; Holmstrom 2004)
+Eubacterium_G	butyrate	E. ventriosum, butyrate kinase route (Louis 2004 J Bacteriol; Vital 2014 mBio)
+Eubacterium_I	butyrate	E. ramulus, butyrate producer (Schneider 1999; Vital 2014)
+Lawsonibacter	butyrate	L. asaccharolyticus, butyrate-producing (Sakamoto 2018 IJSEM)
+Dysosmobacter	butyrate	D. welbionis, butyrate producer (Le Roy 2020 IJSEM; Le Roy 2022 Gut)
+Butyricimonas	butyrate	Butyricimonas spp., butyrate (Sakamoto 2009 IJSEM)
+Odoribacter_865974	butyrate	O. splanchnicus, acetate / propionate / butyrate; butyrate producer (Goker 2011; Hiippala 2020)
+Acetatifactor	butyrate	A. muris, acetate and butyrate (Pfeiffer 2012 Arch Microbiol)
+Coprococcus	butyrate	C. comes / C. eutactus (Louis & Flint 2017)
+Butyricicoccus	butyrate	B. pullicaecorum (Eeckhaut 2008)
+Flavonifractor	butyrate	F. plautii (Vital 2014)
+Intestinimonas	butyrate	I. butyriciproducens (Klaring 2013)
+Subdoligranulum	butyrate	S. variabile (Holmstrom 2004)
+Megasphaera	butyrate	M. elsdenii, butyrate and propionate from lactate (Louis & Flint 2017)
+Bacteroides_H	propionate	Bacteroides spp., succinate pathway (Reichardt 2014 ISME J; Louis & Flint 2017)
+Bacteroides_B	propionate	Bacteroides spp., succinate pathway (Reichardt 2014)
+Phocaeicola_A_858004	propionate	P. vulgatus / P. dorei (formerly Bacteroides), succinate pathway (Reichardt 2014)
+Parabacteroides_B_862066	propionate	P. distasonis / P. merdae, succinate pathway (Reichardt 2014)
+Prevotella	propionate	P. copri, succinate pathway (Reichardt 2014; Louis & Flint 2017)
+Alistipes_A_871400	propionate	Alistipes spp., succinate / propionate (Reichardt 2014; Parker 2020 Front Immunol)
+Phascolarctobacterium_A	propionate	P. faecium, succinate -> propionate (Watanabe 2012 AEM)
+Dialister	propionate	Dialister spp., propionate and acetate (Morotomi 2008; Louis & Flint 2017)
+Veillonella_A	propionate	Veillonella spp., lactate -> propionate (Louis & Flint 2017)
+Megamonas	propionate	M. funiformis / M. hypermegale, propionate (Sakon 2008)
+Akkermansia	propionate	A. muciniphila, propionate and acetate from mucin (Derrien 2004)
+Ruminococcus_C_58660		R. callidus group: acetate; not flagged
+Ruminococcus_E		R. bromii: acetate / formate / ethanol, not propionate (Ze 2012); not flagged
+Lachnospira		L. eligens = Eubacterium eligens: acetate, formate, lactate from pectin (Chung 2017 FEMS); no butyrate pathway; not flagged
+Fusicatenibacter		F. saccharivorans: acetate, lactate, formate, succinate (Takada 2013 IJSEM); not flagged
+Blautia_A_141781		Blautia spp.: acetate (Liu 2008); not flagged
+Blautia_A_141780		Blautia spp.: acetate; not flagged
+Bifidobacterium_388775		acetate and lactate (bifid shunt); not flagged
+Collinsella		C. aerofaciens: lactate, formate, ethanol; not flagged
+Mediterraneibacter_A_155507		M. gnavus / M. torques: acetate, formate; not flagged
+Dorea_A		D. longicatena / D. formicigenerans: formate, acetate, ethanol; not flagged
+Evtepia		E. gabavorous: GABA-utilising; products not characterised; not flagged
+Vescimonas		V. coprocola / V. fastidiosa (Sakamoto 2021): products not characterised; not flagged

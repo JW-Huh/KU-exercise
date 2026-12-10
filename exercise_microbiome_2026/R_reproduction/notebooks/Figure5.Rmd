@@ -1,0 +1,103 @@
+---
+title: "Figure 5: conditional-dependence network of microbial and clinical changes"
+subtitle: "R reproduction edition, stage 5"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    df_print: paged
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE, dpi = 200)
+# This notebook only loads results. Run run_stage5.R once before knitting.
+source("../scripts/00_setup.R", local = knitr::knit_global())
+SAVE_PANELS <- FALSE
+source("../scripts/20_figure5_panels.R", local = knitr::knit_global())
+```
+
+## What this notebook shows
+
+| Script | What it does |
+|---|---|
+| `scripts/18_network_fit.R` | SPIEC-EASI (neighbourhood selection with StARS) on the 12-week changes, exercisers and controls |
+| `scripts/19_network_edges.R` | edges at theta >= 0.47, their fate in controls, signed modules, group contrasts of the key pairs |
+
+```{r check, echo=FALSE, comment=""}
+f <- file.path(LOG_DIR, "stage5_check.txt")
+if (file.exists(f)) cat(readLines(f, encoding = "UTF-8"), sep = "\n") else cat("stage5_check.txt not found; run run_stage5.R")
+```
+
+## Why a conditional-dependence network
+
+A woman who responds strongly to exercise changes in many variables at once, so two changes can
+be correlated without being directly related. The network keeps an edge between two nodes only
+when their changes stay associated after all other changes are taken into account. Each node is
+regressed on all others with a lasso penalty; theta is the share of 50 random subsamples in
+which an edge is selected.
+
+```{r size}
+c(nodes = length(NE$nodes), taxa = sum(NE$NT$kind == "taxon"), clinical = sum(NE$NT$kind == "clinical"), edges = nrow(NE$E))
+table(NE$E$kind)
+```
+
+## Figure 5A. Network of the exercisers
+
+```{r fig5a, fig.width=180/25.4, fig.height=160/25.4}
+draw_network()
+```
+
+Node positions come from a force-directed layout computed in R; the published figure was
+arranged by hand, so positions differ while nodes, edges and modules are the same.
+
+Clinical variables of each module:
+
+```{r modules}
+m <- NE$NT; sapply(split(m$label[m$kind == "clinical"], m$module[m$kind == "clinical"]), paste, collapse = ", ")
+```
+
+## The same edges in controls
+
+Controls were fitted with the same model and their own penalty. An edge of the exercisers is
+"lost" when its theta in controls is below 0.2.
+
+```{r fig5inset, fig.width=110/25.4, fig.height=100/25.4}
+draw_network_control()
+```
+
+```{r fate}
+NE$FK
+```
+
+```{r fatebar, fig.width=100/25.4, fig.height=40/25.4}
+draw_fate()
+```
+
+## Figure 5B-D. Neighbourhoods
+
+```{r hub1, fig.width=80/25.4, fig.height=75/25.4}
+draw_hub("Ruthenibacterium lactatiformans")
+```
+
+```{r hub2, fig.width=80/25.4, fig.height=75/25.4}
+draw_hub("TC")
+```
+
+```{r hub3, fig.width=80/25.4, fig.height=75/25.4}
+draw_hub("Monocyte")
+```
+
+## Key pairs in exercisers and controls
+
+Spearman correlation of the two changes in each group, compared by Fisher's z test. Columns
+ending in `_all` use all women (change = 0 when the taxon was undetected at both visits); the
+others use carriers only.
+
+```{r fz}
+z <- NE$FZ[order(NE$FZ$P_d_rho), c("key", "taxon", "variable", "rho_ex", "n_ex", "rho_ctrl", "n_ctrl", "P_d_rho", "rho_ex_all", "rho_ctrl_all", "P_d_rho_all")]
+z[, c(4, 6, 8, 9, 10, 11)] <- signif(z[, c(4, 6, 8, 9, 10, 11)], 3); z
+```
+
+```{r session, echo=FALSE, comment=""}
+sessionInfo()
+```

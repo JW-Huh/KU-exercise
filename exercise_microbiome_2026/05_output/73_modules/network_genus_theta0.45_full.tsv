@@ -1,0 +1,102 @@
+node	kind	label	module	module_name	degree	degree_clinical	degree_taxon	label_tier
+Acetatifactor	taxon	Acetatifactor	M3	Haematology + inflammation / adipokines	4	2	2	1
+Agathobacter_164117	taxon	Agathobacter	unassigned	unassigned	2	1	1	2
+Agathobaculum	taxon	Agathobaculum	M1	Haematology + body composition	3	0	3	3
+Alistipes_A_871400	taxon	Alistipes_A_871400	M2	Glycaemic + inflammation / adipokines	5	0	5	1
+Anaerobutyricum	taxon	Anaerobutyricum	M2	Glycaemic + inflammation / adipokines	3	1	2	1
+Anaerostipes	taxon	Anaerostipes	M1	Haematology + body composition	6	0	6	2
+Bacteroides_H	taxon	Bacteroides	M2	Glycaemic + inflammation / adipokines	3	0	3	2
+Bariatricus	taxon	Bariatricus	M1	Haematology + body composition	4	0	4	1
+Bifidobacterium_388775	taxon	Bifidobacterium	M2	Glycaemic + inflammation / adipokines	5	1	4	1
+Bilophila	taxon	Bilophila	unassigned	unassigned	3	1	2	2
+Blautia_A_141780	taxon	Blautia_A_141780	M2	Glycaemic + inflammation / adipokines	2	0	2	2
+Blautia_A_141781	taxon	Blautia_A_141781	M1	Haematology + body composition	2	0	2	2
+Butyricimonas	taxon	Butyricimonas	M3	Haematology + inflammation / adipokines	1	0	1	2
+CAG-41	taxon	CAG-41	M1	Haematology + body composition	4	0	4	3
+Clostridium_A	taxon	Clostridium_A	M2	Glycaemic + inflammation / adipokines	3	0	3	2
+Clostridium_Q_135822	taxon	Clostridium_Q_135822	M1	Haematology + body composition	4	0	4	2
+Clostridium_T	taxon	Clostridium_T	M5	Lipids + haematology	3	2	1	1
+Collinsella	taxon	Collinsella	M2	Glycaemic + inflammation / adipokines	4	1	3	2
+Copromonas	taxon	Copromonas	M1	Haematology + body composition	2	0	2	3
+Dialister	taxon	Dialister	M3	Haematology + inflammation / adipokines	2	0	2	3
+Dorea_A	taxon	Dorea	M3	Haematology + inflammation / adipokines	4	2	2	1
+Dysosmobacter	taxon	Dysosmobacter	M2	Glycaemic + inflammation / adipokines	4	1	3	3
+ER4	taxon	ER4	M3	Haematology + inflammation / adipokines	2	0	2	3
+Eisenbergiella	taxon	Eisenbergiella	M3	Haematology + inflammation / adipokines	2	1	1	3
+Enterocloster	taxon	Enterocloster	M1	Haematology + body composition	5	0	5	3
+Erysipelatoclostridium	taxon	Erysipelatoclostridium	M2	Glycaemic + inflammation / adipokines	5	0	5	3
+Escherichia_710834	taxon	Escherichia	unassigned	unassigned	3	1	2	1
+Eubacterium_G	taxon	Eubacterium_G	M2	Glycaemic + inflammation / adipokines	1	0	1	2
+Eubacterium_I	taxon	Eubacterium_I	M1	Haematology + body composition	3	1	2	2
+Evtepia	taxon	Evtepia	M3	Haematology + inflammation / adipokines	4	2	2	3
+Faecalibacterium	taxon	Faecalibacterium	M2	Glycaemic + inflammation / adipokines	5	1	4	1
+Faecousia	taxon	Faecousia	M2	Glycaemic + inflammation / adipokines	3	2	1	1
+Fusicatenibacter	taxon	Fusicatenibacter	M1	Haematology + body composition	4	0	4	2
+Gemmiger_A_73129	taxon	Gemmiger	M4	Body composition + cardiovascular	3	1	2	2
+Intestinibacter	taxon	Intestinibacter	M3	Haematology + inflammation / adipokines	4	2	2	1
+Lachnospira	taxon	Lachnospira	M2	Glycaemic + inflammation / adipokines	2	0	2	1
+Lawsonibacter	taxon	Lawsonibacter	M2	Glycaemic + inflammation / adipokines	6	1	5	3
+Limivivens	taxon	Limivivens	M1	Haematology + body composition	3	0	3	3
+Mediterraneibacter_A_155507	taxon	Mediterraneibacter	M2	Glycaemic + inflammation / adipokines	4	0	4	2
+Odoribacter_865974	taxon	Odoribacter	M3	Haematology + inflammation / adipokines	2	1	1	2
+Oliverpabstia	taxon	Oliverpabstia	M3	Haematology + inflammation / adipokines	3	2	1	3
+Parabacteroides_B_862066	taxon	Parabacteroides	M2	Glycaemic + inflammation / adipokines	5	0	5	2
+Phascolarctobacterium_A	taxon	Phascolarctobacterium	M3	Haematology + inflammation / adipokines	3	2	1	3
+Phocaeicola_A_858004	taxon	Phocaeicola	M1	Haematology + body composition	3	0	3	2
+Porcincola	taxon	Porcincola	M1	Haematology + body composition	3	0	3	1
+Prevotella	taxon	Prevotella	M4	Body composition + cardiovascular	3	0	3	2
+Romboutsia_B	taxon	Romboutsia	M2	Glycaemic + inflammation / adipokines	5	2	3	2
+Roseburia	taxon	Roseburia	M3	Haematology + inflammation / adipokines	3	1	2	2
+Ruminococcus_B	taxon	Ruminococcus_B	M1	Haematology + body composition	3	0	3	1
+Ruminococcus_C_58660	taxon	Ruminococcus_C_58660	M1	Haematology + body composition	7	2	5	1
+Ruminococcus_D	taxon	Ruminococcus_D	M1	Haematology + body composition	4	1	3	1
+Ruminococcus_E	taxon	Ruminococcus_E	M3	Haematology + inflammation / adipokines	4	1	3	1
+Streptococcus	taxon	Streptococcus	M1	Haematology + body composition	4	1	3	1
+Sutterella	taxon	Sutterella	M6	Inflammation / adipokines	4	3	1	1
+UBA1417	taxon	UBA1417	M2	Glycaemic + inflammation / adipokines	3	1	2	3
+Unclassified Lachnospiraceae	taxon	Uncl. Lachnospiraceae	M6	Inflammation / adipokines	3	1	2	3
+Veillonella_A	taxon	Veillonella	M1	Haematology + body composition	1	0	1	2
+Ventrimonas	taxon	Ventrimonas	M1	Haematology + body composition	3	0	3	3
+Vescimonas	taxon	Vescimonas	M3	Haematology + inflammation / adipokines	3	1	2	3
+Ruthenibacterium	taxon	Ruthenibacterium	M2	Glycaemic + inflammation / adipokines	5	2	3	1
+Alistipes_A_871404	taxon	Alistipes_A_871404	M2	Glycaemic + inflammation / adipokines	7	2	5	1
+Klebsiella_724518	taxon	Klebsiella	M3	Haematology + inflammation / adipokines	3	1	2	1
+Glucose	clinical	Glucose	M6	Inflammation / adipokines	3	2	1	
+HbA1c	clinical	HbA1c	unassigned	unassigned	2	1	1	
+Insulin	clinical	Insulin	M2	Glycaemic + inflammation / adipokines	1	0	1	
+TC	clinical	Total cholesterol	M5	Lipids + haematology	4	3	1	
+TG	clinical	Triglycerides	M6	Inflammation / adipokines	1	1	0	
+HDL	clinical	HDL-C	M5	Lipids + haematology	2	2	0	
+LDL	clinical	LDL-C	M5	Lipids + haematology	3	1	2	
+FFA	clinical	Free fatty acids	M1	Haematology + body composition	3	1	2	
+CRP	clinical	CRP	M3	Haematology + inflammation / adipokines	3	1	2	
+IL_6	clinical	IL-6	M3	Haematology + inflammation / adipokines	3	0	3	
+TNF_alpha	clinical	TNF-α	M5	Lipids + haematology	5	1	4	
+Fibrinogen	clinical	Fibrinogen	M3	Haematology + inflammation / adipokines	2	1	1	
+Leptin	clinical	Leptin	M6	Inflammation / adipokines	1	0	1	
+Adiponectin	clinical	Adiponectin	M2	Glycaemic + inflammation / adipokines	3	1	2	
+Resistin	clinical	Resistin	M6	Inflammation / adipokines	3	1	2	
+Weight	clinical	Weight	M4	Body composition + cardiovascular	2	2	0	
+BMI	clinical	BMI	M4	Body composition + cardiovascular	3	2	1	
+Body_fat_mass	clinical	Body fat mass	M4	Body composition + cardiovascular	3	3	0	
+Body_fat_pct	clinical	Body fat (%)	M4	Body composition + cardiovascular	2	2	0	
+Muscle_mass	clinical	Muscle mass	M1	Haematology + body composition	3	2	1	
+Skeletal_muscle_mass	clinical	Skeletal muscle mass	M1	Haematology + body composition	3	3	0	
+Waist_circumference	clinical	Waist circumference	M4	Body composition + cardiovascular	5	3	2	
+SBP	clinical	SBP	M4	Body composition + cardiovascular	3	2	1	
+DBP	clinical	DBP	M4	Body composition + cardiovascular	5	3	2	
+FMD	clinical	FMD	unassigned	unassigned	4	2	2	
+PWV_R	clinical	PWV (right)	M4	Body composition + cardiovascular	2	2	0	
+PWV_L	clinical	PWV (left)	M4	Body composition + cardiovascular	2	1	1	
+VO2peak	clinical	VO2peak	M3	Haematology + inflammation / adipokines	3	1	2	
+Grip_strength_R	clinical	Grip strength (R)	unassigned	unassigned	2	1	1	
+WBC	clinical	WBC	M5	Lipids + haematology	2	1	1	
+RBC	clinical	RBC	M1	Haematology + body composition	2	2	0	
+Hb	clinical	Hemoglobin	M1	Haematology + body composition	4	3	1	
+Hct	clinical	Hematocrit	M1	Haematology + body composition	2	2	0	
+Lymphocyte	clinical	Lymphocytes (%)	M3	Haematology + inflammation / adipokines	4	2	2	
+Monocyte	clinical	Monocytes (%)	M3	Haematology + inflammation / adipokines	2	1	1	
+Eosinophil	clinical	Eosinophils (%)	M3	Haematology + inflammation / adipokines	3	2	1	
+Basophil	clinical	Basophils (%)	M2	Glycaemic + inflammation / adipokines	3	1	2	
+Platelet	clinical	Platelets	M5	Lipids + haematology	6	5	1	
+Erythropoietin	clinical	Erythropoietin	M3	Haematology + inflammation / adipokines	3	0	3	
